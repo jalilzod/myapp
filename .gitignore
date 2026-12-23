@@ -1,0 +1,22 @@
+# Secrets: never on GitHub
+config.json
+key.properties
+keys/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+.env
+.env.*
+client_secret*.json
+service-account*.json
+
+# Made by the computer, not needed
+build/
+.dart_tool/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.zip

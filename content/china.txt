@@ -1,0 +1,256 @@
+@culture|chunjie|春节|Spring Festival|Праздник Весны|Иди Баҳор
+E:Chinese New Year is the biggest holiday of the year. Families travel home, eat a reunion dinner, hang red paper on doors and give children red envelopes with money. Its date follows the lunar calendar, in January or February.
+R:Китайский Новый год — главный праздник года. Семьи едут домой, собираются за праздничным ужином, вешают на двери красную бумагу и дарят детям красные конверты с деньгами. Дата зависит от лунного календаря: январь или февраль.
+T:Соли нави чинӣ бузургтарин иди сол аст. Оилаҳо ба хона меоянд, хӯроки якҷоя мехӯранд, ба дарҳо коғази сурх мечаспонанд ва ба кӯдакон лифофаи сурх бо пул медиҳанд. Санааш аз рӯи тақвими қамарӣ, моҳи январ ё феврал аст.
+@culture|zhongqiu|中秋|Mid-Autumn Festival|Праздник середины осени|Иди миёнаи тирамоҳ
+E:On the 15th day of the eighth lunar month families look at the full moon together and share round mooncakes. The round shape stands for a family being whole. The story of the moon goddess Chang'e is told that night.
+R:В 15-й день восьмого лунного месяца семьи вместе любуются полной луной и едят круглые лунные пряники. Круг означает, что семья вся в сборе. В этот вечер рассказывают легенду о лунной богине Чанъэ.
+T:Рӯзи 15-уми моҳи ҳаштуми қамарӣ оилаҳо якҷоя моҳи пурраро тамошо мекунанд ва кулчаи моҳ мехӯранд. Шакли гирд рамзи якҷоягии оила аст. Он шаб қиссаи олиҳаи моҳ Чанъэро нақл мекунанд.
+@culture|duanwu|端午|Dragon Boat Festival|Праздник драконьих лодок|Иди заврақҳои аждаҳо
+E:Teams race long boats with dragon heads, and people eat zongzi, sticky rice wrapped in leaves. The day is linked to Qu Yuan, a poet of the ancient state of Chu, whom people honour every summer.
+R:Команды соревнуются на длинных лодках с головой дракона, а люди едят цзунцзы — клейкий рис в листьях. День связан с Цюй Юанем, поэтом древнего царства Чу, которого вспоминают каждое лето.
+T:Дастаҳо дар заврақҳои дарози сари аждаҳо мусобиқа мекунанд ва мардум сзунсзи — биринҷи часпони дар барг печонда мехӯранд. Ин рӯз бо Сюй Юан, шоири давлати қадимаи Чу, алоқаманд аст.
+@culture|cha|茶|Tea|Чай|Чой
+E:Tea has been drunk in China for thousands of years. Green tea is not fermented, black tea is called “red tea” (红茶), and pu'er is aged like good cheese. When someone fills your cup, tapping two fingers on the table says thank you.
+R:Чай в Китае пьют тысячи лет. Зелёный чай не ферментируют, чёрный называют «красным» (红茶), а пуэр выдерживают годами. Если вам налили чай, лёгкий стук двумя пальцами по столу означает «спасибо».
+T:Дар Чин ҳазорҳо сол боз чой менӯшанд. Чойи кабуд ферментатсия намешавад, чойи сиёҳро «чойи сурх» (红茶) мегӯянд ва пуэрро солҳо нигоҳ медоранд. Вақте ба шумо чой мерезанд, бо ду ангушт оҳиста ба миз задан «раҳмат» маъно дорад.
+@culture|shufa|书法|Calligraphy|Каллиграфия|Хаттотӣ
+E:Writing characters with a brush is one of China's highest arts. The four treasures of the study are brush, ink, paper and inkstone. A good hand shows rhythm: thick and thin, fast and slow, in one breath.
+R:Письмо кистью — одно из высших искусств Китая. Четыре сокровища кабинета: кисть, тушь, бумага и тушечница. Хороший почерк показывает ритм: толсто и тонко, быстро и медленно, на одном дыхании.
+T:Навиштан бо мӯқалам яке аз санъатҳои олии Чин аст. Чор ганҷи хонаи кор: мӯқалам, сиёҳӣ, коғаз ва санги сиёҳӣ. Хати хуб оҳанг дорад: ғафсу борик, тезу оҳиста, бо як нафас.
+@culture|jingju|京剧|Peking opera|Пекинская опера|Операи Пекин
+E:Peking opera mixes singing, speech, acting and acrobatics. Painted faces tell you the character: red is loyal, black is honest and bold, white is cunning. It took shape in Beijing in the late 18th and 19th centuries.
+R:Пекинская опера соединяет пение, речь, игру и акробатику. Цвет грима говорит о герое: красный — верность, чёрный — честность и смелость, белый — хитрость. Она сложилась в Пекине в конце XVIII–XIX веке.
+T:Операи Пекин суруд, гуфтор, бозӣ ва акробатикаро муттаҳид мекунад. Ранги чеҳра хислати қаҳрамонро мегӯяд: сурх — вафодорӣ, сиёҳ — ростӣ ва далерӣ, сафед — маккорӣ. Он дар Пекин охири асри XVIII ва дар асри XIX шакл гирифт.
+@culture|taiji|太极|Taiji|Тайцзи|Тайҷи
+E:Early in the morning you can see people in parks moving slowly together. Taiji is a martial art that uses softness against force and trains breath and balance. It grew from old ideas of yin and yang.
+R:Рано утром в парках люди медленно двигаются вместе. Тайцзи — боевое искусство, где мягкость побеждает силу, а тело учится дыханию и равновесию. Оно выросло из древних идей инь и ян.
+T:Субҳи барвақт дар боғҳо мардум якҷоя оҳиста ҳаракат мекунанд. Тайҷи санъати ҷангиест, ки дар он нармӣ бар қувва ғолиб меояд ва нафасу мувозинат машқ мешавад. Он аз ғояҳои қадимаи ин ва ян пайдо шудааст.
+@culture|kuaizi|筷子|At the table|За столом|Дар сари миз
+E:Dishes are placed in the middle and shared by everyone. Never stand chopsticks upright in rice, because it looks like incense for the dead. Older people start first, and a host will keep adding food to your bowl.
+R:Блюда ставят в центр, и едят их все вместе. Не втыкайте палочки в рис стоя: это похоже на благовония для умерших. Старшие начинают первыми, а хозяин будет подкладывать вам еду.
+T:Таомҳоро дар мобайн мегузоранд ва ҳама якҷоя мехӯранд. Чӯбчаҳоро ба биринҷ рост нахалонед: ин ба бӯйдорӯи маросими мурдагон монанд аст. Аввал калонсолон сар мекунанд ва мизбон ба косаи шумо хӯрок илова мекунад.
+@city|beijing|北京|Beijing|Пекин|Пекин
+E:The capital of China. The Forbidden City was home to emperors of the Ming and Qing dynasties, and parts of the Great Wall lie to the north. Try roast duck and walk the old lanes called hutong.
+R:Столица Китая. В Запретном городе жили императоры династий Мин и Цин, а к северу проходят участки Великой стены. Попробуйте утку по-пекински и погуляйте по старым переулкам хутунам.
+T:Пойтахти Чин. Дар Шаҳри мамнӯъ императорони сулолаҳои Мин ва Син зиндагӣ мекарданд ва дар шимол қисмҳои Девори бузург ҷойгиранд. Мурғобии бирёнро чашед ва кӯчаҳои кӯҳнаи хутунро гардед.
+@city|shanghai|上海|Shanghai|Шанхай|Шанхай
+E:China's largest city and a centre of finance and trade. On one side of the Huangpu river stand the old buildings of the Bund, on the other the towers of Pudong, including the 632-metre Shanghai Tower.
+R:Крупнейший город Китая, центр финансов и торговли. На одном берегу реки Хуанпу стоят старые здания Вайтань, на другом — башни Пудуна, среди них Шанхайская башня высотой 632 метра.
+T:Калонтарин шаҳри Чин, маркази молия ва савдо. Дар як соҳили дарёи Хуанпу биноҳои кӯҳнаи Вайтан ва дар соҳили дигар бурҷҳои Пудун, аз ҷумла Бурҷи Шанхай бо баландии 632 метр ҷойгиранд.
+@city|xian|西安|Xi'an|Сиань|Сиан
+E:Once called Chang'an, it was the capital of many dynasties and the eastern start of the Silk Road. The Terracotta Army stands nearby, and the old city wall is still complete enough to cycle on.
+R:Раньше город звался Чанъань. Он был столицей многих династий и восточным началом Шёлкового пути. Рядом стоит Терракотовая армия, а по старой городской стене можно кататься на велосипеде.
+T:Пештар Чанъан ном дошт, пойтахти сулолаҳои зиёд ва оғози шарқии Роҳи абрешим буд. Дар наздикӣ Лашкари сафолӣ ҷойгир аст ва дар болои девори кӯҳнаи шаҳр велосипедронӣ кардан мумкин.
+@city|guangzhou|广州|Guangzhou|Гуанчжоу|Гуанчжоу
+E:A southern port that has traded with the world for about two thousand years. The Canton Fair takes place here twice a year. People speak Cantonese as well as Mandarin, and dim sum breakfast is a way of life.
+R:Южный порт, который торгует с миром около двух тысяч лет. Дважды в год здесь проходит Кантонская ярмарка. Кроме путунхуа говорят на кантонском, а завтрак с димсамами — образ жизни.
+T:Бандари ҷанубӣ, ки қариб ду ҳазор сол бо ҷаҳон тиҷорат мекунад. Соле ду бор ин ҷо Ярмаркаи Кантон мегузарад. Ғайр аз путунхуа бо забони кантонӣ гап мезананд ва наҳории димсам одати ҳаррӯза аст.
+@city|shenzhen|深圳|Shenzhen|Шэньчжэнь|Шэнчжэн
+E:In 1980 it became China's first special economic zone and grew from a small area by the border into a huge city. Huawei, Tencent and DJI are based here, and Huaqiangbei is famous for electronics markets.
+R:В 1980 году здесь создали первую особую экономическую зону, и небольшое приграничное место превратилось в огромный город. Здесь находятся Huawei, Tencent и DJI, а район Хуацянбэй известен рынками электроники.
+T:Соли 1980 ин ҷо минтақаи якуми махсуси иқтисодӣ шуд ва маҳалли хурди наздисарҳадӣ ба шаҳри азим табдил ёфт. Huawei, Tencent ва DJI дар ин ҷоянд ва Хуасянбэй бо бозорҳои электроника машҳур аст.
+@city|chengdu|成都|Chengdu|Чэнду|Чэнду
+E:The capital of Sichuan is known for giant pandas, teahouses and spicy hotpot. The numbing taste comes from Sichuan pepper. People here are famous for knowing how to relax.
+R:Столица Сычуани известна большими пандами, чайными и острым хого. Лёгкое онемение языка даёт сычуаньский перец. О местных говорят, что они умеют отдыхать.
+T:Маркази Сичуан бо пандаҳои калон, чойхонаҳо ва хӯроки тунди хого машҳур аст. Карахтии забон аз мурчи сичуанӣ аст. Дар бораи мардуми ин ҷо мегӯянд, ки истироҳат карданро медонанд.
+@city|hangzhou|杭州|Hangzhou|Ханчжоу|Ханчжоу
+E:A city of poets, silk and Longjing green tea around West Lake. It was the capital of the Southern Song dynasty. Today it is also a technology city, home to Alibaba.
+R:Город поэтов, шёлка и зелёного чая Лунцзин вокруг озера Сиху. Он был столицей династии Южная Сун. Сегодня это и город технологий, здесь находится Alibaba.
+T:Шаҳри шоирон, абрешим ва чойи кабуди Лунҷин дар атрофи кӯли Сиху. Он пойтахти сулолаи Суни Ҷанубӣ буд. Имрӯз он шаҳри технология низ ҳаст ва Alibaba дар ин ҷост.
+@city|yiwu|义乌|Yiwu|Иу|Иу
+E:A city in Zhejiang with one of the world's largest wholesale markets for small goods. Traders from many countries live and work here, and freight trains run from Yiwu to Central Asia and Europe.
+R:Город в Чжэцзяне с одним из крупнейших в мире оптовых рынков мелких товаров. Здесь живут и работают торговцы из многих стран, а грузовые поезда идут из Иу в Центральную Азию и Европу.
+T:Шаҳр дар Чжэтсзян бо яке аз калонтарин бозорҳои яклухти молҳои майда дар ҷаҳон. Тоҷирон аз кишварҳои зиёд ин ҷо зиндагӣ ва кор мекунанд ва қаторҳои боркаш аз Иу ба Осиёи Марказӣ ва Аврупо мераванд.
+@city|harbin|哈尔滨|Harbin|Харбин|Харбин
+E:China's ice city in the far north-east. Every winter artists build whole streets and towers of ice lit from inside. Russian history is visible in its architecture, such as Saint Sophia Cathedral.
+R:Ледяной город на северо-востоке Китая. Каждую зиму мастера строят целые улицы и башни изо льда с подсветкой. Русская история видна в архитектуре, например в Софийском соборе.
+T:Шаҳри яхии шимолу шарқи Чин. Ҳар зимистон устоҳо кӯчаву бурҷҳои пурраро аз ях месозанд ва аз дарун равшан мекунанд. Таърихи русӣ дар меъморӣ, масалан дар калисои София, намоён аст.
+@city|guilin|桂林|Guilin|Гуйлинь|Гуйлин
+E:Green limestone hills rise straight from the Li River, often in mist, like a painted scroll. The view near Xingping is printed on the 20-yuan note. A bowl of rice noodles is the local breakfast.
+R:Зелёные известняковые холмы поднимаются прямо у реки Ли, часто в тумане, как на свитке. Вид у Синпина напечатан на банкноте в 20 юаней. Местный завтрак — миска рисовой лапши.
+T:Теппаҳои сабзи оҳаксангӣ аз лаби дарёи Ли рост мебароянд, аксар дар туман, мисли расм. Манзараи назди Синпин дар пули 20-юанӣ чоп шудааст. Наҳории маҳаллӣ косаи угрои биринҷӣ аст.
+@people|kongzi|孔子|Confucius|Конфуций|Конфутсий
+E:A teacher who lived around 551–479 BC. He taught that a good society begins with kindness, respect and learning, and that education should be open to all. His students collected his sayings in the Analects (论语).
+R:Учитель, живший примерно в 551–479 годах до н. э. Он учил, что хорошее общество начинается с доброты, уважения и учёбы и что образование должно быть для всех. Ученики собрали его слова в «Лунь юй» (论语).
+T:Муаллиме, ки тақрибан солҳои 551–479 пеш аз милод зистааст. Ӯ меомӯзонд, ки ҷомеаи хуб аз меҳрубонӣ, эҳтиром ва дониш оғоз мешавад ва таҳсил бояд барои ҳама бошад. Шогирдонаш суханонашро дар «Лун юй» (论语) ҷамъ карданд.
+@people|laozi|老子|Laozi|Лао-цзы|Лао-сзы
+E:By tradition the author of the Dao De Jing (道德经) and founder of Daoism. He taught living simply and in harmony with nature, like water, which is soft but wears away stone. Little about his life is certain.
+R:По традиции автор «Дао дэ цзин» (道德经) и основатель даосизма. Он учил жить просто и в согласии с природой, как вода: она мягкая, но точит камень. О его жизни мало достоверного.
+T:Аз рӯи ривоят муаллифи «Дао дэ сзин» (道德经) ва асосгузори даосизм. Ӯ меомӯзонд, ки содда ва ҳамоҳанг бо табиат зиндагӣ кунем, мисли об: нарм аст, вале сангро месояд. Дар бораи ҳаёташ маълумоти аниқ кам аст.
+@people|sunzi|孙子|Sun Tzu|Сунь-цзы|Сун-сзы
+E:The name linked to The Art of War (孙子兵法), written about 2,500 years ago. Its best victory is the one won without fighting. Generals, coaches and business people still read it.
+R:С его именем связано «Искусство войны» (孙子兵法), написанное около 2500 лет назад. Лучшая победа в нём — победа без боя. Книгу до сих пор читают полководцы, тренеры и бизнесмены.
+T:Номи ӯ бо «Санъати ҷанг» (孙子兵法) алоқаманд аст, ки тақрибан 2500 сол пеш навишта шудааст. Беҳтарин ғалаба дар он ғалабаи бе ҷанг аст. Онро то ҳол сарлашкарон, мураббиён ва соҳибкорон мехонанд.
+@people|qinshihuang|秦始皇|Qin Shi Huang|Цинь Шихуанди|Син Шихуан
+E:In 221 BC he united the warring states and became the first emperor of China. He standardised writing, money and measures and joined up northern walls. The Terracotta Army guards his tomb.
+R:В 221 году до н. э. он объединил воюющие царства и стал первым императором Китая. Он ввёл единое письмо, деньги и меры и соединил северные стены. Его гробницу охраняет Терракотовая армия.
+T:Соли 221 пеш аз милод ӯ давлатҳои ҷангкунандаро муттаҳид кард ва аввалин императори Чин шуд. Ӯ хат, пул ва ченакҳоро ягона сохт ва деворҳои шимолиро пайваст. Мақбараашро Лашкари сафолӣ посбонӣ мекунад.
+@people|zhangqian|张骞|Zhang Qian|Чжан Цянь|Чжан Сян
+E:A Han dynasty envoy sent west in the 2nd century BC. He was held captive for years but reached the lands of Central Asia, including the Fergana Valley and Bactria. His reports helped open the Silk Road.
+R:Посол династии Хань, отправленный на запад во II веке до н. э. Он много лет провёл в плену, но дошёл до Центральной Азии, включая Фергану и Бактрию. Его рассказы помогли открыть Шёлковый путь.
+T:Сафири сулолаи Хан, ки дар асри II пеш аз милод ба ғарб фиристода шуд. Ӯ солҳо дар асорат буд, вале ба Осиёи Марказӣ, аз ҷумла водии Фарғона ва Бохтар расид. Хабарҳои ӯ ба кушодани Роҳи абрешим ёрӣ доданд.
+@people|libai|李白|Li Bai|Ли Бо|Ли Бай
+E:A great poet of the Tang dynasty (701–762), known for poems about the moon, friendship, wine and travel. Chinese children learn his “Quiet Night Thought” by heart. Some traditions place his birth in Central Asia.
+R:Великий поэт династии Тан (701–762), известный стихами о луне, дружбе, вине и странствиях. Китайские дети учат его «Думы тихой ночью» наизусть. По одной из версий он родился в Центральной Азии.
+T:Шоири бузурги сулолаи Тан (701–762), ки бо шеърҳо дар бораи моҳ, дӯстӣ, май ва сафар машҳур аст. Кӯдакони чинӣ шеъри «Андешаи шаби ором»-и ӯро аз ёд мекунанд. Аз рӯи баъзе ривоятҳо ӯ дар Осиёи Марказӣ таваллуд шудааст.
+@people|zhenghe|郑和|Zheng He|Чжэн Хэ|Чжэн Хэ
+E:A Muslim admiral of the Ming dynasty. Between 1405 and 1433 he led seven voyages with huge fleets to South-East Asia, India, Arabia and East Africa, decades before Columbus.
+R:Адмирал-мусульманин династии Мин. В 1405–1433 годах он возглавил семь плаваний огромного флота в Юго-Восточную Азию, Индию, Аравию и Восточную Африку, за десятилетия до Колумба.
+T:Адмирали мусулмони сулолаи Мин. Солҳои 1405–1433 ӯ бо флоти азим ҳафт сафар ба Осиёи Ҷанубу Шарқӣ, Ҳиндустон, Арабистон ва Африқои Шарқӣ кард, даҳсолаҳо пеш аз Колумб.
+@star|chenglong|成龙|Jackie Chan|Джеки Чан|Ҷеки Чан
+E:Actor and martial artist born in Hong Kong in 1954. He mixes kung fu with comedy and is famous for doing his own dangerous stunts. Films: Police Story, Drunken Master, Rush Hour. He received an honorary Oscar in 2016.
+R:Актёр и мастер боевых искусств, родился в Гонконге в 1954 году. Он соединяет кунг-фу с комедией и сам исполняет опасные трюки. Фильмы: «Полицейская история», «Пьяный мастер», «Час пик». В 2016 году получил почётный «Оскар».
+T:Ҳунарпеша ва устоди санъати ҷангӣ, соли 1954 дар Ҳонконг таваллуд шудааст. Ӯ кунг-фуро бо мазҳака меомезад ва худаш найрангҳои хатарнокро иҷро мекунад. Филмҳо: Police Story, Drunken Master, Rush Hour. Соли 2016 «Оскар»-и фахрӣ гирифт.
+@star|gongli|巩俐|Gong Li|Гун Ли|Гун Ли
+E:One of China's most respected film actresses, born in 1965. She became known around the world through director Zhang Yimou's films such as Red Sorghum, Raise the Red Lantern and The Story of Qiu Ju.
+R:Одна из самых уважаемых киноактрис Китая, родилась в 1965 году. Мировую известность ей принесли фильмы режиссёра Чжан Имоу: «Красный гаолян», «Подними красный фонарь», «Цю Цзюй подаёт в суд».
+T:Яке аз ҳунарпешаҳои мӯҳтарами синамои Чин, соли 1965 таваллуд шудааст. Филмҳои режиссёр Чжан Имоу, аз ҷумла Red Sorghum, Raise the Red Lantern ва The Story of Qiu Ju ӯро дар ҷаҳон машҳур карданд.
+@star|zhangziyi|章子怡|Zhang Ziyi|Чжан Цзыи|Чжан Сзыи
+E:Actress born in Beijing in 1979 and trained as a dancer. Crouching Tiger, Hidden Dragon (2000) made her an international star, followed by Hero, House of Flying Daggers and The Grandmaster.
+R:Актриса, родилась в Пекине в 1979 году, училась танцу. «Крадущийся тигр, затаившийся дракон» (2000) сделал её мировой звездой, затем были «Герой», «Дом летающих кинжалов» и «Великий мастер».
+T:Ҳунарпеша, соли 1979 дар Пекин таваллуд шудааст ва рақс омӯхтааст. Crouching Tiger, Hidden Dragon (2000) ӯро ситораи ҷаҳонӣ кард, баъд Hero, House of Flying Daggers ва The Grandmaster омаданд.
+@star|liuyifei|刘亦菲|Liu Yifei|Лю Ифэй|Лю Ифэй
+E:Actress and singer born in Wuhan in 1987. She became famous as a teenager in TV dramas based on Jin Yong's martial arts novels and later played the lead in Disney's Mulan (2020).
+R:Актриса и певица, родилась в Ухане в 1987 году. Прославилась ещё подростком в сериалах по романам Цзинь Юна, а позже сыграла главную роль в фильме Disney «Мулан» (2020).
+T:Ҳунарпеша ва сароянда, соли 1987 дар Ухан таваллуд шудааст. Дар наврасӣ бо сериалҳо аз рӯи романҳои Сзин Юн машҳур шуд ва баъд нақши асосиро дар Mulan-и Disney (2020) бозид.
+@star|wangfei|王菲|Faye Wong|Фэй Вонг|Ван Фэй
+E:Singer and actress born in Beijing in 1969, one of the most loved voices in Chinese pop music. She sings in Mandarin and Cantonese. Her clear pronunciation makes her songs good listening practice.
+R:Певица и актриса, родилась в Пекине в 1969 году, один из самых любимых голосов китайской поп-музыки. Поёт на путунхуа и кантонском. Благодаря чёткому произношению её песни хороши для аудирования.
+T:Сароянда ва ҳунарпеша, соли 1969 дар Пекин таваллуд шудааст, яке аз овозҳои дӯстдоштатарини мусиқии попи чинӣ. Бо путунхуа ва кантонӣ месарояд. Талаффузи равшани ӯ сурудҳояшро барои машқи гӯшкунӣ хуб мекунад.
+@star|langlang|郎朗|Lang Lang|Лан Лан|Лан Лан
+E:Pianist born in Shenyang in 1982. He started at three and went on to play with the world's leading orchestras. He played at the opening of the 2008 Beijing Olympics and inspired millions of children to learn piano.
+R:Пианист, родился в Шэньяне в 1982 году. Начал играть в три года, позже выступал с ведущими оркестрами мира. Играл на открытии Олимпиады 2008 года в Пекине и вдохновил миллионы детей учиться музыке.
+T:Пианинонавоз, соли 1982 дар Шэнян таваллуд шудааст. Аз сесолагӣ сар кард ва баъд бо оркестрҳои беҳтарини ҷаҳон навохт. Дар кушодашавии Олимпиадаи Пекин-2008 навохт ва миллионҳо кӯдаконро ба пианино ҳавасманд кард.
+@business|renzhengfei|任正非|Ren Zhengfei|Жэнь Чжэнфэй|Жэн Чжэнфэй
+E:Founder of Huawei. He started the company in Shenzhen in 1987, aged 43, with little money, selling phone switches. He put a large share of income into research, and Huawei became a world leader in telecom equipment.
+R:Основатель Huawei. Он открыл компанию в Шэньчжэне в 1987 году, в 43 года, почти без денег, и продавал телефонные коммутаторы. Большую часть доходов он вкладывал в исследования, и Huawei стала мировым лидером связи.
+T:Асосгузори Huawei. Ӯ ширкатро соли 1987 дар Шэнчжэн, дар 43-солагӣ, бо маблағи кам сар кард ва коммутаторҳои телефонӣ мефурӯхт. Қисми зиёди даромадро ба тадқиқот гузошт ва Huawei пешсафи ҷаҳонии таҷҳизоти алоқа шуд.
+@business|mayun|马云|Jack Ma|Джек Ма|Ҷек Ма
+E:An English teacher from Hangzhou who was rejected for many jobs. In 1999 he and 17 friends started Alibaba in his apartment. It grew into 1688, Taobao and Tmall, and changed how China shops.
+R:Учитель английского из Ханчжоу, которому много раз отказывали в работе. В 1999 году он с 17 друзьями основал Alibaba у себя в квартире. Из неё выросли 1688, Taobao и Tmall, изменившие торговлю в Китае.
+T:Муаллими забони англисӣ аз Ханчжоу, ки ӯро борҳо ба кор нагирифтанд. Соли 1999 бо 17 дӯст дар хонааш Alibaba-ро таъсис дод. Аз он 1688, Taobao ва Tmall пайдо шуданд ва тарзи хариди Чинро дигар карданд.
+@business|mahuateng|马化腾|Pony Ma|Ма Хуатэн|Ма Хуатэн
+E:Co-founder of Tencent, started in Shenzhen in 1998. Its messenger QQ came first, then WeChat in 2011, the app people in China use to chat, pay and work. He is known for speaking little in public.
+R:Сооснователь Tencent, созданной в Шэньчжэне в 1998 году. Сначала был мессенджер QQ, затем в 2011 году WeChat, где в Китае общаются, платят и работают. Известен тем, что редко выступает на публике.
+T:Яке аз асосгузорони Tencent, ки соли 1998 дар Шэнчжэн таъсис ёфт. Аввал мессенҷери QQ буд, баъд соли 2011 WeChat, ки дар Чин бо он гап мезананд, пул медиҳанд ва кор мекунанд. Ӯ дар назди мардум кам сухан мегӯяд.
+@business|leijun|雷军|Lei Jun|Лэй Цзюнь|Лэй Сзюн
+E:Founder of Xiaomi (2010). His idea was good phones at honest prices, improved with ideas from fans. The name means “millet”, a simple grain. In 2024 Xiaomi began selling electric cars.
+R:Основатель Xiaomi (2010). Его идея — хорошие телефоны по честной цене, которые улучшают вместе с фанатами. Название значит «пшено», простое зерно. В 2024 году Xiaomi начала продавать электромобили.
+T:Асосгузори Xiaomi (2010). Ғояи ӯ телефонҳои хуб бо нархи одилона буд, ки бо фикри мухлисон беҳтар мешаванд. Ном «арзан» маъно дорад, донаи оддӣ. Соли 2024 Xiaomi ба фурӯши мошинҳои барқӣ сар кард.
+@business|wangchuanfu|王传福|Wang Chuanfu|Ван Чуаньфу|Ван Чуанфу
+E:A chemist from a poor farming family who founded BYD in Shenzhen in 1995. The company made phone batteries first and moved into cars in 2003. BYD is now one of the world's biggest makers of electric vehicles.
+R:Химик из бедной крестьянской семьи, основал BYD в Шэньчжэне в 1995 году. Сначала компания делала батареи для телефонов, а в 2003 году занялась машинами. Сейчас BYD — один из крупнейших производителей электромобилей.
+T:Кимиёшинос аз оилаи камбағали деҳқон, соли 1995 дар Шэнчжэн BYD-ро таъсис дод. Ширкат аввал батареяи телефон месохт ва соли 2003 ба мошинсозӣ гузашт. Ҳоло BYD яке аз калонтарин истеҳсолкунандагони мошинҳои барқӣ аст.
+@business|dongmingzhu|董明珠|Dong Mingzhu|Дун Минчжу|Дун Минчжу
+E:She joined the air conditioner maker Gree in 1990 as a saleswoman and became its leader. As a new employee she spent weeks collecting an old debt that nobody else could. She is one of China's best-known businesswomen.
+R:Пришла в компанию Gree, производителя кондиционеров, в 1990 году продавцом и стала её руководителем. Новым сотрудником она неделями добивалась старого долга, который никто не мог вернуть. Одна из самых известных деловых женщин Китая.
+T:Соли 1990 ба ширкати кондитсионерсозии Gree ҳамчун фурӯшанда омад ва роҳбари он шуд. Ҳамчун корманди нав ҳафтаҳо қарзи кӯҳнаеро рӯёнд, ки касе гирифта наметавонист. Яке аз машҳуртарин занони соҳибкори Чин.
+@tech|gaotie|高铁|High-speed rail|Скоростные поезда|Қаторҳои баландсуръат
+E:China has the longest high-speed rail network in the world. Trains run at up to 350 km/h, so Beijing to Shanghai, about 1,300 km, takes around four and a half hours. The first such line for 350 km/h opened in 2008.
+R:В Китае самая длинная в мире сеть скоростных железных дорог. Поезда идут до 350 км/ч, и путь Пекин — Шанхай, около 1300 км, занимает примерно четыре с половиной часа. Первая линия на 350 км/ч открылась в 2008 году.
+T:Чин дарозтарин шабакаи роҳи оҳани баландсуръат дар ҷаҳон дорад. Қаторҳо то 350 км/соат мераванд ва роҳи Пекин — Шанхай, қариб 1300 км, тақрибан чору ним соат аст. Хатти аввали 350 км/соат соли 2008 кушода шуд.
+@tech|zhifu|扫码支付|QR payments|Оплата по QR-коду|Пардохт бо QR
+E:From big malls to street fruit sellers, people pay by scanning a QR code with WeChat Pay or Alipay. Many people leave home without a wallet. Foreign visitors can link a bank card too.
+R:От больших торговых центров до уличных продавцов фруктов — все платят, сканируя QR-код через WeChat Pay или Alipay. Многие выходят из дома без кошелька. Иностранцы тоже могут привязать карту.
+T:Аз марказҳои калони савдо то мевафурӯшони кӯча, ҳама бо скани QR-код тавассути WeChat Pay ё Alipay пул медиҳанд. Бисёриҳо бе ҳамён аз хона мебароянд. Хориҷиён низ корти бонкӣ пайваст карда метавонанд.
+@tech|beidou|北斗|BeiDou navigation|Навигация Бэйдоу|Навигатсияи Бэйдоу
+E:China's own satellite navigation system, completed worldwide in 2020. It works in phones, cars and ships next to GPS. The name means the Big Dipper, the stars sailors used to find north.
+R:Собственная спутниковая навигация Китая, глобально завершённая в 2020 году. Работает в телефонах, машинах и на кораблях наряду с GPS. Название — это созвездие Большой Ковш, по которому искали север.
+T:Системаи навигатсияи моҳвории худи Чин, ки соли 2020 дар сатҳи ҷаҳонӣ анҷом ёфт. Дар телефон, мошин ва киштиҳо дар баробари GPS кор мекунад. Номаш Ҳафтдодарон аст, ситораҳое, ки бо онҳо шимолро меёфтанд.
+@tech|tiangong|天宫|Tiangong space station|Космическая станция Тяньгун|Истгоҳи кайҳонии Тянгун
+E:“Heavenly Palace” is China's space station, built in orbit in 2021 and 2022. Crews live there for about six months at a time and do experiments. China sent its first person into space in 2003, Yang Liwei.
+R:«Небесный дворец» — космическая станция Китая, собранная на орбите в 2021–2022 годах. Экипажи живут там примерно по полгода и ставят опыты. Первый китайский космонавт, Ян Ливэй, полетел в 2003 году.
+T:«Қасри осмонӣ» истгоҳи кайҳонии Чин аст, ки солҳои 2021–2022 дар мадор сохта шуд. Экипажҳо он ҷо тақрибан ним сол зиндагӣ ва таҷриба мекунанд. Аввалин кайҳоннаварди Чин Ян Ливэй соли 2003 парвоз кард.
+@tech|sidafaming|四大发明|Four great inventions|Четыре великих изобретения|Чор ихтирои бузург
+E:Paper, printing, gunpowder and the compass came from ancient China and changed the world. Papermaking spread west along the Silk Road through Samarkand in the 8th century.
+R:Бумага, печать, порох и компас пришли из древнего Китая и изменили мир. Производство бумаги распространилось на запад по Шёлковому пути через Самарканд в VIII веке.
+T:Коғаз, чоп, борут ва қутбнамо аз Чини қадим омада, ҷаҳонро дигар карданд. Коғазсозӣ дар асри VIII бо Роҳи абрешим тавассути Самарқанд ба ғарб паҳн шуд.
+@history|shang|商朝|Shang: the first writing|Шан: первая письменность|Шан: аввалин хат
+E:About 1600–1046 BC. Priests carved questions to their ancestors on bones and turtle shells. These oracle bones are the oldest known Chinese writing, and some characters, like 日 and 山, can still be recognised.
+R:Около 1600–1046 годов до н. э. Жрецы вырезали вопросы к предкам на костях и панцирях черепах. Это древнейшее известное китайское письмо, и некоторые знаки, например 日 и 山, узнаваемы до сих пор.
+T:Тақрибан солҳои 1600–1046 пеш аз милод. Коҳинон саволҳо ба гузаштагонро дар устухон ва косаи сангпушт меканданд. Ин қадимтарин хати маълуми чинӣ аст ва баъзе аломатҳо, мисли 日 ва 山, то ҳол шинохта мешаванд.
+@history|qin|秦朝|Qin: one empire|Цинь: одна империя|Син: як империя
+E:221–206 BC. Seven states became one empire with one script, one currency and one size for cart axles. The dynasty lasted only 15 years, but the idea of a united China stayed.
+R:221–206 годы до н. э. Семь царств стали одной империей с единым письмом, деньгами и шириной осей повозок. Династия продержалась всего 15 лет, но идея единого Китая осталась.
+T:Солҳои 221–206 пеш аз милод. Ҳафт давлат як империя бо як хат, як пул ва як андозаи тири аробаҳо шуданд. Сулола ҳамагӣ 15 сол истод, вале ғояи Чини ягона боқӣ монд.
+@history|han|汉朝|Han: the Silk Road|Хань: Шёлковый путь|Хан: Роҳи абрешим
+E:206 BC – AD 220. A long golden age that gave its name to the Han people, 汉语 (Chinese language) and 汉字 (characters). Caravans linked Chang'an with Central Asia, Persia and Rome.
+R:206 год до н. э. — 220 год н. э. Долгий золотой век, давший имя народу хань, языку 汉语 и иероглифам 汉字. Караваны связали Чанъань с Центральной Азией, Персией и Римом.
+T:206 пеш аз милод — 220 милодӣ. Асри тиллоии дароз, ки ба халқи хан, забони 汉语 ва хати 汉字 ном дод. Корвонҳо Чанъанро бо Осиёи Марказӣ, Форс ва Рум пайвастанд.
+@history|tang|唐朝|Tang: open to the world|Тан: открытость миру|Тан: кушода ба ҷаҳон
+E:618–907. Chang'an was one of the biggest cities on earth, with about a million people. Sogdian merchants from the area of today's Tajikistan and Uzbekistan traded there. Poetry flourished with Li Bai and Du Fu.
+R:618–907 годы. Чанъань был одним из крупнейших городов мира, около миллиона жителей. Там торговали согдийские купцы с земель нынешних Таджикистана и Узбекистана. Расцвела поэзия Ли Бо и Ду Фу.
+T:Солҳои 618–907. Чанъан бо қариб як миллион аҳолӣ яке аз калонтарин шаҳрҳои ҷаҳон буд. Тоҷирони суғдӣ аз сарзамини Тоҷикистон ва Ӯзбекистони имрӯза он ҷо савдо мекарданд. Шеъри Ли Бай ва Ду Фу гул кард.
+@history|song|宋朝|Song: inventions and markets|Сун: изобретения и рынки|Сун: ихтироот ва бозорҳо
+E:960–1279. Printing, the compass at sea and gunpowder developed fast. Cities had restaurants and night markets, and the state issued some of the world's first paper money, called jiaozi (交子).
+R:960–1279 годы. Быстро развивались печать, морской компас и порох. В городах были рестораны и ночные рынки, а государство выпустило одни из первых в мире бумажных денег, цзяоцзы (交子).
+T:Солҳои 960–1279. Чоп, қутбнамои баҳрӣ ва борут зуд инкишоф ёфтанд. Дар шаҳрҳо тарабхонаҳо ва бозорҳои шабона буданд ва давлат яке аз аввалин пулҳои коғазии ҷаҳон, сзяосзы (交子)-ро баровард.
+@history|mingqing|明清|Ming and Qing|Мин и Цин|Мин ва Син
+E:1368–1912. The Ming built the Forbidden City and most of the Great Wall seen today. The Qing were led by the Manchus and ruled the last empire, until the last emperor, Puyi, gave up the throne in 1912.
+R:1368–1912 годы. При Мин построили Запретный город и большую часть нынешней Великой стены. Цин возглавляли маньчжуры, это была последняя империя: в 1912 году отрёкся последний император Пуи.
+T:Солҳои 1368–1912. Дар замони Мин Шаҳри мамнӯъ ва қисми зиёди Девори бузурги имрӯза сохта шуд. Синро манҷуриён роҳбарӣ мекарданд ва ин империяи охирин буд: соли 1912 императори охирин Пуи аз тахт даст кашид.
+@chengyu|huashetianzu|画蛇添足|Draw a snake and add feet|Рисовать змее ноги|Ба мор пой кашидан
+E:Meaning: to spoil something by adding what isn't needed. Story: in the state of Chu, men raced to draw a snake; the winner would get a jug of wine. The fastest had time left, so he added feet. Another man took the wine: a snake has no feet.
+R:Смысл: испортить дело лишним. История: в царстве Чу соревновались, кто быстрее нарисует змею, приз — кувшин вина. Самый быстрый от нечего делать пририсовал ноги. Вино забрал другой: у змеи нет ног.
+T:Маъно: бо чизи зиёдатӣ корро вайрон кардан. Қисса: дар давлати Чу мусобиқа карданд, ки кӣ морро тезтар мекашад, мукофот кӯзаи май буд. Тезтарин вақти зиёд дошт ва ба мор пой кашид. Майро дигаре гирифт: мор пой надорад.
+@chengyu|shouzhudaitu|守株待兔|Wait by a stump for rabbits|Ждать зайца у пня|Дар назди кунда харгӯш интизор шудан
+E:Meaning: to wait for luck instead of working. Story: a farmer of Song saw a rabbit run into a tree stump and die. He dropped his tools and sat by the stump every day waiting for another one. None came, and his field was lost.
+R:Смысл: ждать удачи вместо работы. История: крестьянин из царства Сун увидел, как заяц налетел на пень и погиб. Он бросил работу и каждый день ждал у пня нового зайца. Заяц не пришёл, а поле заросло.
+T:Маъно: ба ҷои кор кардан бахтро интизор шудан. Қисса: деҳқоне аз давлати Сун дид, ки харгӯш ба кунда бархӯрда мурд. Ӯ корро партофт ва ҳар рӯз дар назди кунда нишаст. Харгӯши дигар наомад ва киштзораш нобуд шуд.
+@chengyu|jingdizhiwa|井底之蛙|A frog at the bottom of a well|Лягушка на дне колодца|Қурбоққаи қаъри чоҳ
+E:Meaning: a person who sees only a small part of the world. Story, from Zhuangzi: a frog boasted about his fine well to a turtle from the Eastern Sea. When the turtle described the ocean, the frog had nothing to say.
+R:Смысл: человек с узким взглядом на мир. История из «Чжуан-цзы»: лягушка хвалилась своим колодцем перед черепахой из Восточного моря. Когда черепаха рассказала об океане, лягушке нечего было сказать.
+T:Маъно: шахсе, ки танҳо қисми хурди ҷаҳонро мебинад. Қисса аз «Чжуан-сзы»: қурбоққа дар назди сангпушти Баҳри Шарқӣ бо чоҳаш фахр мекард. Вақте сангпушт дар бораи уқёнус гуфт, қурбоққа ҳарфе наёфт.
+@chengyu|wangyangbulao|亡羊补牢|Mend the pen after losing a sheep|Чинить загон, потеряв овцу|Баъди гум шудани гӯсфанд оғилро таъмир кардан
+E:Meaning: it is never too late to fix a mistake. Story: a man lost a sheep through a hole in the pen but ignored his neighbour's advice. The wolf came again. Only then did he mend the hole, and he lost no more.
+R:Смысл: исправить ошибку никогда не поздно. История: через дыру в загоне пропала овца, но хозяин не послушал соседа. Волк пришёл снова. Тогда он заделал дыру и больше овец не терял.
+T:Маъно: ислоҳи хато ҳеҷ гоҳ дер нест. Қисса: аз сӯрохии оғил як гӯсфанд гум шуд, вале соҳибаш ба маслиҳати ҳамсоя гӯш надод. Гург боз омад. Баъд ӯ сӯрохиро маҳкам кард ва дигар гӯсфанд гум накард.
+@chengyu|zixiangmaodun|自相矛盾|Spear against shield|Копьё против щита|Найза бар зидди сипар
+E:Meaning: to contradict yourself. Story: a seller said his spear could break any shield, and his shield could stop any spear. Someone asked: what if your spear hits your shield? The modern word 矛盾 (contradiction) comes from this.
+R:Смысл: противоречить самому себе. История: торговец хвалил копьё, пробивающее любой щит, и щит, который не пробить. Его спросили: а если ударить твоим копьём в твой щит? Отсюда слово 矛盾 (противоречие).
+T:Маъно: ба худ мухолифат кардан. Қисса: фурӯшанда мегуфт, ки найзааш ҳар сипарро мешиканад ва сипарашро ягон найза намешиканад. Пурсиданд: агар найзаат ба сипарат занад чӣ? Калимаи 矛盾 (зиддият) аз ҳамин ҷост.
+@chengyu|saiwengshima|塞翁失马|The old man lost his horse|Старик потерял коня|Пирамард аспашро гум кард
+E:Meaning: bad luck may turn out good. Story: an old man's horse ran away, then came back with a fine wild horse. His son rode it and broke his leg, and so was not sent to war. Each time the old man said: who knows if it is good or bad?
+R:Смысл: беда может обернуться удачей. История: у старика убежал конь, а потом вернулся с прекрасным диким конём. Сын упал с него, сломал ногу и поэтому не попал на войну. Старик каждый раз говорил: кто знает, к добру ли это?
+T:Маъно: бадбахтӣ метавонад ба некӣ гардад. Қисса: аспи пирамард гурехт, баъд бо аспи ваҳшии хуб баргашт. Писараш аз он афтода пояш шикаст ва ба ҷанг нарафт. Пирамард ҳар бор мегуфт: кӣ медонад, ин хуб аст ё бад?
+@chengyu|yugongyishan|愚公移山|The foolish old man moves mountains|Юй-гун передвигает горы|Юй-гун кӯҳҳоро мекӯчонад
+E:Meaning: with patience anything is possible. Story: two mountains blocked an old man's door, so he began to dig. People laughed. He said: I will die, but my sons and grandsons will dig on, and mountains do not grow.
+R:Смысл: терпением можно добиться всего. История: две горы закрывали старику дорогу, и он начал копать. Люди смеялись. Он ответил: я умру, но сыновья и внуки продолжат, а горы не растут.
+T:Маъно: бо сабр ҳама чиз имконпазир аст. Қисса: ду кӯҳ роҳи пирамардро баста буданд ва ӯ ба кандан сар кард. Мардум хандиданд. Ӯ гуфт: ман мемирам, вале писарону набераҳоям идома медиҳанд, кӯҳ бошад калон намешавад.
+@chengyu|hujiahuwei|狐假虎威|The fox borrows the tiger's power|Лиса пользуется силой тигра|Рӯбоҳ аз қудрати бабр истифода мебарад
+E:Meaning: to frighten others using someone else's power. Story: a tiger caught a fox. The fox said: heaven made me king, walk behind me and see. All animals ran away, and the tiger did not understand they feared him, not the fox.
+R:Смысл: пугать других чужой силой. История: тигр поймал лису. Лиса сказала: небо сделало меня царём, иди за мной и увидишь. Звери разбежались, а тигр не понял, что боялись его, а не лису.
+T:Маъно: бо қудрати дигарон тарсондан. Қисса: бабр рӯбоҳро дошт. Рӯбоҳ гуфт: осмон маро шоҳ кардааст, аз пасам биё ва бубин. Ҳайвонҳо гурехтанд ва бабр нафаҳмид, ки аз худи ӯ метарсанд, на аз рӯбоҳ.
+@chengyu|beigongsheying|杯弓蛇影|A bow's shadow taken for a snake|Тень лука как змея в чаше|Сояи камон чун мор дар коса
+E:Meaning: to be scared by your own imagination. Story: a guest saw a snake in his cup and fell ill with fear. His host found it was the reflection of a bow hanging on the wall. When the guest learned this, he got well.
+R:Смысл: бояться собственных выдумок. История: гость увидел в чаше змею и заболел от страха. Хозяин понял, что это отражение лука, висевшего на стене. Узнав об этом, гость сразу выздоровел.
+T:Маъно: аз хаёли худ тарсидан. Қисса: меҳмон дар косааш мор дид ва аз тарс бемор шуд. Соҳибхона фаҳмид, ки ин акси камони дар девор овезон аст. Меҳмон инро фаҳмида, сиҳат шуд.
+@chengyu|duiniutanqin|对牛弹琴|Play music to a cow|Играть на цине корове|Ба гов соз навохтан
+E:Meaning: to speak to the wrong audience. Story: a musician played beautiful music to a cow, which just kept eating grass. When he copied the sound of flies and calves, the cow lifted its ears. Choose words your listener understands.
+R:Смысл: говорить не с тем слушателем. История: музыкант играл корове прекрасную музыку, а она жевала траву. Когда он изобразил жужжание мух и мычание телёнка, корова подняла уши. Говорите понятно для слушателя.
+T:Маъно: бо шунавандаи номувофиқ гап задан. Қисса: навозанда ба гов мусиқии зебо навохт, вале гов алаф мехӯрд. Вақте садои магасу гӯсоларо навохт, гов гӯшашро бардошт. Бо сухане гап занед, ки шунаванда мефаҳмад.
+@saying|qianli|千里之行，始于足下|A journey of a thousand li starts with one step|Путь в тысячу ли начинается с первого шага|Роҳи ҳазорли аз як қадам сар мешавад
+E:From the Dao De Jing, chapter 64. Laozi says big things grow from small ones: a great tree from a tiny shoot, a tall tower from a basket of earth. A li is about half a kilometre. Perfect for a language learner.
+R:Из «Дао дэ цзин», глава 64. Лао-цзы говорит, что большое растёт из малого: дерево из ростка, башня из горсти земли. Ли — около полукилометра. Идеально для тех, кто учит язык.
+T:Аз «Дао дэ сзин», боби 64. Лао-сзы мегӯяд, ки чизи калон аз хурд мерӯяд: дарахт аз навда, бурҷ аз як сабад хок. Ли тақрибан ним километр аст. Барои забономӯз сухани беҳтарин.
+@saying|sanren|三人行，必有我师|Among three people, one can teach me|Среди троих найдётся мой учитель|Дар байни се кас муаллими ман ҳаст
+E:Confucius in the Analects, book 7. He adds: choose what is good in others and follow it, and where you see faults, correct them in yourself. Everyone you meet can teach you something.
+R:Конфуций, «Лунь юй», глава 7. Он добавляет: выбери в людях хорошее и следуй ему, а увидев плохое, исправь это в себе. Каждый встречный может чему-то научить.
+T:Конфутсий, «Лун юй», боби 7. Ӯ илова мекунад: хубии дигаронро интихоб карда пайравӣ кун ва камбудиро дида, онро дар худ ислоҳ кун. Ҳар шахс чизе омӯхта метавонад.
+@saying|xueersi|学而不思则罔，思而不学则殆|Learn and think|Учиться и думать|Омӯз ва фикр кун
+E:Confucius, Analects, book 2: learning without thinking leaves you lost, and thinking without learning is dangerous. That is why Hanora mixes new words with games that make you use them.
+R:Конфуций, «Лунь юй», глава 2: учиться без размышлений бесполезно, а размышлять без учёбы опасно. Поэтому в Hanora новые слова сразу идут вместе с играми, где их нужно применять.
+T:Конфутсий, «Лун юй», боби 2: омӯхтани бе фикр саргардонӣ аст ва фикри бе омӯзиш хатарнок. Аз ин рӯ дар Hanora калимаҳои нав бо бозиҳое меоянд, ки онҳоро истифода мебаред.
+@saying|jisuobuyu|己所不欲，勿施于人|Don't do to others what you don't want|Не делай другим того, чего не желаешь себе|Он чи ба худ раво набинӣ, ба дигарон макун
+E:Confucius was asked for one word to follow all one's life. He answered: perhaps 恕 (consideration), and explained it with this line. Many cultures have the same golden rule.
+R:Конфуция попросили назвать одно слово, которому можно следовать всю жизнь. Он ответил: пожалуй, 恕 (снисхождение), и объяснил его этой фразой. Такое золотое правило есть во многих культурах.
+T:Аз Конфутсий пурсиданд, ки кадом як калима роҳнамои тамоми умр шуда метавонад. Ӯ гуфт: шояд 恕 (дигаронро фаҳмидан) ва онро бо ин ҷумла шарҳ дод. Чунин қоидаи тиллоӣ дар бисёр фарҳангҳо ҳаст.
+@saying|zhijizhibi|知己知彼，百战不殆|Know yourself and the other side|Знай себя и противника|Худ ва рақибро бишнос
+E:From The Art of War: know both sides and you will not be in danger in a hundred battles. Today people use it about business, sport and exams: know your weak points and know the test.
+R:Из «Искусства войны»: зная обе стороны, не окажешься в опасности и в сотне битв. Сегодня так говорят о бизнесе, спорте и экзаменах: знай свои слабые места и знай сам экзамен.
+T:Аз «Санъати ҷанг»: агар ҳарду тарафро донӣ, дар сад набард хатар надорӣ. Имрӯз инро дар бораи тиҷорат, варзиш ва имтиҳон мегӯянд: ҷойҳои сусти худ ва худи имтиҳонро бишнос.
+@saying|huodaolao|活到老，学到老|Live and learn to old age|Век живи — век учись|Аз гаҳвора то гӯр дониш биҷӯй
+E:A popular folk saying: learn as long as you live. It is a good answer when someone says they are too old to start Chinese.
+R:Народная поговорка: учись, пока живёшь. Хороший ответ тому, кто говорит, что уже поздно начинать китайский.
+T:Зарбулмасали халқӣ: то зиндаӣ, омӯз. Ҷавоби хуб ба касе, ки мегӯяд барои сар кардани забони чинӣ дер шудааст.

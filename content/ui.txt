@@ -1,0 +1,260 @@
+@en|English
+@ru|Русский
+@tg|Тоҷикӣ
+tagline|Learn Chinese in your own language|Китайский на твоём языке|Забони чиниро бо забони худат омӯз
+learn|Learn|Учёба|Омӯзиш
+games|Games|Игры|Бозиҳо
+china|China|Китай|Чин
+ranks|Rankings|Рейтинг|Рейтинг
+me|Me|Профиль|Профил
+days|days|дн.|рӯз
+min|min|мин|дақ
+h|h|ч|с
+today|Today|Сегодня|Имрӯз
+words_learned|words learned|слов выучено|калима омӯхта шуд
+no_voice|Your phone has no Chinese voice yet. In the phone settings, open Text-to-speech and download Chinese (Mandarin).|На телефоне нет китайского голоса. В настройках телефона откройте «Синтез речи» и скачайте китайский (путунхуа).|Дар телефон овози чинӣ нест. Дар танзимоти телефон қисми «Синтези нутқ»-ро кушоед ва забони чиниро (путунхуа) бор кунед.
+review|Review|Повторение|Такрор
+words_due|words to repeat now|слов пора повторить|калима барои такрор
+grammar|Grammar|Грамматика|Грамматика
+hsk_test|HSK practice test|Пробный тест HSK|Санҷиши машқии HSK
+start|Start|Начать|Сар кардан
+lesson|Lesson|Урок|Дарс
+words|Words|Слова|Калимаҳо
+sentences|Sentences|Предложения|Ҷумлаҳо
+examples|Examples|Примеры|Мисолҳо
+practice|Practise|Потренироваться|Машқ кардан
+write_chars|Write the characters|Писать иероглифы|Навиштани иероглифҳо
+write_help|Draw the stroke that starts at the red dot, then go on in order.|Проведите черту от красной точки, затем продолжайте по порядку.|Хатро аз нуқтаи сурх кашед, баъд бо тартиб давом диҳед.
+write_retry|Not quite. Follow the yellow stroke from the red dot.|Не совсем. Ведите по жёлтой черте от красной точки.|На он қадар. Аз нуқтаи сурх аз рӯи хати зард кашед.
+new_word|New word|Новое слово|Калимаи нав
+q_hear|What did you hear?|Что вы услышали?|Чӣ шунидед?
+q_meaning|What does it mean?|Что это значит?|Ин чӣ маъно дорад?
+q_character|Choose the Chinese word|Выберите китайское слово|Калимаи чиниро интихоб кунед
+q_tone|Listen: which tones are right?|Послушайте: какие тоны верные?|Гӯш кунед: кадом оҳангҳо дурустанд?
+q_blank|Which word is missing?|Какого слова не хватает?|Кадом калима намерасад?
+q_order|Build the sentence in Chinese|Соберите предложение по-китайски|Ҷумларо бо чинӣ созед
+listen|Listen|Слушать|Гӯш кардан
+slow|Listen slowly|Слушать медленно|Оҳиста гӯш кардан
+check|Check|Проверить|Санҷидан
+next|Next|Дальше|Оянда
+skip|Skip|Пропустить|Гузарондан
+correct|Correct|Верно|Дуруст
+not_quite|Not quite|Не совсем|На он қадар
+done|Done|Готово|Тайёр
+again|Again|Ещё раз|Бори дигар
+yes|Yes|Да|Ҳа
+no|No|Нет|Не
+nothing_here|Nothing to practise here yet.|Здесь пока нечего повторять.|Ҳоло ин ҷо барои машқ чизе нест.
+r_great|Excellent! These words are yours.|Отлично! Эти слова теперь ваши.|Олӣ! Ин калимаҳо акнун аз они шумоанд.
+r_good|Good work. One more round will fix it.|Хорошо. Ещё один раз, и запомнится.|Хуб. Боз як бор ва дар ёд мемонад.
+r_try|加油 (jiāyóu) means “keep going”. Try once more.|加油 (jiāyóu) значит «вперёд!». Попробуйте ещё раз.|加油 (jiāyóu) маънои «ба пеш!» дорад. Боз як бор кӯшиш кунед.
+g_tone|Tone Master|Мастер тонов|Устоди оҳангҳо
+g_tone_about|Hear a word and find its tones|Услышьте слово и найдите его тоны|Калимаро шунавед ва оҳангашро ёбед
+g_match|Match pairs|Найди пару|Ҷуфташро ёб
+g_match_about|Join characters and meanings|Соедините иероглифы и значения|Иероглифу маъноро пайваст кунед
+g_listen|Sharp ears|Острый слух|Гӯши тез
+g_listen_about|Understand words and sentences by ear|Понимайте слова и фразы на слух|Калимаву ҷумлаҳоро бо гӯш фаҳмед
+g_order|Sentence builder|Собери фразу|Ҷумла соз
+g_order_about|Put the words in Chinese order|Расставьте слова в китайском порядке|Калимаҳоро бо тартиби чинӣ гузоред
+g_speed|60 seconds|60 секунд|60 сония
+g_speed_about|Right or wrong? Answer fast|Верно или нет? Отвечайте быстро|Дуруст ё нодуруст? Тез ҷавоб диҳед
+g_write|Brush hand|Рука мастера|Дасти хаттот
+g_write_about|Write characters stroke by stroke|Пишите иероглифы черта за чертой|Иероглифҳоро хат ба хат нависед
+exam_about|30 questions: 15 listening, 15 reading. You see the answers only at the end. This is practice in the style of HSK, not an official paper.|30 вопросов: 15 на слух и 15 на чтение. Ответы видны только в конце. Это тренировка в стиле HSK, а не официальный вариант.|30 савол: 15 барои гӯшкунӣ ва 15 барои хониш. Ҷавобҳо танҳо дар охир намоён мешаванд. Ин машқ ба тарзи HSK аст, на варианти расмӣ.
+listening|Listening|Аудирование|Гӯшкунӣ
+reading|Reading|Чтение|Хониш
+exam_pass|Passed. 120 of 200 is the pass mark here.|Сдано. Проходной балл здесь 120 из 200.|Гузаштед. Холи гузариш ин ҷо 120 аз 200 аст.
+exam_fail|Not yet. You need 120 of 200. Go through the mistakes below.|Пока нет. Нужно 120 из 200. Разберите ошибки ниже.|Ҳоло не. 120 аз 200 лозим аст. Хатоҳои зеринро бинед.
+mistakes|To review|Что повторить|Барои такрор
+s_culture|Culture|Культура|Фарҳанг
+s_city|Cities|Города|Шаҳрҳо
+s_chengyu|Chengyu|Чэнъюй|Чэнюй
+s_saying|Sayings|Изречения|Ҳикматҳо
+s_people|Great people|Великие люди|Бузургон
+s_history|History|История|Таърих
+s_tech|Technology|Технологии|Технология
+s_star|Stars|Звёзды|Ситораҳо
+s_business|Business|Бизнес|Соҳибкорон
+rank_vocabulary|Vocabulary|Слова|Калимаҳо
+rank_grammar|Grammar|Грамматика|Грамматика
+rank_games|Games|Игры|Бозиҳо
+rank_tests|Tests|Тесты|Санҷишҳо
+rank_hours|Study time|Время учёбы|Вақти омӯзиш
+world|World|Весь мир|Ҷаҳон
+your_place|Your place|Ваше место|Ҷойи шумо
+out_of|out of|из|аз
+ranks_offline|Rankings need an account and internet. Your lessons work without them.|Для рейтинга нужны аккаунт и интернет. Уроки работают и без них.|Барои рейтинг ҳисоб ва интернет лозим аст. Дарсҳо бе онҳо ҳам кор мекунанд.
+no_internet|Couldn't connect. Check the internet and try again.|Не удалось подключиться. Проверьте интернет и попробуйте снова.|Пайваст нашуд. Интернетро санҷед ва бори дигар кӯшиш кунед.
+your_country|Your country|Ваша страна|Кишвари шумо
+country_why|For the ranking of learners in your country.|Для рейтинга учеников вашей страны.|Барои рейтинги омӯзандагони кишвари шумо.
+other_country|Another country|Другая страна|Кишвари дигар
+account_why|With an account your progress is saved and you join the rankings.|С аккаунтом прогресс сохраняется, и вы участвуете в рейтинге.|Бо ҳисоб пешрафти шумо нигоҳ дошта мешавад ва шумо ба рейтинг дохил мешавед.
+start_now|Start without an account|Начать без аккаунта|Бе ҳисоб сар кардан
+sign_in|Sign in|Войти|Даромадан
+email|Email|Эл. почта|Почтаи электронӣ
+password|Password|Пароль|Рамз
+save_progress|You are a guest. Create an account to keep your progress.|Вы гость. Создайте аккаунт, чтобы сохранить прогресс.|Шумо меҳмон ҳастед. Барои нигоҳ доштани пешрафт ҳисоб кушоед.
+study_time|study time|время учёбы|вақти омӯзиш
+days_in_row|days in a row|дней подряд|рӯз пай дар пай
+username|Username|Имя пользователя|Номи корбар
+username_rule|3–20 Latin letters, numbers or _|3–20 латинских букв, цифр или _|3–20 ҳарфи лотинӣ, рақам ё _
+username_taken|This name is taken. Try another one.|Это имя занято. Попробуйте другое.|Ин ном банд аст. Номи дигар интихоб кунед.
+language|Language|Язык|Забон
+licenses|Licences and sources|Лицензии и источники|Иҷозатномаҳо ва манбаъҳо
+credits|Word lists: complete-hsk-vocabulary (MIT). Strokes: Make Me a Hanzi, Hanzi Writer (Arphic Public License). Fonts: Onest, LXGW WenKai, Ma Shan Zheng (SIL Open Font License).|Списки слов: complete-hsk-vocabulary (MIT). Порядок черт: Make Me a Hanzi, Hanzi Writer (Arphic Public License). Шрифты: Onest, LXGW WenKai, Ma Shan Zheng (SIL Open Font License).|Рӯйхати калимаҳо: complete-hsk-vocabulary (MIT). Тартиби хатҳо: Make Me a Hanzi, Hanzi Writer (Arphic Public License). Ҳуруфҳо: Onest, LXGW WenKai, Ma Shan Zheng (SIL Open Font License).
+sign_out|Sign out|Выйти|Баромадан
+sign_out_about|Your progress stays in your account.|Прогресс останется в вашем аккаунте.|Пешрафт дар ҳисоби шумо мемонад.
+delete_account|Delete account|Удалить аккаунт|Нест кардани ҳисоб
+delete_about|This deletes your progress, points and account for good.|Прогресс, очки и аккаунт будут удалены навсегда.|Пешрафт, холҳо ва ҳисоби шумо барои ҳамеша нест мешаванд.
+cancel|Cancel|Отмена|Бекор кардан
+save|Save|Сохранить|Нигоҳ доштан
+look|Appearance|Оформление|Намуди барнома
+look_system|Same as the phone|Как на телефоне|Мисли телефон
+look_light|Light|Светлое|Равшан
+look_dark|Dark|Тёмное|Торик
+hello_0|What shall we learn today?|Что учим сегодня?|Имрӯз чӣ меомӯзем?
+hello_1|Slowly, no hurry|Не спеши, всё получится|Оҳиста, шитоб накун
+hello_2|You are great!|Ты молодец!|Ту офарин!
+hello_3|Go on, learn a bit more|Давай, ещё немного|Биё, боз каме омӯз
+hello_4|Long time no see!|Давно не виделись!|Дер боз надидаам!
+hello_5|Listen a little, speak a little|Послушай и повтори|Гӯш кун ва такрор кун
+hello_6|Let's learn Chinese together|Давай учить китайский вместе|Биё якҷоя чинӣ меомӯзем
+quests|Today's quests|Задания на сегодня|Вазифаҳои имрӯз
+quests_done|All done. See you tomorrow!|Всё готово. До завтра!|Ҳамааш тайёр. То пагоҳ!
+quest_lessons|Finish 1 lesson|Пройти 1 урок|1 дарсро тамом кардан
+quest_correct|Give 25 right answers|Дать 25 верных ответов|25 ҷавоби дуруст додан
+quest_games|Play 2 games|Сыграть 2 игры|2 бозӣ кардан
+quest_minutes|Study for 10 minutes|Заниматься 10 минут|10 дақиқа омӯхтан
+quest_perfect|Finish 1 round without mistakes|Пройти 1 раунд без ошибок|1 даврро бе хато гузаштан
+badges|Badges|Награды|Нишонҳо
+new_badge|New badge!|Новая награда!|Нишони нав!
+badge_first|First lesson|Первый урок|Дарси аввал
+badge_words50|50 words|50 слов|50 калима
+badge_words300|300 words|300 слов|300 калима
+badge_words900|900 words|900 слов|900 калима
+badge_streak3|3 days in a row|3 дня подряд|3 рӯз пай дар пай
+badge_streak7|7 days in a row|7 дней подряд|7 рӯз пай дар пай
+badge_streak30|30 days in a row|30 дней подряд|30 рӯз пай дар пай
+badge_grammar10|10 grammar lessons|10 уроков грамматики|10 дарси грамматика
+badge_games25|25 games|25 игр|25 бозӣ
+badge_perfect10|10 perfect rounds|10 раундов без ошибок|10 даври бехато
+badge_exam|Practice test passed|Пробный тест сдан|Санҷиш супорида шуд
+badge_hours10|10 hours of study|10 часов учёбы|10 соат омӯзиш
+calendar|Study calendar|Календарь занятий|Тақвими омӯзиш
+settings|Settings|Настройки|Танзимот
+dictionary|Dictionary|Словарь|Луғат
+search_hint|Characters, pinyin or meaning|Иероглиф, пиньинь или перевод|Иероглиф, пинйин ё маъно
+all|All|Все|Ҳама
+favourites|My words|Мои слова|Калимаҳои ман
+no_favourites|Tap the heart on any word and it will wait for you here.|Нажмите на сердечко у слова, и оно появится здесь.|Дар саҳифаи калима дилчаро пахш кунед ва он ин ҷо пайдо мешавад.
+not_found|No such word yet. Try pinyin without tones, for example pengyou.|Такого слова пока нет. Попробуйте пиньинь без тонов, например pengyou.|Чунин калима ҳоло нест. Пинйинро бе оҳанг нависед, масалан pengyou.
+memory|Memory|Память|Хотира
+stroke_order|Stroke order|Порядок черт|Тартиби хатҳо
+g_idiom|Chengyu quest|Загадки чэнъюй|Муаммои чэнюй
+g_idiom_about|Guess the four-character saying|Угадайте выражение из четырёх иероглифов|Ибораи чориероглифаро ёбед
+q_idiom|Which chengyu is it?|Какой это чэнъюй?|Ин кадом чэнюй аст?
+leave|Leave|Выйти|Баромадан
+stay|Keep learning|Продолжить|Давом додан
+leave_title|Leave the lesson?|Выйти из урока?|Аз дарс мебароед?
+leave_about|The answers from this round won't be saved.|Ответы этого раунда не сохранятся.|Ҷавобҳои ин давр нигоҳ дошта намешаванд.
+dont_say|Don't say|Не говорите|Нагӯед
+do_say|Say|Говорите|Гӯед
+q_mistake|Which one is correct?|Какой вариант верный?|Кадомаш дуруст аст?
+of|of|из|аз
+badge_words1800|1800 words|1800 слов|1800 калима
+badge_grammar50|All grammar|Вся грамматика|Тамоми грамматика
+badge_hours100|100 hours of study|100 часов учёбы|100 соат омӯзиш
+my_level|My HSK level|Мой уровень HSK|Сатҳи HSK-и ман
+partners|Study partners|Партнёры по учёбе|Шарикони омӯзиш
+partners_about|Find friends and challenge them|Найди друзей и вызови на дуэль|Дӯстонро ёб ва ба мусобиқа даъват кун
+partners_account|To add friends and play challenges you need a free account.|Чтобы добавлять друзей и играть дуэли, нужен бесплатный аккаунт.|Барои илова кардани дӯстон ва мусобиқа ҳисоби ройгон лозим аст.
+friends|Friends|Друзья|Дӯстон
+challenges|Challenges|Дуэли|Мусобиқаҳо
+find_people|Find people|Найти людей|Ёфтани одамон
+find_about|See people who learn at your level. They will see only your username, country, HSK level, vocabulary points and study time. There is no chat. You can turn this off at any time.|Посмотрите, кто учится на вашем уровне. Другие увидят только ваше имя, страну, уровень HSK, очки за слова и время учёбы. Чата нет. Отключить можно в любой момент.|Бинед, ки кӣ дар сатҳи шумо меомӯзад. Дигарон танҳо номи корбар, кишвар, сатҳи HSK, холи калимаҳо ва вақти омӯзиши шуморо мебинанд. Чат нест. Ҳар вақт хомӯш кардан мумкин.
+find_turn_on|Let others find me|Меня можно найти|Маро ёфтан мумкин
+find_turn_off|Stop showing me to others|Больше не показывать меня|Дигар маро нишон надиҳед
+nobody_found|Nobody here yet. Try another level, or invite a friend by username.|Здесь пока никого. Попробуйте другой уровень или добавьте друга по имени.|Ҳоло касе нест. Сатҳи дигарро санҷед ё дӯстро бо номи корбар илова кунед.
+no_friends|No friends yet. Type a friend's username above, or look for people at your level.|Друзей пока нет. Введите имя друга выше или найдите людей своего уровня.|Ҳоло дӯст нест. Номи корбари дӯстро дар боло нависед ё одамони сатҳи худро ёбед.
+friend_name|Friend's username|Имя друга в Hanora|Номи корбари дӯст
+add_friend|Add friend|Добавить в друзья|Ба дӯстон илова кардан
+choose_name|Choose a username so friends can find you.|Выберите имя, чтобы друзья вас нашли.|Номи корбар интихоб кунед, то дӯстон шуморо ёбанд.
+wants_friend|wants to be your friend|хочет дружить|мехоҳад дӯст шавад
+request_sent|Request sent|Запрос отправлен|Дархост фиристода шуд
+accept|Accept|Принять|Қабул
+decline|Decline|Отклонить|Рад кардан
+this_week|this week|за неделю|дар ин ҳафта
+more|More|Ещё|Дигар
+remove|Remove|Удалить|Хориҷ кардан
+block|Block|Заблокировать|Бастан
+unblock|Unblock|Разблокировать|Кушодан
+block_about|This person will no longer be able to find you, add you or challenge you. They won't be told.|Этот человек больше не сможет найти, добавить или вызвать вас. Он об этом не узнает.|Ин шахс дигар шуморо ёфта, илова ё даъват карда наметавонад. Ба ӯ хабар дода намешавад.
+blocked_people|Blocked people|Заблокированные|Басташудагон
+nobody_blocked|You haven't blocked anyone.|Вы никого не заблокировали.|Шумо касеро набастаед.
+report|Report|Пожаловаться|Шикоят кардан
+report_name|Bad username|Плохое имя|Номи нолоиқ
+report_cheating|Cheating|Обман в игре|Қаллобӣ
+report_annoying|Annoying requests|Надоедливые запросы|Дархостҳои безоркунанда
+report_other|Something else|Другое|Чизи дигар
+report_done|Thank you. We'll check it, and this person is blocked for you.|Спасибо. Мы проверим, а этот человек для вас заблокирован.|Раҳмат. Мо месанҷем, ин шахс барои шумо баста шуд.
+person_not_found|No such person found.|Такой человек не найден.|Чунин шахс ёфт нашуд.
+too_many|That's enough for today. Try again tomorrow.|На сегодня хватит. Попробуйте завтра.|Барои имрӯз бас. Пагоҳ кӯшиш кунед.
+something_wrong|That didn't work. Please try again.|Не получилось. Попробуйте ещё раз.|Нашуд. Бори дигар кӯшиш кунед.
+challenge|Challenge|Вызвать на дуэль|Ба мусобиқа даъват
+challenge_about|You play first: 10 words, as fast as you can. Then your friend gets the same words.|Сначала играете вы: 10 слов на скорость. Потом друг получит те же слова.|Аввал шумо бозӣ мекунед: 10 калима, ҳарчи тезтар. Баъд дӯст ҳамон калимаҳоро мегирад.
+duel_meaning|Meaning|Значение|Маъно
+duel_listen|Listening|На слух|Гӯшкунӣ
+duel_tone|Tones|Тоны|Оҳангҳо
+duel_character|Characters|Иероглифы|Иероглифҳо
+duel_sent|Sent! Now it's your friend's turn. The challenge waits 7 days.|Отправлено! Теперь очередь друга. Дуэль ждёт 7 дней.|Фиристода шуд! Акнун навбати дӯст. Мусобиқа 7 рӯз интизор мешавад.
+duel_not_sent|The result wasn't sent. Check the internet and try again.|Результат не отправлен. Проверьте интернет и попробуйте снова.|Натиҷа фиристода нашуд. Интернетро санҷед ва бори дигар кӯшиш кунед.
+duel_won|You won!|Вы победили!|Шумо ғолиб омадед!
+duel_draw|A draw|Ничья|Баробар
+duel_lost|Your friend won|Победил друг|Дӯст ғолиб омад
+duel_waiting|Waiting for your friend|Ждём друга|Дӯстро интизорем
+no_challenges|No challenges yet. Choose a friend and start one.|Дуэлей пока нет. Выберите друга и начните.|Ҳоло мусобиқа нест. Дӯстро интихоб карда сар кунед.
+play|Play|Играть|Бозӣ кардан
+sec|s|с|с
+update_app|Update Hanora to play this challenge: it has words your version doesn't know.|Обновите Hanora: в этой дуэли есть слова, которых нет в вашей версии.|Hanora-ро нав кунед: дар ин мусобиқа калимаҳое ҳаст, ки дар нусхаи шумо нест.
+reminder|Daily reminder|Ежедневное напоминание|Ёдоварии ҳаррӯза
+reminder_when|When should I remind you?|Когда напомнить?|Кай хотиррасон кунам?
+reminder_off|Turn off the reminder|Выключить напоминание|Хомӯш кардани ёдоварӣ
+reminder_ask|Shall I remind you once a day to learn a little?|Напоминать раз в день немного позаниматься?|Рӯзе як бор хотиррасон кунам, ки каме омӯзӣ?
+reminder_blocked|Notifications are off for Hanora. Turn them on in the phone settings.|Уведомления для Hanora выключены. Включите их в настройках телефона.|Огоҳиномаҳо барои Hanora хомӯшанд. Онҳоро дар танзимоти телефон фаъол кунед.
+reminder_0|Five new words are waiting for you.|Вас ждут пять новых слов.|Панҷ калимаи нав шуморо интизоранд.
+reminder_1|Five minutes of Chinese today?|Пять минут китайского сегодня?|Имрӯз панҷ дақиқа чинӣ?
+reminder_2|加油! One short lesson and your streak goes on.|加油! Один короткий урок, и серия продолжится.|加油! Як дарси кӯтоҳ ва силсила идома меёбад.
+reminder_3|Xiao Shi, the lion cub, is ready to learn with you.|Львёнок Сяо Ши готов учиться с вами.|Шербача Сяо Ши барои омӯзиш бо шумо тайёр аст.
+off|Off|Выключено|Хомӯш
+privacy|Privacy policy|Политика конфиденциальности|Сиёсати махфият
+support|Help and contact|Помощь и контакты|Кӯмак ва тамос
+create_or_sign_in|Sign in|Войти|Даромадан
+sign_in_title|Sign in to Hanora|Вход в Hanora|Даромадан ба Hanora
+sign_in_about|New here? The same button makes your account. Your progress comes along.|Вы здесь впервые? Та же кнопка создаст аккаунт. Прогресс сохранится.|Бори аввал? Ҳамин тугма ҳисоб мекушояд. Пешрафт нигоҳ дошта мешавад.
+with_google|Continue with Google|Продолжить с Google|Идома бо Google
+with_apple|Continue with Apple|Продолжить с Apple|Идома бо Apple
+or_email|or with email|или по эл. почте|ё бо почта
+send_code|Send me a code|Получить код|Рамзи якдафъаина гирифтан
+code_title|Enter the code|Введите код|Рамзро нависед
+code_sent|We sent a code to|Мы отправили код на|Рамз фиристода шуд ба
+code_spam|No email? Look in the spam folder.|Письма нет? Проверьте папку «Спам».|Мактуб нест? Папкаи «Спам»-ро бинед.
+new_code|Send a new code|Отправить новый код|Рамзи нав фиристодан
+other_email|Use another email|Другая почта|Почтаи дигар
+have_password|I have a password|У меня есть пароль|Ман рамзи доимӣ дорам
+without_password|Sign in without a password|Войти без пароля|Бе рамзи доимӣ даромадан
+check_email|Enter a correct email address.|Введите верный адрес почты.|Суроғаи дурусти почтаро нависед.
+wrong_code|This code is wrong or too old. Check it or ask for a new one.|Код неверный или устарел. Проверьте его или запросите новый.|Рамз нодуруст ё кӯҳна аст. Онро санҷед ё рамзи нав гиред.
+wrong_password|Wrong email or password.|Неверная почта или пароль.|Почта ё рамз нодуруст аст.
+too_many_codes|Too many codes. Please wait a little and try again.|Слишком много кодов. Подождите немного и попробуйте снова.|Рамзҳо аз ҳад зиёданд. Каме интизор шуда, бори дигар кӯшиш кунед.
+login_failed|Signing in didn't work. Please try again.|Войти не получилось. Попробуйте ещё раз.|Даромадан нашуд. Бори дигар кӯшиш кунед.
+
+in_chinese|中文|中文|中文
+story_play|Listen to the story|Слушать историю|Ҳикояро гӯш кун
+story_stop|Stop|Стоп|Ист
+story_pinyin|Pinyin|Пиньинь|Пинйин
+story_tap|Easy Chinese. Tap a word to see what it means.|Простой китайский. Нажмите на слово, чтобы узнать значение.|Чинии содда. Калимаро пахш кун, то маънояшро бинӣ.
+story_fact|Did you know?|А вы знали?|Оё медонистед?
+story_next|Next story|Следующая история|Ҳикояи навбатӣ
+story_read|stories read|историй прочитано|ҳикоя хонда шуд
+story_word|This word isn't in the lessons yet, but you can hear it.|Этого слова пока нет в уроках, но его можно послушать.|Ин калима ҳоло дар дарсҳо нест, вале онро шунидан мумкин аст.
+login_off|This login isn't switched on in Supabase yet.|Этот вход ещё не включён в Supabase.|Ин тарзи даромадан ҳанӯз дар Supabase фаъол нест.

@@ -1,0 +1,62 @@
+name: hanora
+description: Learn Chinese in your own language.
+publish_to: none
+version: 1.0.2+12
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+  flutter_tts: ^4.2.0
+  shared_preferences: ^2.3.0
+  # Version 19 on purpose: 20 and later need a newer Flutter and Android setup.
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.0
+  url_launcher: ^6.3.0
+  sign_in_with_apple: '>=6.1.4 <8.0.0'
+  crypto: ^3.0.3
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: assets/icon/icon.png
+  image_path_ios_dark_transparent: assets/icon/dark.png
+  image_path_ios_tinted_grayscale: assets/icon/tinted.png
+  adaptive_icon_background: assets/icon/back.png
+  adaptive_icon_foreground: assets/icon/front.png
+  adaptive_icon_foreground_inset: 0
+  adaptive_icon_monochrome: assets/icon/mono.png
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/
+    - assets/art/
+    - assets/stories/
+  fonts:
+    - family: Onest
+      fonts:
+        - asset: assets/fonts/Onest-500.ttf
+          weight: 500
+        - asset: assets/fonts/Onest-700.ttf
+          weight: 700
+        - asset: assets/fonts/Onest-900.ttf
+          weight: 900
+    - family: WenKai
+      fonts:
+        - asset: assets/fonts/WenKai.ttf
+    - family: MaShan
+      fonts:
+        - asset: assets/fonts/MaShan.ttf
