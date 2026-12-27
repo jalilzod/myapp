@@ -41,8 +41,11 @@ class ExMaker {
 
   /// Three wrong words that can't also be right: other meaning, other sound.
   List<Word> _others(Word w) {
-    final pool = app.content.wordsUpTo(max(level, w.level))..shuffle(_r);
-    pool.sort((a, b) => (a.unit == w.unit ? 0 : 1) - (b.unit == w.unit ? 0 : 1));
+    final near = <Word>[], far = <Word>[];
+    for (final o in app.content.wordsUpTo(max(level, w.level))) {
+      (o.unit == w.unit ? near : far).add(o);
+    }
+    final pool = (near..shuffle(_r)).followedBy(far..shuffle(_r)); // the same topic first
     final gists = {_gist(app.tr(w.t))};
     final sounds = {w.pinyin};
     final out = <Word>[];

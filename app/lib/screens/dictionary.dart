@@ -8,6 +8,7 @@ import '../theme.dart';
 import '../tones.dart';
 import 'learn.dart';
 import 'runner.dart';
+import 'tone_check.dart';
 import 'writing.dart';
 
 /// Find any word by characters, by pinyin without tones, or by meaning.
@@ -157,6 +158,11 @@ class WordPage extends StatelessWidget {
         const SizedBox(height: 18),
         PinyinTones(word.py, fontSize: 24),
         const SizedBox(height: 14),
+        if (word.py.length <= 4 && word.py.any((p) => toneOf(p) > 0)) ...[
+          QuietButton(app.t('tone_check'),
+              icon: Icons.mic_rounded, onPressed: () => push(context, ToneCheck(only: ToSay.word(word)))),
+          const SizedBox(height: 14),
+        ],
         Text(app.tr(word.t), style: h1.copyWith(fontSize: 24), textAlign: TextAlign.center),
         const SizedBox(height: 6),
         for (final l in word.t.keys.where((k) => k != app.lang))
@@ -196,12 +202,13 @@ class StrokePlayer extends StatefulWidget {
 }
 
 class _StrokePlayerState extends State<StrokePlayer> with SingleTickerProviderStateMixin {
-  late final AnimationController c = AnimationController(vsync: this);
+  late final AnimationController c;
   Glyph? glyph;
 
   @override
   void initState() {
     super.initState();
+    c = AnimationController(vsync: this); // made here, because the page can close before the strokes are loaded
     app.content.loadStrokes().then((_) {
       if (!mounted) return;
       setState(() => glyph = app.content.glyph(widget.char));

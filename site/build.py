@@ -4,27 +4,27 @@ import html, os, shutil
 EMAIL = 'hanora.app@gmail.com'          # people write here for help and for deleting accounts
 OWNER = 'Qiyomiddin Jalilov'   # the same name as in your store accounts
 REGION = 'Germany'            # Supabase > Project Settings > General, for example: Frankfurt, Germany
-DATE = '23.12.2026'                   # change it when you change the policy
+DATE = '27.12.2026'                   # change it when you change the policy
 # ----------------------------------------------------------
 H = os.path.dirname(os.path.abspath(__file__)); OUT = f'{H}/public'; A = f'{H}/../app/assets'
 LANG = {'en': 'English', 'ru': 'Русский', 'tg': 'Тоҷикӣ'}
 P = {}
 P['index'] = {
  'en': ('Learn Chinese in your own language', '''Hanora teaches Chinese step by step, in English, Russian and Tajik. Lessons take five minutes.
-- 1,950 words of HSK 1–4 with sound, tones and stroke order
+- 3,497 words of HSK 1–5 with sound, tones and stroke order
 - 51 grammar lessons with typical mistakes
 - Games, and practice tests in the style of HSK
-- China in 104 illustrated stories, each also in easy Chinese'''),
+- China in 220 illustrated stories and guides, each also in easy Chinese'''),
  'ru': ('Китайский на твоём языке', '''Hanora учит китайскому шаг за шагом на русском, таджикском и английском. Урок занимает пять минут.
-- 1950 слов HSK 1–4 со звуком, тонами и порядком черт
+- 3497 слов HSK 1–5 со звуком, тонами и порядком черт
 - 51 урок грамматики с типичными ошибками
 - Игры и пробные тесты в стиле HSK
-- Китай в 104 историях с картинками, каждая и на простом китайском'''),
+- Китай в 220 историях и гидах с картинками, каждая и на простом китайском'''),
  'tg': ('Забони чиниро бо забони худат омӯз', '''Hanora забони чиниро қадам ба қадам бо тоҷикӣ, русӣ ва англисӣ меомӯзонад. Як дарс панҷ дақиқа аст.
-- 1950 калимаи HSK 1–4 бо овоз, оҳанг ва тартиби хатҳо
+- 3497 калимаи HSK 1–5 бо овоз, оҳанг ва тартиби хатҳо
 - 51 дарси грамматика бо хатоҳои маъмул
 - Бозиҳо ва санҷишҳо ба тарзи HSK
-- Чин дар 104 ҳикояи расмдор, ҳар кадом бо чинии содда ҳам''')}
+- Чин дар 220 ҳикоя ва роҳнамои расмдор, ҳар кадом бо чинии содда ҳам''')}
 P['privacy'] = {
  'en': ('Privacy policy', f'''Hanora is run by {OWNER}. Contact: {EMAIL}. Last change: {DATE}.
 # In short
@@ -35,7 +35,7 @@ We keep only what the app needs to save your progress and show rankings. There a
 - Learning: words you have learned, results of lessons, games and tests, points and study time.
 - Technical: our hosting provider keeps short-term logs with IP addresses for security.
 # What stays on your phone
-Your saved words, the stories you have read, daily quests, badges, reminder time and appearance setting are not sent to us. Your voice is never recorded.
+Your saved words, the stories you have read, daily quests, badges, reminder time and appearance setting are not sent to us. Tone Check uses the microphone only while you say a word. The sound is analysed on your phone, then thrown away: it is never saved or sent.
 # What other people see
 Rankings show your username, country and points. Your email address is never shown.
 # Where it is kept
@@ -57,7 +57,7 @@ If this policy changes in an important way, we will say so in the app or on this
 - Учёба: выученные слова, результаты уроков, игр и тестов, очки и время занятий.
 - Технические данные: наш хостинг недолго хранит журналы с IP-адресами для безопасности.
 # Что остаётся на телефоне
-Сохранённые слова, задания дня, награды, время напоминания и оформление нам не отправляются. Ваш голос никогда не записывается.
+Сохранённые слова, задания дня, награды, время напоминания и оформление нам не отправляются. «Проверка тонов» включает микрофон, только пока вы говорите слово. Звук анализируется на телефоне и сразу удаляется: он не сохраняется и не отправляется.
 # Что видят другие
 В рейтинге видны имя пользователя, страна и очки. Адрес почты не показывается никогда.
 # Где хранятся данные
@@ -79,7 +79,7 @@ If this policy changes in an important way, we will say so in the app or on this
 - Омӯзиш: калимаҳои омӯхташуда, натиҷаи дарсҳо, бозиҳо ва санҷишҳо, холҳо ва вақти омӯзиш.
 - Маълумоти техникӣ: хостинги мо барои амният сабтҳоро бо суроғаи IP муддати кӯтоҳ нигоҳ медорад.
 # Чӣ дар телефон мемонад
-Калимаҳои нигоҳдошта, вазифаҳои рӯз, нишонҳо, вақти ёдоварӣ ва намуди барнома ба мо фиристода намешаванд. Овози шумо ҳеҷ гоҳ сабт намешавад.
+Калимаҳои нигоҳдошта, вазифаҳои рӯз, нишонҳо, вақти ёдоварӣ ва намуди барнома ба мо фиристода намешаванд. «Санҷиши оҳанг» микрофонро танҳо ҳангоми гуфтани калима истифода мебарад. Овоз дар телефон таҳлил ва дарҳол нест мешавад: он нигоҳ дошта ва фиристода намешавад.
 # Дигарон чиро мебинанд
 Дар рейтинг номи корбар, кишвар ва холҳо намоёнанд. Почтаи шумо ҳеҷ гоҳ нишон дода намешавад.
 # Дар куҷо нигоҳ дошта мешавад
@@ -163,10 +163,11 @@ def body(t):
         out += f'<li>{x}</li>' if ul else f'<h2>{x}</h2>' if l.startswith('#') else f'<p>{x}</p>'
     return out + ('</ul>' if ul else '')
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
-for f in ['art/land_light.png', 'art/land_dark.png', 'art/icon.png'] + [f'art/cub_{m}.png' for m in set(CUB.values())] + [f'fonts/Onest-{w}.ttf' for w in (500, 700, 900)]: shutil.copy(f'{A}/{f}', OUT)
+for f in ['art/land_light.png', 'art/land_dark.png'] + [f'fonts/Onest-{w}.ttf' for w in (500, 700, 900)]: shutil.copy(f'{A}/{f}', OUT)
+for f in ['seal.png', 'icon.png']: shutil.copy(f'{H}/art/{f}', OUT)
 for page, tr in P.items():
     sec = ''.join(f'<section data-l="{l}" lang="{l}"{"" if l == "en" else " hidden"}><h1>{html.escape(t)}</h1>{body(b)}</section>' for l, (t, b) in tr.items())
     foot = ''.join(f'<a data-p="{k}.html" href="{k}.html">' + ''.join(f'<span data-l="{l}"{"" if l == "en" else " hidden"}>{html.escape(n)}</span>' for l, n in v.items()) + '</a>' for k, v in LINKS.items())
-    open(f'{OUT}/{page}.html', 'w', encoding='utf8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hanora</title><link rel="icon" href="icon.png"><style>{CSS}</style></head><body><header><div class="in top"><a class="logo" data-p="index.html" href="index.html">Hanora</a>' + ''.join(f'<button value="{k}" aria-pressed="{str(k == "en").lower()}">{v}</button>' for k, v in LANG.items()) + f'</div><img class="cub" src="cub_{CUB[page]}.png" alt=""></header><div class="wrap"><main>{sec}</main></div><footer>{foot}</footer><script>{JS}</script></body></html>')
+    open(f'{OUT}/{page}.html', 'w', encoding='utf8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hanora</title><link rel="icon" href="icon.png"><style>{CSS}</style></head><body><header><div class="in top"><a class="logo" data-p="index.html" href="index.html">Hanora</a>' + ''.join(f'<button value="{k}" aria-pressed="{str(k == "en").lower()}">{v}</button>' for k, v in LANG.items()) + f'</div><img class="cub" src="seal.png" alt=""></header><div class="wrap"><main>{sec}</main></div><footer>{foot}</footer><script>{JS}</script></body></html>')
 left = [x for x in (EMAIL, OWNER, REGION) if x.isupper() and '-' in x]
 print('Pages:', ', '.join(P), '\nSTILL TO FILL IN at the top of site/build.py: ' + ', '.join(left) if left else '\nReady to upload.')

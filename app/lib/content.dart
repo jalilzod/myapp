@@ -67,8 +67,20 @@ class Token {
   String get text => '$before$zh$after';
 }
 
+/// The practical part of a city page.
+class Guide {
+  Guide(this.parts, this.phrases);
+  factory Guide.fromJson(Map g) => Guide(
+        {for (final k in const ['see', 'eat', 'go', 'study', 'strong', 'apply']) if (g[k] != null) k: _tr(g[k])},
+        [for (final s in g['s'] as List) Sentence.fromJson(s as Map, 1)],
+      );
+  final Map<String, Tr> parts;
+  final List<Sentence> phrases;
+}
+
 class Article {
-  Article(this.id, this.section, this.zh, this.py, this.t, this.body, [this.fact, this.chinese = const []]);
+  Article(this.id, this.section, this.zh, this.py, this.t, this.body,
+      [this.fact, this.chinese = const [], this.example, this.guide]);
   factory Article.fromJson(Map a) => Article(
         a['id'], a['sec'], a['zh'], a['py'], _tr(a['t']), _tr(a['b']),
         a['f'] == null ? null : _tr(a['f']),
@@ -79,6 +91,8 @@ class Article {
                 Token(t[0], '${t[1]}'.isEmpty ? const [] : '${t[1]}'.split(' '), t[2], t[3])
             ]
         ],
+        a['x'] == null ? null : Sentence.fromJson(a['x'] as Map, 3),
+        a['g'] == null ? null : Guide.fromJson(a['g'] as Map),
       );
   final String id;
   final String section;
@@ -88,6 +102,8 @@ class Article {
   final Tr body; // paragraphs are separated by an empty line
   final Tr? fact;
   final List<List<Token>> chinese; // sentences of the easy Chinese version
+  final Sentence? example; // how the expression is used today
+  final Guide? guide; // cities only
 
   String get chineseText => chinese.map((s) => s.map((t) => t.text).join()).join();
 }
@@ -110,6 +126,9 @@ class Content {
   Map<String, dynamic> _strokes = {};
   final Map<String, Glyph?> _glyphs = {};
 
+  /// Version of the content inside this app. Packs on the server need a higher
+  /// number to be loaded: python tools/build_content.py 23
+  static const bundle = 22;
   static const packs = ['words', 'grammar', 'china', 'ui'];
 
   static Future<String> bundled(String name) =>

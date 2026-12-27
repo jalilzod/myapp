@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../content.dart';
 import '../state.dart';
@@ -6,7 +7,7 @@ import '../theme.dart';
 import '../tones.dart';
 import 'dictionary.dart';
 
-const _sections = ['culture', 'city', 'chengyu', 'saying', 'people', 'history', 'tech', 'star', 'business'];
+const _sections = ['culture', 'city', 'life', 'uni', 'chengyu', 'saying', 'people', 'history', 'tech', 'star', 'business'];
 
 /// Each section has its own colour, used for its marks and buttons.
 Color sectionColor(String section) {
@@ -14,6 +15,8 @@ Color sectionColor(String section) {
     'culture' => (const Color(0xFFC23325), const Color(0xFFFF9A8A)),
     'city' => (const Color(0xFF2458C9), const Color(0xFF8FB6FF)),
     'chengyu' => (const Color(0xFF0C7665), const Color(0xFF63D9BF)),
+    'life' => (const Color(0xFFB0450A), const Color(0xFFFFB38A)),
+    'uni' => (const Color(0xFF1C4FA8), const Color(0xFF9CC0FF)),
     'saying' => (const Color(0xFF2E7440), const Color(0xFF8ED69A)),
     'people' => (const Color(0xFF7440B8), const Color(0xFFC9A3FF)),
     'history' => (const Color(0xFF9C5200), const Color(0xFFFFB86B)),
@@ -22,6 +25,13 @@ Color sectionColor(String section) {
     _ => (const Color(0xFF8A5A00), const Color(0xFFFFC65C)),
   };
   return app.dark ? dark : light;
+}
+
+/// Everybody gets the same story on the same day.
+Article storyOfTheDay(List<Article> all) {
+  final now = DateTime.now();
+  final day = DateTime.utc(now.year, now.month, now.day).millisecondsSinceEpoch ~/ Duration.millisecondsPerDay;
+  return all[day * 37 % all.length];
 }
 
 class ChinaScreen extends StatefulWidget {
@@ -67,12 +77,34 @@ class _ChinaScreenState extends State<ChinaScreen> {
               child: ListView(
                 key: ValueKey(section),
                 padding: const EdgeInsets.fromLTRB(18, 16, 18, 24),
-                children: section == 'history' ? _timeline(list) : _wall(list),
+                children: [
+                  if (section == _sections.first && all.isNotEmpty) ...[
+                    _today(storyOfTheDay(all)),
+                    const SizedBox(height: 18),
+                  ],
+                  ...section == 'history' ? _timeline(list) : _wall(list),
+                ],
               ),
             ),
           ]);
         },
       );
+
+  Widget _today(Article a) => Stack(children: [
+        _card(a, 330),
+        Positioned(
+          left: 16,
+          top: 16,
+          child: IgnorePointer(
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7),
+              decoration: BoxDecoration(color: gold, borderRadius: BorderRadius.circular(20)),
+              child: Text(app.t('story_today'),
+                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w900, color: night)),
+            ),
+          ),
+        ),
+      ]);
 
   /// One wide picture, then two small ones, and again.
   List<Widget> _wall(List<Article> list) {
@@ -132,25 +164,26 @@ class _ChinaScreenState extends State<ChinaScreen> {
       );
 }
 
-/// The drawn picture of a story, or your own photo when one is uploaded.
+/// The picture of a story. New stories from the server bring their own picture.
 class StoryArt extends StatelessWidget {
-  const StoryArt(this.a, {super.key});
+  const StoryArt(this.a, {super.key, this.width = 720});
   final Article a;
+  final int width; // how many pixels are worth decoding
 
   @override
   Widget build(BuildContext context) {
     final url = app.photo(a.id);
-    return Stack(fit: StackFit.expand, children: [
-      Image.asset('assets/stories/${a.id}.webp',
-          fit: BoxFit.cover,
-          excludeFromSemantics: true,
-          errorBuilder: (_, __, ___) => Image.asset('assets/art/s_${a.section}.png',
-              fit: BoxFit.cover,
-              excludeFromSemantics: true,
-              errorBuilder: (_, __, ___) => ColoredBox(color: brand))),
-      if (url != null)
-        Image.network(url, fit: BoxFit.cover, errorBuilder: (_, __, ___) => const SizedBox.shrink()),
-    ]);
+    Widget section() => Image.asset('assets/art/s_${a.section}.png',
+        fit: BoxFit.cover, excludeFromSemantics: true, errorBuilder: (_, __, ___) => ColoredBox(color: brand));
+    Widget drawn() => Image.asset('assets/stories/${a.id}.webp',
+        fit: BoxFit.cover, excludeFromSemantics: true, errorBuilder: (_, __, ___) => section());
+    return Image.asset('assets/photos/${a.id}.webp',
+        fit: BoxFit.cover,
+        cacheWidth: width,
+        excludeFromSemantics: true,
+        errorBuilder: (_, __, ___) => url == null
+            ? drawn()
+            : Image.network(url, fit: BoxFit.cover, cacheWidth: width, errorBuilder: (_, __, ___) => drawn()));
   }
 }
 
@@ -166,7 +199,7 @@ class Cover extends StatelessWidget {
         height: height,
         width: double.infinity,
         child: Stack(fit: StackFit.expand, children: [
-          StoryArt(a),
+          StoryArt(a, width: small ? 480 : 720),
           const DecoratedBox(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -206,6 +239,10 @@ class Cover extends StatelessWidget {
       );
 }
 
+/// White text on a dark glass, over one picture that fills the whole screen.
+const _glass = Color(0xB8080D26);
+const _pale = Color(0xFFC6CEF2);
+
 class ArticlePage extends StatefulWidget {
   const ArticlePage(this.a, {super.key});
   final Article a;
@@ -217,6 +254,10 @@ class _ArticlePageState extends State<ArticlePage> {
   final scroll = ScrollController();
   Article get a => widget.a;
   Color get tint => sectionColor(a.section);
+
+  static const _own18 = TextStyle(fontSize: 18, height: 1.62, fontWeight: FontWeight.w500, color: Colors.white);
+  static const _note = TextStyle(fontSize: 14, height: 1.35, fontWeight: FontWeight.w500, color: _pale);
+  static const _head = TextStyle(fontSize: 19, height: 1.25, fontWeight: FontWeight.w900, color: Colors.white);
 
   @override
   void initState() {
@@ -244,75 +285,113 @@ class _ArticlePageState extends State<ArticlePage> {
         listenable: app,
         builder: (context, _) {
           final chinese = app.storyChinese && a.chinese.isNotEmpty;
-          return Scaffold(
-            body: CustomScrollView(controller: scroll, slivers: [
-              SliverAppBar(
-                expandedHeight: 340,
-                pinned: true,
-                stretch: true,
-                backgroundColor: night,
-                foregroundColor: Colors.white,
-                leading: Padding(
-                  padding: const EdgeInsets.all(6),
+          final size = MediaQuery.sizeOf(context);
+          final top = MediaQuery.paddingOf(context).top;
+          return AnnotatedRegion<SystemUiOverlayStyle>(
+            value: SystemUiOverlayStyle.light,
+            child: Scaffold(
+              backgroundColor: const Color(0xFF080D26),
+              body: Stack(children: [
+                Positioned.fill(child: _picture()),
+                Positioned.fill(
+                  child: ListView(
+                      controller: scroll,
+                      padding: EdgeInsets.fromLTRB(14, size.height * .4, 14, MediaQuery.paddingOf(context).bottom + 28),
+                      children: [
+                        _title(),
+                        if (a.chinese.isNotEmpty) ...[const SizedBox(height: 14), _switch(chinese)],
+                        const SizedBox(height: 14),
+                        _pane(chinese ? _chinese(context) : _own()),
+                        ..._extras(context),
+                        ..._more(context),
+                      ],
+                  ),
+                ),
+                Positioned(
+                  left: 10,
+                  top: top + 6,
                   child: IconButton(
                     tooltip: MaterialLocalizations.of(context).backButtonTooltip,
-                    style: IconButton.styleFrom(backgroundColor: const Color(0x990B1130)),
+                    style: IconButton.styleFrom(backgroundColor: _glass, minimumSize: const Size(46, 46)),
                     onPressed: () => Navigator.of(context).pop(),
                     icon: const Icon(Icons.arrow_back_rounded, color: Colors.white),
                   ),
                 ),
-                flexibleSpace: FlexibleSpaceBar(
-                  stretchModes: const [StretchMode.zoomBackground],
-                  background: StoryArt(a),
-                ),
-                // The rounded top of the page lies over the picture.
-                bottom: PreferredSize(
-                  preferredSize: const Size.fromHeight(26),
-                  child: Container(
-                    height: 26,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                        color: ground, borderRadius: const BorderRadius.vertical(top: Radius.circular(30))),
-                    child: Container(
-                        width: 44,
-                        height: 5,
-                        decoration: BoxDecoration(color: line, borderRadius: BorderRadius.circular(3))),
-                  ),
-                ),
-              ),
-              SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 8, 20, 40),
-                sliver: SliverList(
-                  delegate: SliverChildListDelegate([
-                    Text(app.t('s_${a.section}'), style: soft.copyWith(color: tint, fontWeight: FontWeight.w700)),
-                    const SizedBox(height: 4),
-                    Text(app.tr(a.t), style: h1),
-                    const SizedBox(height: 14),
-                    _title(),
-                    if (a.chinese.isNotEmpty) ...[const SizedBox(height: 16), _switch(chinese)],
-                    const SizedBox(height: 20),
-                    if (chinese) ..._chinese(context) else ..._own(),
-                    ..._more(context),
-                  ]),
-                ),
-              ),
-            ]),
+              ]),
+            ),
           );
         },
       );
 
-  Widget _title() => Panel(
-        onTap: () => app.voice.say(a.zh),
-        child: Row(children: [
-          Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(a.zh, style: hanzi(26)),
-            const SizedBox(height: 2),
-            Text(a.py, style: soft.copyWith(color: tint)),
-          ])),
-          SpeakButton(a.zh, size: 30),
-          SpeakButton(a.zh, slow: true),
+  /// The picture gets darker and comes a little closer while you read.
+  Widget _picture() => AnimatedBuilder(
+        animation: scroll,
+        builder: (context, child) {
+          final read = scroll.hasClients ? (scroll.offset / 380).clamp(0.0, 1.0) : 0.0;
+          return Stack(fit: StackFit.expand, children: [
+            Transform.scale(scale: 1 + .08 * read, child: child),
+            DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    stops: const [0, .28, .62],
+                    colors: [
+                      Color.fromRGBO(8, 13, 38, .35 + .25 * read),
+                      Color.fromRGBO(8, 13, 38, .05 + .5 * read),
+                      Color.fromRGBO(8, 13, 38, .72),
+                    ]),
+              ),
+            ),
+          ]);
+        },
+        child: StoryArt(a),
+      );
+
+  Widget _pane(List<Widget> children) => Container(
+        width: double.infinity,
+        padding: const EdgeInsets.fromLTRB(18, 18, 18, 20),
+        decoration: BoxDecoration(
+            color: _glass,
+            borderRadius: BorderRadius.circular(26),
+            border: Border.all(color: const Color(0x24FFFFFF), width: 1)),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: children),
+      );
+
+  Widget _title() => Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 6),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+            decoration: BoxDecoration(color: _glass, borderRadius: BorderRadius.circular(20)),
+            child: Text(app.t('s_${a.section}'),
+                style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: Colors.white)),
+          ),
+          const SizedBox(height: 10),
+          Row(children: [
+            Expanded(
+              child: a.zh.length > 6
+                  ? Text(a.zh, style: brush(34, color: Colors.white))
+                  : FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.centerLeft,
+                      child: Text(a.zh, style: brush(62, color: Colors.white))),
+            ),
+            _listen(a.zh, size: 30),
+          ]),
+          Text(a.py, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: gold)),
+          const SizedBox(height: 6),
+          Text(app.tr(a.t),
+              style: const TextStyle(fontSize: 25, height: 1.2, fontWeight: FontWeight.w900, color: Colors.white)),
         ]),
+      );
+
+  Widget _listen(String text, {double size = 26, bool slow = false}) => IconButton(
+        tooltip: app.t(slow ? 'slow' : 'listen'),
+        iconSize: size,
+        color: gold,
+        onPressed: () => app.voice.say(text, slow: slow),
+        icon: Icon(slow ? Icons.slow_motion_video_rounded : Icons.volume_up_rounded),
       );
 
   Widget _switch(bool chinese) {
@@ -330,11 +409,11 @@ class _ArticlePageState extends State<ArticlePage> {
                 duration: const Duration(milliseconds: 200),
                 height: 46,
                 alignment: Alignment.center,
-                decoration: BoxDecoration(color: on ? brand : null, borderRadius: BorderRadius.circular(16)),
+                decoration: BoxDecoration(color: on ? gold : null, borderRadius: BorderRadius.circular(18)),
                 child: Text(label,
                     style: toChinese
-                        ? hanzi(20, color: on ? onBrand : ink)
-                        : TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: on ? onBrand : ink)),
+                        ? hanzi(20, color: on ? night : Colors.white)
+                        : TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: on ? night : Colors.white)),
               ),
             ),
           ),
@@ -342,7 +421,9 @@ class _ArticlePageState extends State<ArticlePage> {
     return Container(
       padding: const EdgeInsets.all(4),
       decoration: BoxDecoration(
-          color: surface, borderRadius: BorderRadius.circular(20), border: Border.all(color: line, width: 1.5)),
+          color: _glass,
+          borderRadius: BorderRadius.circular(22),
+          border: Border.all(color: const Color(0x24FFFFFF), width: 1)),
       child: Row(children: [
         side(app.content.languages[app.lang] ?? 'English', !chinese, false),
         side(app.t('in_chinese'), chinese, true),
@@ -354,15 +435,9 @@ class _ArticlePageState extends State<ArticlePage> {
   List<Widget> _own() {
     final parts = app.tr(a.body).split('\n\n');
     return [
-      Container(
-        padding: const EdgeInsets.only(left: 16),
-        decoration: BoxDecoration(border: Border(left: BorderSide(color: tint, width: 5))),
-        child: Text(parts.first, style: body.copyWith(fontSize: 19, height: 1.5, fontWeight: FontWeight.w700)),
-      ),
-      for (final p in parts.skip(1)) ...[
-        const SizedBox(height: 20),
-        Text(p, style: body.copyWith(fontSize: 18, height: 1.62)),
-      ],
+      Text(parts.first,
+          style: const TextStyle(fontSize: 20, height: 1.45, fontWeight: FontWeight.w700, color: Colors.white)),
+      for (final p in parts.skip(1)) ...[const SizedBox(height: 18), Text(p, style: _own18)],
     ];
   }
 
@@ -370,6 +445,7 @@ class _ArticlePageState extends State<ArticlePage> {
         Row(children: [
           Expanded(
             child: FilledButton.icon(
+              style: FilledButton.styleFrom(backgroundColor: gold, foregroundColor: night),
               onPressed: () => app.voice.say(a.chineseText),
               icon: const Icon(Icons.play_arrow_rounded),
               label: Text(app.t('story_play'), textAlign: TextAlign.center),
@@ -379,14 +455,20 @@ class _ArticlePageState extends State<ArticlePage> {
           IconButton.outlined(
               tooltip: app.t('story_stop'),
               onPressed: app.voice.stop,
-              style: IconButton.styleFrom(minimumSize: const Size(52, 52), side: BorderSide(color: line, width: 1.5)),
-              icon: Icon(Icons.stop_rounded, color: ink)),
+              style: IconButton.styleFrom(
+                  minimumSize: const Size(52, 52), side: const BorderSide(color: Color(0x55FFFFFF), width: 1.5)),
+              icon: const Icon(Icons.stop_rounded, color: Colors.white)),
         ]),
+        const SizedBox(height: 6),
         Row(children: [
-          Expanded(child: Text(app.t('story_tap'), style: soft)),
+          Expanded(child: Text(app.t('story_tap'), style: _note)),
           const SizedBox(width: 10),
-          Text(app.t('story_pinyin'), style: soft.copyWith(fontWeight: FontWeight.w700)),
-          Switch(value: app.storyPinyin, onChanged: (v) => app.setStoryView(pinyin: v)),
+          Text(app.t('story_pinyin'), style: _note.copyWith(fontWeight: FontWeight.w700)),
+          Switch(
+              value: app.storyPinyin,
+              activeThumbColor: night,
+              activeTrackColor: gold,
+              onChanged: (v) => app.setStoryView(pinyin: v)),
         ]),
         const SizedBox(height: 8),
         for (final s in a.chinese)
@@ -400,7 +482,7 @@ class _ArticlePageState extends State<ArticlePage> {
                     crossAxisAlignment: WrapCrossAlignment.end,
                     children: [for (final t in s) _word(context, t)]),
               ),
-              SpeakButton(s.map((t) => t.text).join(), size: 24),
+              _listen(s.map((t) => t.text).join(), size: 24),
             ]),
           ),
       ];
@@ -415,12 +497,62 @@ class _ArticlePageState extends State<ArticlePage> {
                 TextSpan(
                     text: p,
                     style: TextStyle(
-                        fontSize: 13, height: 1.3, fontWeight: FontWeight.w500, color: toneColors[toneOf(p)])),
+                        fontSize: 13, height: 1.3, fontWeight: FontWeight.w500, color: darkTones[toneOf(p)])),
               if (t.py.isEmpty) const TextSpan(text: ' ', style: TextStyle(fontSize: 13, height: 1.3)),
             ])),
-          Text(t.text, style: hanzi(25)),
+          Text(t.text, style: hanzi(25, color: Colors.white)),
         ]),
       );
+
+  static const _guideIcons = {
+    'see': Icons.photo_camera_rounded,
+    'eat': Icons.ramen_dining_rounded,
+    'go': Icons.train_rounded,
+    'study': Icons.school_rounded,
+    'strong': Icons.workspace_premium_rounded,
+    'apply': Icons.fact_check_rounded,
+  };
+
+  /// Cities get a small guide, chengyu an example from today's life.
+  List<Widget> _extras(BuildContext context) => [
+        if (a.example != null) ...[
+          const SizedBox(height: 12),
+          _pane([Text(app.t('story_use'), style: _head), const SizedBox(height: 10), _phrase(a.example!)]),
+        ],
+        if (a.guide != null) ...[
+          for (final g in a.guide!.parts.entries) ...[
+            const SizedBox(height: 12),
+            _pane([
+              Row(children: [
+                Icon(_guideIcons[g.key], color: gold, size: 26),
+                const SizedBox(width: 10),
+                Expanded(child: Text(app.t(g.key == 'strong' && a.id != 'xuezhongguo' ? 'guide_subjects' : 'guide_${g.key}'), style: _head)),
+              ]),
+              const SizedBox(height: 8),
+              Text(app.tr(g.value), style: _own18.copyWith(fontSize: 17, height: 1.5)),
+            ]),
+          ],
+          if (a.guide!.phrases.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            _pane([
+              Text(app.t('guide_say'), style: _head),
+              for (final s in a.guide!.phrases) ...[const SizedBox(height: 12), _phrase(s)],
+            ]),
+          ],
+        ],
+      ];
+
+  Widget _phrase(Sentence s) => Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(s.text, style: hanzi(23, color: Colors.white)),
+            Text(s.py, style: const TextStyle(fontSize: 14, height: 1.35, fontWeight: FontWeight.w500, color: gold)),
+            const SizedBox(height: 3),
+            Text(app.tr(s.t), style: _own18.copyWith(fontSize: 16, height: 1.4)),
+          ]),
+        ),
+        _listen(s.text),
+      ]);
 
   void _explain(BuildContext context, Token t) {
     final word = app.content.words[t.zh];
@@ -473,32 +605,31 @@ class _ArticlePageState extends State<ArticlePage> {
     final next = same.length < 2 ? null : same[(at + 1) % same.length];
     return [
       if (a.fact != null) ...[
-        const SizedBox(height: 24),
-        Panel(
-          color: noticePale,
-          border: line,
-          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Icon(Icons.lightbulb_rounded, color: tint, size: 28),
+        const SizedBox(height: 12),
+        _pane([
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Icon(Icons.lightbulb_rounded, color: gold, size: 28),
             const SizedBox(width: 12),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(app.t('story_fact'), style: h2),
+                Text(app.t('story_fact'), style: _head),
                 const SizedBox(height: 4),
-                Text(app.tr(a.fact!), style: body.copyWith(fontSize: 17)),
+                Text(app.tr(a.fact!), style: _own18.copyWith(fontSize: 17, height: 1.5)),
               ]),
             ),
           ]),
-        ),
+        ]),
       ],
       if (next != null) ...[
-        const SizedBox(height: 28),
-        Text(app.t('story_next'), style: h2),
+        const SizedBox(height: 24),
+        Padding(
+            padding: const EdgeInsets.only(left: 6), child: Text(app.t('story_next'), style: _head)),
         const SizedBox(height: 10),
         Press(
-          face: surface,
-          edge: line,
+          face: const Color(0xFF18214F),
+          edge: const Color(0x55FFFFFF),
           radius: 26,
-          depth: 5,
+          depth: 3,
           onTap: () => Navigator.of(context)
               .pushReplacement(MaterialPageRoute<void>(builder: (_) => ArticlePage(next))),
           child: Cover(next, height: 176, read: app.readStories.contains(next.id)),

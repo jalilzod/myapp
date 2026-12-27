@@ -10,6 +10,7 @@ import '../state.dart';
 import '../theme.dart';
 import 'partners.dart';
 import 'runner.dart';
+import 'tone_check.dart';
 import 'writing.dart';
 
 class GamesScreen extends StatefulWidget {
@@ -58,6 +59,11 @@ class _GamesScreenState extends State<GamesScreen> {
             padding: const EdgeInsets.fromLTRB(18, 0, 18, 16),
             child: ListenableBuilder(listenable: app, builder: (context, _) => _partners(context)),
           ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(18, 0, 18, 16),
+            child: _card('说', 'tone_check', const Color(0xFFA90F08), () => push(context, const ToneCheck()),
+                height: 170, picture: 'gaoshanliushui'),
+          ),
           PillBar(children: [
             for (final l in app.content.levels)
               Pill('HSK $l', on: level == l, onTap: () => setState(() => level = l)),
@@ -94,7 +100,7 @@ class _GamesScreenState extends State<GamesScreen> {
         ]),
       );
 
-  Widget _card(String zh, String key, Color color, VoidCallback go, {double height = 180}) => Press(
+  Widget _card(String zh, String key, Color color, VoidCallback go, {double height = 180, String? picture}) => Press(
         onTap: go,
         face: color,
         edge: Color.lerp(color, Colors.black, .3)!,
@@ -104,6 +110,14 @@ class _GamesScreenState extends State<GamesScreen> {
           height: height,
           width: double.infinity,
           child: Stack(children: [
+            if (picture != null) ...[
+              Positioned.fill(
+                  child: Image.asset('assets/photos/$picture.webp',
+                      fit: BoxFit.cover,
+                      excludeFromSemantics: true,
+                      errorBuilder: (_, __, ___) => const SizedBox.shrink())),
+              const Positioned.fill(child: ColoredBox(color: Color(0x66100A20))),
+            ],
             Positioned(
                 right: -6,
                 top: -18,

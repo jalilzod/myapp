@@ -11,20 +11,20 @@ import glob, json, logging, os, re, sys
 import jieba
 from pypinyin import Style, load_phrases_dict, pinyin
 jieba.setLogLevel(logging.ERROR)
-for w in '雷军 后羿 嫦娥 屈原 王羲之 张骞 小米粥 广交会 过桥米线 月牙泉 比亚迪 杨利伟 董明珠 王传福 马化腾 任正非 张艺谋 章子怡 刘亦菲 二维码 支付宝 宇航员 航天员 南郭先生 叶公 赵括 小笼包 元宵节 国民党 灯谜 春城 石林 越国 苏东坡 杜甫 神仙姐姐 粽子 青花瓷 微信 淘宝 羊圈 牡丹花 兵马俑 龙门石窟 指南针 卧虎藏龙 红高粱 改革开放 世贸组织 经济特区'.split(): jieba.add_word(w, 10**7)
-for w in '大又圆 人不知 找水 没学 画画 船去 人死 本书 人民币 不高 中国人民 大多 过去 去学 个人 上卖 地说 牛马 日本军队 说明 上学习'.split(): jieba.del_word(w)
+for w in '雷军 后羿 嫦娥 屈原 王羲之 张骞 小米粥 广交会 过桥米线 月牙泉 比亚迪 杨利伟 董明珠 王传福 马化腾 任正非 张艺谋 章子怡 刘亦菲 二维码 支付宝 宇航员 航天员 南郭先生 叶公 赵括 小笼包 元宵节 国民党 灯谜 春城 石林 越国 苏东坡 杜甫 神仙姐姐 粽子 青花瓷 微信 淘宝 羊圈 牡丹花 兵马俑 龙门石窟 指南针 卧虎藏龙 红高粱 改革开放 世贸组织 经济特区 更羸 祖逖 刘琨 孙康 车胤 匡衡 江淹 曹刿 养由基 邹忌 陈尧咨 宗悫 嵇绍 常建 赵嘏 庾信 季布 子期 刘禅 热干面 鼓浪屿 摩天轮'.split(): jieba.add_word(w, 10**7)
+for w in '大又圆 人不知 找水 没学 画画 船去 人死 本书 人民币 不高 中国人民 大多 过去 去学 个人 上卖 地说 牛马 日本军队 说明 上学习 鹏飞 火把 回天 是从 书写 头牛 穷孩子 穷学生 三层楼 两句诗 一百步 结了婚 往后走 往前走 往北走 受过伤 小石头 天津人 盖房子 一百次 小口 鸡叫 走错'.split(): jieba.del_word(w)
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SRC, OUT = f'{ROOT}/content', f'{ROOT}/app/assets/content'
 LANGS = [l[1:].split('|')[0] for l in open(f'{SRC}/ui.txt', encoding='utf8') if l[0] == '@']
 PUNCT = '，。？！；：'
 # Names and set phrases in the stories that must stay in one piece.
-NAMES = set('袁隆平 毛泽东 长江 紫金山 唐人街 天眼 互联网 世博会 机器人 水稻 浦东 贵州 中国城 人们 有的 雷军 太空 人民 大海 大奖 大树 中亚 国外 看书 多大 上海 十字 本事 三国 三天 第一 大事 老大 看见 大夫 下雨 小笼包 长城 春节 中秋节 元宵节 端午节 京剧 故宫 小米 马云 马化腾 长安 南京 北斗 天宫 青花瓷 南郭先生 重庆 上海 北京 天安门 共产党 国民党 嫦娥四号 西湖 嫦娥 后羿 屈原 张骞 诸葛亮 孔子 老子 孙子 唐朝 宋朝 清朝 明朝 秦朝 汉朝 商朝 甲骨文 兵马俑 丝绸之路 太极拳 红楼梦'.split())
+NAMES = set('上海交通大学 西安交通大学 山东大学 中山大学 北京语言大学 天文学 联合国 山东 服务员 地铁站 火车站 成绩单 工作人员 手机卡 袁隆平 毛泽东 长江 紫金山 唐人街 天眼 互联网 世博会 机器人 水稻 浦东 贵州 中国城 人们 有的 雷军 太空 人民 大海 大奖 大树 中亚 国外 看书 多大 上海 十字 本事 三国 三天 第一 大事 老大 看见 大夫 下雨 小笼包 长城 春节 中秋节 元宵节 端午节 京剧 故宫 小米 马云 马化腾 长安 南京 北斗 天宫 青花瓷 南郭先生 重庆 上海 北京 天安门 共产党 国民党 嫦娥四号 西湖 嫦娥 后羿 屈原 张骞 诸葛亮 孔子 老子 孙子 唐朝 宋朝 清朝 明朝 秦朝 汉朝 商朝 甲骨文 兵马俑 丝绸之路 太极拳 红楼梦'.split())
 # Readings that depend on the word before, checked by eye.
 STORY_PY = {k: v.split() for k, v in {
     '还': 'hái', '骨头': 'gǔ tou', '老骨头': 'lǎo gǔ tou', '胡同': 'hú tòng', '划着': 'huá zhe', '划': 'huá', ('不', '着'): 'zháo', ('苗', '长'): 'zhǎng', ('自己', '种'): 'zhòng', ('研究', '种'): 'zhòng',
     ('一起', '种'): 'zhòng', ('可以', '种'): 'zhòng', ('高兴', '地'): 'de', ('一个', '地'): 'de', ('个', '地'): 'de', ('跳下来', '得'): 'dé', ('国外', '得'): 'dé', ('时候', '得'): 'dé',
 }.items()}
-PROPER = {'中国', '北京', '汉语', '中文', '小明', '王', '塔吉克斯坦', '上海'}
+PROPER = {'长城', '故宫', '外滩', '广交会', '西湖', '龙井', '阳朔', '苏州', '昆明', '少林寺', '天津', '鼓浪屿', '武汉', '郑国人', '孟母', '夸父', '后羿', '班超', '微信', '中国', '北京', '汉语', '中文', '小明', '王', '塔吉克斯坦', '上海'}
 
 # Readings the automatic tool gets wrong, or where a spoken form is taught.
 fix = {l.split('|')[0]: l.strip().split('|')[1].split() for l in open(f'{SRC}/pinyin_fixes.txt', encoding='utf8') if '|' in l}
@@ -57,6 +57,7 @@ def sentence(zh, t, path, n):
     for k in zh.split():
         if k in PUNCT and toks: toks[-1] += k
         else: toks.append(k)
+    while toks[-1][-1] in '？！。': toks[-1] = toks[-1][:-1]
     end = '？' if t['en'].endswith('?') else '！' if t['en'].endswith('!') else '。'
     toks[-1] += end
     clean = [k.strip(PUNCT) for k in toks]
@@ -69,6 +70,7 @@ def sentence(zh, t, path, n):
         if k == '地' and clean[j + 1:j + 2] != ['上']: part = ['de']  # adverb + 地 + verb
         if k == '长' and clean[j + 1:j + 2] == ['得']: part = ['zhǎng']  # to grow, to look
         word = part[0] + ''.join(("'" if x[0] in 'aāáǎàeēéěèoōóǒò' else '') + x for x in part[1:])
+        if len(k) == 4 and k not in PROPER and '儿' not in k: word = ' '.join(part)  # a chengyu is easier to read syllable by syllable
         py.append(word.capitalize() if not py or k in PROPER else word)
     return {'zh': toks, 'py': ' '.join(py), 't': t}
 
@@ -110,13 +112,18 @@ def story(zh, known):
             part = fix.get(t[0]) or (word_py(t[0]) if n > 1 and t[0] in known else word_py(t[0]) if t[0] in known and t[0] not in '只个地得种着' else erhua(t[0], part))
             if t[0] in ('一', '不'): part = [{'一': 'yī', '不': 'bù'}[t[0]]]
             t[1] = ' '.join(STORY_PY.get((prev, t[0])) or STORY_PY.get(t[0]) or part); prev = t[0]
+        for a, b in zip(han, han[1:] + [['', '']]):
+            if a[0] == '还' and b[0][:1] == '给': a[1] = 'huán'      # to give back
+            if a[0] == '量' and b[0][:1] == '了': a[1] = 'liáng'     # to measure
+            if a[0] == '倒' and b[0][:1] == '下': a[1] = 'dǎo'       # to fall
+            if b[0] == '地' and a[0] in ('认真', '好好', '慢慢', '高高兴兴', '努力', '安静'): b[1] = 'de'
         out.append(fused)
     return out
 
 def stories(china, known):
     """Joins stories.txt with the short texts: longer text, a fact and the Chinese version."""
     code = {l[0].upper(): l for l in LANGS}; by_id = {b['h'][1]: b for b in china}; cur = None
-    for path in [f'{SRC}/stories.txt']:
+    for path in sorted(glob.glob(f'{SRC}/stories*.txt')):
         for n, line in enumerate(open(path, encoding='utf8'), 1):
             line = line.strip()
             if not line: continue
@@ -127,6 +134,7 @@ def stories(china, known):
                 last = max((i for i, b in enumerate(china) if b['h'][0] == h[0]), default=len(china) - 1)
                 china.insert(last + 1, cur)
             elif line[0] == '@': cur = by_id.get(line[1:]) or die(path, n, f'no story {line[1:]}')
+            elif line[:2] == 'X:': (zh,), t = fields(path, n, line[2:], 1); cur['x'] = sentence(zh, t, path, n)
             elif line[:2] == 'Z:': cur['z'] = story(line[2:].strip(), known)
             elif line[1] == ':' and line[0] in code:
                 l = code[line[0]]; cur['b'][l] = '\n\n'.join(x.strip() for x in ([cur['b'][l]] if l in cur['b'] else []) + line[2:].split('//'))
@@ -135,7 +143,20 @@ def stories(china, known):
     for b in china:
         if not b.get('z') or set(b['b']) != set(LANGS) or 'f' in b and set(b['f']) != set(LANGS): sys.exit(f'stories: {b["h"]} is not complete')
         if len({x.count('\n\n') for x in b['b'].values()}) != 1: sys.exit(f'stories: {b["h"]} has different paragraphs per language')
-        if not os.path.exists(f'{ROOT}/app/assets/stories/{b["h"][1]}.webp'): sys.exit(f'no picture for {b["h"][1]}: python design/stories.py {b["h"][1]}')
+    return china
+
+def cities(china):
+    """Adds see, eat, getting around, study and two phrases to every city."""
+    by_id, cur = {b['h'][1]: b for b in china}, None
+    for path in (f'{SRC}/cities.txt', f'{SRC}/guides.txt'):
+        for n, line in enumerate(open(path, encoding='utf8'), 1):
+            line = line.strip()
+            if not line: continue
+            if line[0] == '@': cur = (by_id.get(line[1:]) or die(path, n, f'no story {line[1:]}')).setdefault('g', {'s': []})
+            elif line[0] == '>': (zh,), t = fields(path, n, line[1:], 1); cur['s'].append(sentence(zh, t, path, n))
+            else: (k,), t = fields(path, n, line, 1); cur[k] = t
+    for i, b in by_id.items():
+        if b['h'][0] == 'city' and set(b.get('g', {})) != {'s', 'see', 'eat', 'go', 'study'}: sys.exit(f'cities.txt: {i} is not complete')
     return china
 
 def words():
@@ -197,7 +218,7 @@ def main():
     packs = {
         'words': taught,
         'grammar': [{'id': b['h'][0], 'l': int(b['h'][1]), 'p': b['h'][2], 't': b['t'], 'b': b['b'], 's': b['s'], **({'x': b['x']} if 'x' in b else {})} for b in blocks('grammar', 3)],
-        'china': [{'sec': b['h'][0], 'id': b['h'][1], 'zh': b['h'][2], 'py': ' '.join(fix[b['h'][2] + '@china'] if b['h'][2] + '@china' in fix else word_py(b['h'][2]) if '，' not in b['h'][2] else syllables(b['h'][2])), 't': b['t'], 'b': b['b'], 'z': b['z'], **({'f': b['f']} if 'f' in b else {})} for b in stories(blocks('china', 3), {w['id'] for w in taught['words']})],
+        'china': [{'sec': b['h'][0], 'id': b['h'][1], 'zh': b['h'][2], 'py': ' '.join(fix[b['h'][2] + '@china'] if b['h'][2] + '@china' in fix else word_py(b['h'][2]) if '，' not in b['h'][2] else syllables(b['h'][2])), 't': b['t'], 'b': b['b'], 'z': b['z'], **{k: b[k] for k in 'fxg' if k in b}} for b in cities(stories(blocks('china', 3), {w['id'] for w in taught['words']}))],
         'ui': ui(),
     }
     for k, v in packs.items():

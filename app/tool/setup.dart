@@ -27,10 +27,12 @@ void _manifest() {
     exit(1);
   }
   var s = f.readAsStringSync();
-  for (final p in ['INTERNET', 'RECEIVE_BOOT_COMPLETED']) {
+  for (final p in ['INTERNET', 'RECEIVE_BOOT_COMPLETED', 'RECORD_AUDIO']) {
     s = addOnce(s, 'android.permission.$p',
         (s) => s.replaceFirst('<application', '<uses-permission android:name="android.permission.$p"/>\n    <application'));
   }
+  s = addOnce(s, 'android.hardware.microphone', (s) => s.replaceFirst('<application',
+      '<uses-feature android:name="android.hardware.microphone" android:required="false"/>\n    <application'));
   s = addOnce(s, 'android.intent.action.TTS_SERVICE', (s) {
     const intent = '<intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>';
     return s.contains('<queries>')
@@ -155,6 +157,8 @@ void _plist() {
   var s = f.readAsStringSync();
   String put(String s, String xml) => s.replaceFirst('<dict>', '<dict>\n$xml');
   s = addOnce(s, 'ITSAppUsesNonExemptEncryption', (s) => put(s, '\t<key>ITSAppUsesNonExemptEncryption</key>\n\t<false/>'));
+  s = addOnce(s, 'NSMicrophoneUsageDescription', (s) => put(s,
+      '\t<key>NSMicrophoneUsageDescription</key>\n\t<string>Hanora listens while you say a word in Tone Check and shows your tones. Your voice stays on this phone.</string>'));
   s = addOnce(s, 'CFBundleLocalizations', (s) => put(s,
       '\t<key>CFBundleLocalizations</key>\n\t<array>\n\t\t<string>en</string>\n\t\t<string>ru</string>\n\t\t<string>tg</string>\n\t</array>'));
   s = addOnce(s, 'FlutterDeepLinkingEnabled', (s) => put(s, '\t<key>FlutterDeepLinkingEnabled</key>\n\t<false/>'));

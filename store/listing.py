@@ -5,17 +5,18 @@ T = {
   title='Hanora: Learn Chinese', subtitle='HSK words, tones and games',
   short='Learn Chinese in English, Russian or Tajik: HSK words, tones, games and tests.',
   keywords='chinese,mandarin,hsk,hanzi,pinyin,tones,vocabulary,grammar,characters,writing,dictionary,china',
-  promo='Now with HSK 1–4: 1,950 words, 51 grammar lessons and 104 stories about China.',
+  promo='Now with HSK 1–5: 3,497 words, 220 stories and guides about China.',
   full='''Learn Chinese in your own language. Hanora explains everything in English, Russian and Tajik, in lessons of about five minutes.
 
 SEE THE TONES
-Every tone has its own colour and line, everywhere in the app. You see the melody of a word, hear it, and train it in the Tone Master game.
+Every tone has its own colour and line, everywhere in the app. You see the melody of a word, hear it, and train it in the Tone Master game. In Tone Check you say the word yourself and see your own tones. Your voice stays on your phone.
 
-HSK 1–4, STEP BY STEP
-• 1,950 words, following the new HSK 3.0 word list
+HSK 1–5, STEP BY STEP
+• 3,497 words, following the new HSK 3.0 word list
+• A lesson map that takes you across China, from Beijing to the space station
 • Sound for every word and sentence, also slowly
 • Animated stroke order, and writing with your finger
-• 51 grammar lessons, with typical mistakes and the right way to say it
+• 51 grammar lessons (HSK 1–4), with typical mistakes and the right way to say it
 
 WORDS THAT STAY
 Hanora brings each word back just before you forget it. Lessons, games and the dictionary work without internet.
@@ -29,7 +30,8 @@ GET READY FOR HSK
 Practice tests with listening and reading, against the clock, with your mistakes explained at the end.
 
 DISCOVER CHINA
-104 illustrated stories: festivals, cities, old dynasties, modern success stories, chengyu, great people, technology.
+220 illustrated stories and guides: festivals, cities, old dynasties, modern success stories, chengyu, great people, technology.
+20 universities and a guide to studying in China. Chinese for real life: market, factory, taxi, hospital, bank, airport.
 Read each one in your language or in easy Chinese with pinyin. Tap a word to hear it and see its meaning.
 
 SAFE
@@ -42,17 +44,18 @@ Hanora is an independent app. It is not connected with the organisers of the HSK
   title='Hanora: китайский язык', subtitle='Слова HSK, тоны и игры',
   short='Китайский на русском и таджикском: слова HSK, тоны, иероглифы, игры и тесты.',
   keywords='китайский,hsk,иероглифы,пиньинь,тоны,слова,грамматика,словарь,путунхуа,учить,китай,прописи',
-  promo='Теперь HSK 1–4: 1950 слов, 51 урок грамматики и 104 истории о Китае.',
+  promo='Теперь HSK 1–5: 3497 слов, 220 историй и гидов о Китае.',
   full='''Учите китайский на своём языке. Hanora объясняет всё на русском, таджикском и английском, урок занимает около пяти минут.
 
 ТОНЫ МОЖНО УВИДЕТЬ
-У каждого тона свой цвет и линия во всём приложении. Вы видите мелодию слова, слышите её и тренируете в игре «Мастер тонов».
+У каждого тона свой цвет и линия во всём приложении. Вы видите мелодию слова, слышите её и тренируете в игре «Мастер тонов». В «Проверке тонов» вы сами говорите слово и видите свои тоны. Голос остаётся на вашем телефоне.
 
-HSK 1–4 ШАГ ЗА ШАГОМ
-• 1950 слов по новому списку HSK 3.0
+HSK 1–5 ШАГ ЗА ШАГОМ
+• 3497 слов по новому списку HSK 3.0
+• Карта уроков через весь Китай: от Пекина до космической станции
 • Озвучка каждого слова и предложения, в том числе медленная
 • Анимация порядка черт и письмо пальцем
-• 51 урок грамматики с типичными ошибками и правильным вариантом
+• 51 урок грамматики (HSK 1–4) с типичными ошибками и правильным вариантом
 
 СЛОВА ОСТАЮТСЯ В ПАМЯТИ
 Hanora возвращает слово как раз перед тем, как вы его забудете. Уроки, игры и словарь работают без интернета.
@@ -66,7 +69,8 @@ Hanora возвращает слово как раз перед тем, как �
 Пробные тесты с аудированием и чтением на время и разбором ошибок в конце.
 
 ОТКРОЙТЕ КИТАЙ
-104 истории с картинками: праздники, города, древние династии, успехи современности, чэнъюй, великие люди, технологии.
+220 историй и гидов с картинками: праздники, города, древние династии, успехи современности, чэнъюй, великие люди, технологии.
+20 университетов и гид по учёбе в Китае. Китайский для жизни: рынок, фабрика, такси, больница, банк, аэропорт.
 Читайте на своём языке или на простом китайском с пиньинем. Нажмите на слово, чтобы услышать его и узнать значение.
 
 БЕЗОПАСНО
@@ -78,14 +82,14 @@ Hanora — независимое приложение. Оно не связан
  'tg': dict(
   title='Hanora: забони чинӣ', subtitle='Калимаҳои HSK ва бозиҳо',
   short='Забони чинӣ бо тоҷикӣ: калимаҳои HSK, оҳангҳо, иероглифҳо ва бозиҳо.',
-  keywords='', promo='Акнун HSK 1–4: 1950 калима, 51 дарси грамматика ва 104 ҳикоя дар бораи Чин.',
+  keywords='', promo='Акнун HSK 1–5: 3497 калима, 220 ҳикоя ва роҳнамо дар бораи Чин.',
   full='''Забони чиниро бо забони худат омӯз. Hanora ҳама чизро бо тоҷикӣ, русӣ ва англисӣ мефаҳмонад, як дарс қариб панҷ дақиқа аст.
 
 ОҲАНГҲОРО ДИДАН МУМКИН
 Дар барнома ҳар оҳанг ранг ва хати худро дорад. Шумо оҳанги калимаро мебинед, мешунавед ва дар бозии «Устоди оҳангҳо» машқ мекунед.
 
-HSK 1–4 ҚАДАМ БА ҚАДАМ
-• 1950 калима аз рӯи рӯйхати нави HSK 3.0
+HSK 1–5 ҚАДАМ БА ҚАДАМ
+• 3497 калима аз рӯи рӯйхати нави HSK 3.0
 • Овози ҳар калима ва ҷумла, оҳиста ҳам
 • Тартиби хатҳо ва навиштан бо ангушт
 • 51 дарси грамматика бо хатоҳои маъмул ва шакли дуруст
@@ -96,7 +100,7 @@ HSK 1–4 ҚАДАМ БА ҚАДАМ
 • Вазифаҳои рӯз ва нишонҳо бо шербача Сяо Ши
 
 ЧИНРО КАШФ КУНЕД
-104 ҳикояи расмдор: идҳо, шаҳрҳо, сулолаҳои қадим, муваффақиятҳои имрӯз, чэнюй, бузургон, технология.
+220 ҳикоя ва роҳнамои расмдор: идҳо, шаҳрҳо, сулолаҳои қадим, муваффақиятҳои имрӯз, чэнюй, бузургон, технология.
 Бо забони худ ё бо чинии содда бо пинйин хонед. Калимаро пахш кунед, то онро шунавед ва маънояшро бинед.
 
 БЕХАТАР

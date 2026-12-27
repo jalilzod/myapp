@@ -4,9 +4,9 @@ import 'state.dart';
 
 /// Tones are the hardest part of Chinese, so they are the visual language of
 /// the whole app: every tone has one colour and one contour, everywhere.
-List<Color> get toneColors => app.dark ? _darkTones : lightTones;
+List<Color> get toneColors => app.dark ? darkTones : lightTones;
 
-const _darkTones = [
+const darkTones = [
   Color(0xFFA9B4E0),
   Color(0xFF7FB0FF),
   Color(0xFF5FD494),

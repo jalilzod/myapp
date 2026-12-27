@@ -1,0 +1,126 @@
+@beida
+strong|Chinese studies, history, economics, medicine, mathematics|Китаистика, история, экономика, медицина, математика|Чиншиносӣ, таърих, иқтисод, тиб, риёзиёт
+@qinghua
+strong|Engineering, computer science, architecture, management|Инженерия, информатика, архитектура, менеджмент|Муҳандисӣ, информатика, меъморӣ, менеҷмент
+@fudan
+strong|Journalism, economics, medicine, international relations|Журналистика, экономика, медицина, международные отношения|Рӯзноманигорӣ, иқтисод, тиб, муносибатҳои байналмилалӣ
+@jiaoda
+strong|Ships and ocean engineering, mechanics, medicine, business|Судостроение, механика, медицина, бизнес|Киштисозӣ, механика, тиб, бизнес
+@zheda
+strong|Computer science, engineering, agriculture, medicine|Информатика, инженерия, сельское хозяйство, медицина|Информатика, муҳандисӣ, кишоварзӣ, тиб
+@nanda
+strong|Astronomy, physics, Chinese literature, geology|Астрономия, физика, китайская литература, геология|Астрономия, физика, адабиёти чинӣ, геология
+@wuda
+strong|Mapping and remote sensing, law, biology, library science|Картография, право, биология, библиотечное дело|Харитасозӣ, ҳуқуқ, биология, китобдорӣ
+@xiada
+strong|Economics, chemistry, ocean science, Chinese for foreigners|Экономика, химия, океанология, китайский для иностранцев|Иқтисод, химия, илми баҳр, чинӣ барои хориҷиён
+@zhongda
+strong|Medicine, business, biology, oceans|Медицина, бизнес, биология, океанология|Тиб, бизнес, биология, илми баҳр
+@hagongda
+strong|Space technology, robots, welding, civil engineering|Космическая техника, роботы, сварка, строительство|Техникаи кайҳонӣ, робот, кафшер, сохтмон
+@beiyu
+strong|Chinese language, translation, teaching Chinese|Китайский язык, перевод, преподавание китайского|Забони чинӣ, тарҷума, омӯзонидани чинӣ
+@huake
+strong|Mechanical engineering, optics, electricity, medicine|Машиностроение, оптика, электротехника, медицина|Мошинсозӣ, оптика, барқ, тиб
+@tongji
+strong|Architecture, city planning, bridges, cars|Архитектура, градостроительство, мосты, автомобили|Меъморӣ, нақшаи шаҳр, пулҳо, автомобил
+@chuanda
+strong|Dentistry, medicine, materials, history|Стоматология, медицина, материаловедение, история|Дандонпизишкӣ, тиб, маводшиносӣ, таърих
+@xijiaoda
+strong|Energy, electrical engineering, management, medicine|Энергетика, электротехника, менеджмент, медицина|Энергетика, барқ, менеҷмент, тиб
+@shandaqingdao
+strong|Literature and history, mathematics, medicine, materials|Литература и история, математика, медицина, материаловедение|Адабиёт ва таърих, риёзиёт, тиб, маводшиносӣ
+@beishida
+strong|Education, psychology, geography, Chinese teaching|Педагогика, психология, география, преподавание китайского|Педагогика, психология, география, омӯзонидани чинӣ
+@zhongkeda
+strong|Physics, chemistry, computer science, space science|Физика, химия, информатика, науки о космосе|Физика, химия, информатика, илми кайҳон
+@lanzhou
+strong|Chemistry, grassland science, weather science, physics|Химия, наука о пастбищах, метеорология, физика|Химия, илми чарогоҳ, обуҳавошиносӣ, физика
+@xinjiangdaxue
+strong|Computer science, chemistry, languages, resources|Информатика, химия, языки, природные ресурсы|Информатика, химия, забонҳо, захираҳои табиӣ
+@xuezhongguo
+strong|Language level: usually HSK 3 for a bachelor's in Chinese with the government scholarship, HSK 4 for a master's. Many universities ask for one level more, and English programmes ask for an English test.|Уровень языка: для бакалавриата на китайском по госстипендии обычно HSK 3, для магистратуры HSK 4. Многие вузы просят на уровень выше, а для программ на английском нужен тест по английскому.|Сатҳи забон: барои бакалавриат бо чинӣ бо стипендияи давлатӣ одатан HSK 3, барои магистратура HSK 4. Бисёр донишгоҳҳо як сатҳ зиёдтар мехоҳанд, барномаҳои англисӣ санҷиши англисӣ мепурсанд.
+apply|Usual age limits: up to 25 for a bachelor's, 35 for a master's, 40 for a doctorate. Rules change every year, so read the official page before you apply. The scholarship council works with no agents: never pay someone who “guarantees” it.|Обычные ограничения по возрасту: до 25 лет для бакалавриата, 35 для магистратуры, 40 для докторантуры. Правила меняются каждый год, читайте официальную страницу. Совет по стипендиям не работает с посредниками: не платите тем, кто «гарантирует» её.|Маҳдудияти синну сол одатан: то 25 барои бакалавриат, 35 магистратура, 40 докторантура. Қоидаҳо ҳар сол иваз мешаванд, саҳифаи расмиро хонед. Шӯрои стипендия бо миёнаравҳо кор намекунад: ба касе, ки онро «кафолат» медиҳад, пул надиҳед.
+>我 想 申请 奖学金|I would like to apply for a scholarship|Я хочу подать на стипендию|Ман барои стипендия дархост додан мехоҳам
+>需要 准备 什么 材料 ？|What documents do I need?|Какие документы нужны?|Кадом ҳуҷҷатҳо лозиманд?
+>什么 时候 开学 ？|When does the term start?|Когда начинается семестр?|Семестр кай сар мешавад?
+>宿舍 一 个 月 多少 钱 ？|How much is the dormitory per month?|Сколько стоит общежитие в месяц?|Хобгоҳ дар як моҳ чанд пул аст?
+@life_shichang
+>这 个 怎么 卖 ？|How much is this?|Почём это?|Ин чанд пул аст?
+>太 贵 了 ， 便宜 一点儿|Too expensive, a little cheaper|Слишком дорого, чуть дешевле|Хеле қимат, каме арзонтар
+>最 低 多少 钱 ？|What is your lowest price?|Какая самая низкая цена?|Нархи пасттарин чанд аст?
+>有 现货 吗 ？|Do you have it in stock?|Есть в наличии?|Моли тайёр ҳаст?
+>我 先 看看|I am just looking for now|Я пока смотрю|Ман ҳоло мебинам
+>什么 时候 可以 发货 ？|When can you send it?|Когда сможете отправить?|Кай фиристода метавонед?
+@life_gongchang
+>我 想 看看 样品|I would like to see a sample|Я хочу посмотреть образец|Ман намунаро дидан мехоҳам
+>可以 做 我们 的 牌子 吗 ？|Can you put our brand on it?|Можете сделать под нашим брендом?|Бо бренди мо сохта метавонед?
+>一千 个 要 多少 天 ？|How many days for one thousand pieces?|Сколько дней на тысячу штук?|Барои ҳазор дона чанд рӯз лозим?
+>质量 怎么样 ？|How is the quality?|Как качество?|Сифаташ чӣ хел?
+>先 付 百分之三十|Thirty percent first|Сначала тридцать процентов|Аввал сӣ фоиз
+>请 按 样品 做|Please make it like the sample|Сделайте как образец, пожалуйста|Лутфан мисли намуна созед
+@life_huoyun
+>我 要 寄 货 去 塔吉克斯坦|I want to send goods to Tajikistan|Я хочу отправить товар в Таджикистан|Ман ба Тоҷикистон мол фиристодан мехоҳам
+>一 公斤 多少 钱 ？|How much per kilogram?|Сколько за килограмм?|Як кило чанд пул?
+>多少 天 能 到 ？|How many days until it arrives?|Через сколько дней придёт?|Дар чанд рӯз мерасад?
+>一共 有 二十 箱|There are twenty boxes in all|Всего двадцать коробок|Ҳамагӣ бист қуттӣ
+>请 小心 ， 容易 坏|Careful please, it breaks easily|Осторожно, хрупкое|Эҳтиёт, зуд мешиканад
+>请 给 我 单号|Please give me the tracking number|Дайте, пожалуйста, номер отслеживания|Лутфан рақами пайгириро диҳед
+@life_dache
+>去 这 个 地方|To this place, please|Сюда, пожалуйста|Ба ин ҷо, лутфан
+>我 在 东 门 等 你|I am waiting at the east gate|Жду вас у восточных ворот|Дар дарвозаи шарқӣ интизорам
+>要 多 长 时间 ？|How long will it take?|Сколько времени ехать?|Чӣ қадар вақт мегирад?
+>请 开 慢 一点儿|Please drive a little slower|Помедленнее, пожалуйста|Каме оҳистатар ронед
+>就 在 这儿 停|Stop right here|Остановите здесь|Ҳамин ҷо истед
+>可以 开 空调 吗 ？|Can you turn on the air conditioning?|Можно включить кондиционер?|Кондитсионерро даргиронда метавонед?
+@life_yiyuan
+>我 不 舒服|I don't feel well|Мне нехорошо|Ман худро бад ҳис мекунам
+>我 这儿 疼|It hurts here|У меня болит здесь|Ин ҷоям дард мекунад
+>我 发烧 了|I have a fever|У меня температура|Ман таб дорам
+>我 对 这 个 药 过敏|I am allergic to this medicine|У меня аллергия на это лекарство|Ман ба ин дору аллергия дорам
+>一 天 吃 几 次 ？|How many times a day?|Сколько раз в день принимать?|Дар як рӯз чанд бор?
+>请 帮 我 叫 救护车|Please call an ambulance|Вызовите, пожалуйста, скорую|Лутфан ёрии таъҷилӣ даъват кунед
+@life_shoujifu
+>可以 扫码 吗 ？|Can I pay with a QR code?|Можно по QR-коду?|Бо QR-код мумкин?
+>我 扫 你 还是 你 扫 我 ？|Do I scan you or do you scan me?|Мне сканировать вас или вам меня?|Ман шуморо скан кунам ё шумо маро?
+>付 好 了|I have paid|Оплатил|Пардохт кардам
+>没有 网 了|There is no internet|Нет интернета|Интернет нест
+>可以 用 现金 吗 ？|Can I use cash?|Можно наличными?|Пули нақд мумкин?
+@life_fandian
+>我们 四 个 人|There are four of us|Нас четверо|Мо чор нафар
+>我 不 吃 猪肉|I don't eat pork|Я не ем свинину|Ман гӯшти хук намехӯрам
+>这 是 清真 的 吗 ？|Is this halal?|Это халяль?|Ин ҳалол аст?
+>有 什么 好吃 的 ？|What is good here?|Что посоветуете?|Чӣ болаззат ҳаст?
+>请 给 我 一 双 筷子|A pair of chopsticks, please|Палочки, пожалуйста|Лутфан як ҷуфт чӯбча
+>服务员 ， 买单|Waiter, the bill please|Официант, счёт|Пешхизмат, ҳисоб
+@life_jiudian
+>我 订 了 一 个 房间|I have booked a room|Я забронировал номер|Ман ҳуҷра фармоиш додам
+>有 空 房间 吗 ？|Do you have a free room?|Есть свободный номер?|Ҳуҷраи холӣ ҳаст?
+>这 是 我 的 护照|Here is my passport|Вот мой паспорт|Ин паспорти ман
+>几 点 吃 早饭 ？|What time is breakfast?|Во сколько завтрак?|Наҳорӣ соати чанд?
+>空调 坏 了|The air conditioner is broken|Кондиционер сломан|Кондитсионер вайрон аст
+>我 要 退房|I would like to check out|Я хочу выписаться|Ман рафтан мехоҳам
+@life_huochezhan
+>我 要 买 一 张 去 北京 的 票|One ticket to Beijing, please|Один билет до Пекина, пожалуйста|Як чипта ба Пекин, лутфан
+>最 早 的 车 几 点 ？|When is the first train?|Во сколько самый ранний поезд?|Қатори аввалин соати чанд?
+>检票口 在 哪儿 ？|Where is the gate?|Где выход на посадку?|Даромадгоҳ дар куҷост?
+>这 是 我 的 座位|This is my seat|Это моё место|Ин ҷои ман аст
+>我 的 车 晚 点 了 吗 ？|Is my train late?|Мой поезд опаздывает?|Қатори ман дер мекунад?
+@life_zufang
+>房租 一 个 月 多少 钱 ？|How much is the rent per month?|Сколько аренда в месяц?|Иҷора дар як моҳ чанд?
+>押金 要 付 多少 ？|How much is the deposit?|Какой залог?|Гарав чанд аст?
+>离 地铁站 远 吗 ？|Is it far from the metro?|Далеко от метро?|Аз метро дур аст?
+>我 可以 看看 房子 吗 ？|May I see the flat?|Можно посмотреть квартиру?|Хонаро дидан мумкин?
+>洗衣机 不 能 用|The washing machine does not work|Стиральная машина не работает|Мошини ҷомашӯӣ кор намекунад
+@life_yinhang
+>我 想 买 手机卡|I want to buy a SIM card|Я хочу купить сим-карту|Ман сим-корт харидан мехоҳам
+>我 要 开 一 个 账户|I want to open an account|Я хочу открыть счёт|Ман ҳисоб кушодан мехоҳам
+>每 个 月 多少 流量 ？|How much data per month?|Сколько интернета в месяц?|Дар як моҳ чанд гигабайт?
+>我 想 换 人民币|I want to change money into yuan|Я хочу обменять на юани|Ман юан иваз кардан мехоҳам
+>我 忘 了 密码|I forgot my password|Я забыл пароль|Рамзро фаромӯш кардам
+@life_jichang
+>我 来 中国 旅游|I came to China to travel|Я приехал в Китай как турист|Ман ба Чин барои саёҳат омадам
+>我 来 出差|I am here on business|Я в командировке|Ман бо сафари корӣ омадам
+>行李 在 哪儿 拿 ？|Where do I get my luggage?|Где получить багаж?|Бағоҷро аз куҷо мегиранд?
+>我 的 行李 没 到|My luggage has not arrived|Мой багаж не прилетел|Бағоҷи ман нарасид
+>地铁站 怎么 走 ？|How do I get to the metro?|Как пройти к метро?|Ба метро чӣ тавр мераванд?

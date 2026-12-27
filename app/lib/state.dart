@@ -179,6 +179,14 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
       words['$k'] = WordState(v[0] as int, DateTime.fromMillisecondsSinceEpoch(v[1] as int));
     });
 
+    // This app brings newer content than anything saved by an older version.
+    if ((_prefs.getInt('bundle') ?? 0) < Content.bundle) {
+      for (final p in Content.packs) {
+        await _prefs.remove('pack_$p');
+        if ((_prefs.getInt('pack_v_$p') ?? 0) < Content.bundle) await _prefs.setInt('pack_v_$p', Content.bundle);
+      }
+      await _prefs.setInt('bundle', Content.bundle);
+    }
     for (final p in Content.packs) {
       final saved = _prefs.getString('pack_$p');
       try {
@@ -721,7 +729,7 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
       for (final r in rows) {
         final String name = r['name'];
         final version = r['version'] as int;
-        if (version <= (_prefs.getInt('pack_v_$name') ?? 1)) continue;
+        if (version <= (_prefs.getInt('pack_v_$name') ?? Content.bundle)) continue;
         final full = await _db.from('content_packs').select('data').eq('name', name).single();
         final source = jsonEncode(full['data']);
         content.apply(name, source);

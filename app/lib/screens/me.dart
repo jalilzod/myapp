@@ -7,6 +7,7 @@ import '../fun.dart';
 import '../state.dart';
 import '../theme.dart';
 import 'account.dart';
+import 'author.dart';
 import 'onboarding.dart';
 
 /// Asks for a username. Also used before looking for partners.
@@ -221,6 +222,7 @@ class MeScreen extends StatelessWidget {
                   _row(Icons.notifications_off_outlined, app.t('reminder_off'), '', () => app.setReminder(-1)),
                 _row(_looks[app.look] ?? Icons.brightness_auto_outlined, app.t('look'), app.t('look_${app.look}'), () => _pickLook(context)),
                 _row(Icons.flag_outlined, app.t('your_country'), countryName(app.country), () => _pickCountry(context)),
+                _row(Icons.auto_awesome_rounded, app.t('author'), 'Qiyomiddin Jalilov', () => push(context, const AuthorScreen())),
                 if (siteUrl.startsWith('https://')) ...[
                   _row(Icons.privacy_tip_outlined, app.t('privacy'), '', () => _open('/privacy.html')),
                   _row(Icons.help_outline_rounded, app.t('support'), '', () => _open('/support.html')),

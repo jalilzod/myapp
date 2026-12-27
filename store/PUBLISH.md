@@ -24,7 +24,8 @@ Store forms change. When a question looks different from this list, answer what 
 | User ID, username | Yes | Account, rankings | Yes |
 | Country chosen by the user | Yes | Rankings | Yes |
 | App activity: progress, scores, study time | Yes | App function | Yes |
-| Precise location, contacts, photos, microphone, payments | No | | |
+| Precise location, contacts, photos, payments | No | | |
+| Voice (Tone Check) | No: used on the phone only, never sent or saved | | |
 
 - Shared with other companies: No (Supabase only works for you). Ads: No. Tracking: No.
 - Encrypted in transit: Yes. Users can delete their data: Yes.

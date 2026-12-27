@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../countries.dart';
-import '../fun.dart';
 import '../state.dart';
 import '../theme.dart';
 import 'account.dart';
@@ -31,22 +30,25 @@ class _OnboardingState extends State<Onboarding> {
   Widget build(BuildContext context) => Scaffold(
         body: Stack(children: [
           Positioned.fill(
-              child: Image.asset(app.dark ? 'assets/art/land_dark.png' : 'assets/art/land_light.png',
-                  fit: BoxFit.cover, alignment: Alignment.bottomRight, excludeFromSemantics: true)),
+              child: Image.asset('assets/photos/${const ['kongzhonglouge', 'yimingjingren', 'guilin'][step]}.webp',
+                  fit: BoxFit.cover,
+                  excludeFromSemantics: true,
+                  errorBuilder: (_, __, ___) => Image.asset('assets/art/land_dark.png', fit: BoxFit.cover))),
+          const Positioned.fill(child: ColoredBox(color: Color(0x400B1130))),
           SafeArea(child: switch (step) { 0 => _language(), 1 => _country(), _ => _start() }),
         ]),
       );
 
-  /// White sheet at the bottom, with the cub sitting on its edge.
-  Widget _sheet(String mood, {required Widget above, required List<Widget> children}) => LayoutBuilder(
+  /// White sheet at the bottom, over the picture.
+  Widget _sheet({required Widget above, required List<Widget> children}) => LayoutBuilder(
         builder: (_, box) => SingleChildScrollView(
           child: ConstrainedBox(
             constraints: BoxConstraints(minHeight: box.maxHeight),
             child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
               Padding(padding: const EdgeInsets.fromLTRB(24, 24, 24, 0), child: above),
-              Cub(mood, size: 210),
-              Transform.translate(
-                offset: const Offset(0, -14),
+              const SizedBox(height: 26),
+              Padding(
+                padding: const EdgeInsets.only(bottom: 14),
                 child: Container(
                   width: double.infinity,
                   margin: const EdgeInsets.symmetric(horizontal: 14),
@@ -61,10 +63,13 @@ class _OnboardingState extends State<Onboarding> {
       );
 
   Widget _language() => _sheet(
-        'hi',
         above: Column(children: [
-          Text('你好', style: brush(72, color: accent)),
-          Text('Hanora', style: h1.copyWith(fontSize: 42)),
+          ClipRRect(
+              borderRadius: BorderRadius.circular(26),
+              child: Image.asset('assets/art/icon.png', width: 108, height: 108, excludeFromSemantics: true)),
+          const SizedBox(height: 14),
+          Text('你好', style: brush(66, color: Colors.white)),
+          Text('Hanora', style: h1.copyWith(fontSize: 42, color: Colors.white)),
         ]),
         children: [
           for (final l in app.content.languages.entries)
@@ -106,8 +111,7 @@ class _OnboardingState extends State<Onboarding> {
       );
 
   Widget _start() => _sheet(
-        'joy',
-        above: Text('加油', style: brush(80, color: accent)),
+        above: Text('加油', style: brush(80, color: Colors.white)),
         children: [
           Text(app.t('tagline'), style: h2, textAlign: TextAlign.center),
           const SizedBox(height: 8),

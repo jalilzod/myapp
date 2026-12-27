@@ -14,6 +14,7 @@ import 'package:hanora/main.dart';
 import 'package:hanora/screens/china.dart';
 import 'package:hanora/screens/dictionary.dart';
 import 'package:hanora/screens/exam.dart';
+import 'package:hanora/screens/journey.dart';
 import 'package:hanora/screens/runner.dart';
 import 'package:hanora/state.dart';
 import 'package:hanora/theme.dart';
@@ -52,8 +53,7 @@ Future<void> _tab(WidgetTester t, String key) async {
 }
 
 final shots = <Shot>[
-  Shot('学', const [Color(0xFF5B8BFF), Color(0xFF1C37B4)], 'Learn Chinese\nin your language', 'Китайский\nна твоём языке', () => const Shell(),
-      cub: 'joy'),
+  Shot('学', const [Color(0xFF5B8BFF), Color(0xFF1C37B4)], 'Learn Chinese on a\njourney across China', 'Учите китайский\nв пути по Китаю', () => const _Map()),
   Shot('声', const [Color(0xFFFF7A55), Color(0xFFB81F2C)], 'See and hear\nevery tone', 'Тоны можно видеть\nи слышать',
       () => Runner(title: '', kind: 'unit', ref: 'greet:0', make: () {
             final m = ExMaker(1);
@@ -70,10 +70,10 @@ final shots = <Shot>[
       act: (t) async {
         await app.setStoryView(chinese: true, pinyin: true);
         await t.pump();
-        await t.drag(find.byType(CustomScrollView), const Offset(0, -130), warnIfMissed: false);
+        await t.drag(find.byType(ListView).last, const Offset(0, -260), warnIfMissed: false);
         await t.pump(const Duration(milliseconds: 600));
       }),
-  Shot('城', const [Color(0xFFFFB24A), Color(0xFFD0561C)], '104 stories\nabout China', '104 истории\nо Китае', () => const Shell(),
+  Shot('城', const [Color(0xFFFFB24A), Color(0xFFD0561C)], '220 stories and\nguides to China', '220 историй\nи гидов о Китае', () => const Shell(),
       act: (t) async {
         await _tab(t, 'china');
         await _tab(t, 's_city');
@@ -217,6 +217,22 @@ Uint8List _png(Uint8List rgba, int w, int h) {
   chunk('IDAT', zlib.encode(raw));
   chunk('IEND', const []);
   return out.toBytes();
+}
+
+/// The lesson map, a little way down the road.
+class _Map extends StatelessWidget {
+  const _Map();
+  @override
+  Widget build(BuildContext context) {
+    final units = app.content.units.where((u) => u.level == 1).toList();
+    final next = units.firstWhere((u) => app.doneIn(u) < u.lessons);
+    return Scaffold(
+      body: SingleChildScrollView(
+        controller: ScrollController(initialScrollOffset: 300),
+        child: Column(children: journey(context, 1, units, next)),
+      ),
+    );
+  }
 }
 
 class _Poster extends StatelessWidget {

@@ -1,0 +1,140 @@
+@beijing
+see|The Forbidden City (book ahead), the Great Wall at Mutianyu, the Temple of Heaven at sunrise, the hutong lanes around Houhai lake.|Запретный город (билеты заранее), Великая стена в Мутяньюй, Храм Неба на рассвете, переулки-хутуны у озера Хоухай.|Шаҳри Мамнӯъ (чиптаро пешакӣ гиред), Девори Бузург дар Мутянюй, Маъбади Осмон дар субҳ, кӯчаҳои хутун назди кӯли Хоухай.
+eat|Peking duck in thin pancakes, noodles with soybean sauce 炸酱面, lamb hot pot 涮羊肉. Halal food: Niujie street.|Утка по-пекински в тонких блинчиках, лапша с соевой пастой 炸酱面, хого с бараниной 涮羊肉. Халяль: улица Нюцзе.|Мурғобии пекинӣ дар нони тунук, угро бо хамираи лӯбиё 炸酱面, хого бо гӯшти гӯсфанд 涮羊肉. Ҳалол: кӯчаи Нюзе.
+go|Two airports, Capital and Daxing. The metro goes everywhere, and the train to Shanghai takes about four and a half hours.|Два аэропорта: Столичный и Дасин. Метро идёт везде, поезд до Шанхая — около четырёх с половиной часов.|Ду фурудгоҳ: Пойтахт ва Дасин. Метро ба ҳама ҷо меравад, қатор то Шанхай тақрибан чору ним соат.
+study|Peking University 北京大学, Tsinghua 清华大学, and Beijing Language and Culture University 北京语言大学, a favourite for learning Chinese.|Пекинский университет 北京大学, Цинхуа 清华大学 и Пекинский университет языка и культуры 北京语言大学, любимое место для изучения китайского.|Донишгоҳи Пекин 北京大学, Синхуа 清华大学 ва Донишгоҳи забон ва фарҳанги Пекин 北京语言大学, ҷои маҳбуби омӯзиши чинӣ.
+>我 想 去 长城|I want to go to the Great Wall|Я хочу поехать на Великую стену|Ман ба Девори Бузург рафтан мехоҳам
+>去 故宫 坐 几 号 线 ？|Which metro line goes to the Forbidden City?|Какая линия метро идёт к Запретному городу?|Кадом хати метро ба Шаҳри Мамнӯъ меравад?
+@shanghai
+see|The Bund at night, the towers of Lujiazui, Yu Garden, the plane trees of Wukang Road, and Disneyland for families.|Набережная Вайтань ночью, башни Луцзяцзуй, сад Юйюань, платаны улицы Укан и Диснейленд для семьи.|Соҳили Вайтан дар шаб, бурҷҳои Лузязуй, боғи Юйюан, чинорҳои кӯчаи Укан ва Диснейленд барои оила.
+eat|Soup dumplings 小笼包, pan-fried buns 生煎, sweet braised pork 红烧肉, river crab in autumn.|Пельмени с бульоном 小笼包, жареные булочки 生煎, сладкая тушёная свинина 红烧肉, осенью — речной краб.|Тушбераи шӯрбодор 小笼包, кулчаи бирёни 生煎, дар тирамоҳ харчанги дарёӣ.
+go|The Maglev train from Pudong airport runs at up to 300 km/h. The metro is one of the longest in the world.|Поезд Maglev из аэропорта Пудун разгоняется до 300 км/ч. Метро — одно из самых длинных в мире.|Қатори Maglev аз фурудгоҳи Пудун то 300 км/соат меравад. Метрояш яке аз дарозтаринҳо дар ҷаҳон аст.
+study|Fudan 复旦大学, Shanghai Jiao Tong 上海交通大学, Tongji 同济大学 (architecture), East China Normal 华东师范大学 (Chinese teachers).|Фудань 复旦大学, Шанхайский Цзяотун 上海交通大学, Тунцзи 同济大学 (архитектура), Восточно-Китайский педагогический 华东师范大学.|Фудан 复旦大学, Зяотуни Шанхай 上海交通大学, Тунзи 同济大学 (меъморӣ), Донишгоҳи омӯзгории Чини Шарқӣ 华东师范大学.
+>外滩 怎么 走 ？|How do I get to the Bund?|Как пройти к Вайтаню?|Ба Вайтан чӣ тавр мераванд?
+>我 要 一 份 小笼包|One portion of soup dumplings, please|Одну порцию пельменей с бульоном, пожалуйста|Лутфан як порс тушбераи шӯрбодор
+@xian
+see|The Terracotta Army, a bike ride on the old city wall, the Muslim Quarter, the Big Wild Goose Pagoda with its evening lights.|Терракотовая армия, велосипед по старой городской стене, мусульманский квартал, Большая пагода диких гусей с вечерними огнями.|Лашкари гилин, велосипедронӣ болои девори кӯҳнаи шаҳр, маҳаллаи мусулмонон, пагодаи Калони Ғоз бо чароғҳои шабона.
+eat|Biangbiang noodles, lamb soup with torn bread 羊肉泡馍, “Chinese burger” with beef. Much of the food is halal.|Лапша бянбян, бараний суп с хлебом 羊肉泡馍, «китайский бургер» с говядиной. Многое — халяль.|Угрои бянбян, шӯрбои гӯсфандӣ бо нон 羊肉泡馍, «бургери чинӣ» бо гӯшти гов. Бисёр хӯрокҳо ҳалоланд.
+go|High-speed train from Beijing in four to six hours. The metro takes you to the wall and the pagoda.|Скоростной поезд из Пекина — от четырёх до шести часов. Метро довезёт до стены и пагоды.|Қатори тезгард аз Пекин чор то шаш соат. Метро то девор ва пагода мебарад.
+study|Xi'an Jiaotong University 西安交通大学 and Northwest University 西北大学, both with many students from Central Asia.|Сианьский Цзяотун 西安交通大学 и Северо-Западный университет 西北大学, где много студентов из Центральной Азии.|Зяотуни Сиан 西安交通大学 ва Донишгоҳи Шимолу Ғарбӣ 西北大学, ки донишҷӯёни Осиёи Марказӣ бисёранд.
+>兵马俑 离 这儿 远 吗 ？|Is the Terracotta Army far from here?|Терракотовая армия далеко отсюда?|Лашкари гилин аз ин ҷо дур аст?
+>我 想 骑 自行车 看 城墙|I want to see the city wall by bike|Хочу посмотреть городскую стену на велосипеде|Мехоҳам девори шаҳрро бо велосипед бинам
+@guangzhou
+see|Canton Tower, a night boat on the Pearl River, the Chen Clan Hall, the colonial streets of Shamian Island.|Кантонская башня, ночная прогулка по Жемчужной реке, храм семьи Чэнь, старые улицы острова Шамянь.|Бурҷи Кантон, сайри шабона дар дарёи Марворид, маъбади хонадони Чэн, кӯчаҳои кӯҳнаи ҷазираи Шамян.
+eat|Morning tea with dim sum 早茶, shrimp dumplings 虾饺, roast goose. Halal and Central Asian cafes near Xiaobei.|Утренний чай с димсамами 早茶, пельмени с креветкой 虾饺, жареный гусь. Халяльные кафе — у станции Сяобэй.|Чойи саҳарӣ бо дим-сам 早茶, тушбера бо майгу 虾饺, қози бирён. Қаҳвахонаҳои ҳалол назди Сяобэй.
+go|One of China's biggest airports. The Canton Fair is held in spring and autumn: book hotels early.|Один из крупнейших аэропортов Китая. Кантонская ярмарка — весной и осенью: бронируйте отель заранее.|Яке аз фурудгоҳҳои калонтарини Чин. Ярмаркаи Кантон баҳор ва тирамоҳ: меҳмонхонаро барвақт фармоиш диҳед.
+study|Sun Yat-sen University 中山大学, South China University of Technology 华南理工大学, Jinan University 暨南大学 with many foreign students.|Университет Сунь Ятсена 中山大学, Южно-Китайский технологический 华南理工大学, Цзинаньский 暨南大学 со множеством иностранцев.|Донишгоҳи Сун Ятсен 中山大学, Донишгоҳи технологии Чини Ҷанубӣ 华南理工大学, Донишгоҳи Зинан 暨南大学.
+>我 来 参加 广交会|I came for the Canton Fair|Я приехал на Кантонскую ярмарку|Ман ба Ярмаркаи Кантон омадам
+>最 少 要 买 多少 ？|What is the minimum order?|Какой минимальный заказ?|Фармоиши камтарин чанд аст?
+@shenzhen
+see|The view from Ping An Tower, Huaqiangbei electronics market, OCT Loft art area, beaches at Dameisha.|Вид с башни Пинъань, рынок электроники Хуацянбэй, арт-квартал OCT Loft, пляжи Дамэйша.|Манзара аз бурҷи Пинан, бозори электроникаи Хуасянбэй, маҳаллаи санъати OCT Loft, соҳилҳои Дамэйша.
+eat|Food from all over China, because everyone came here from somewhere else. Try Chaoshan beef hot pot 潮汕牛肉火锅.|Кухня со всего Китая, ведь сюда приехали отовсюду. Попробуйте чаошаньский хого с говядиной 潮汕牛肉火锅.|Хӯроки тамоми Чин, зеро ҳама аз ҷойҳои гуногун омадаанд. Хогои говии Чаошанро бичашед 潮汕牛肉火锅.
+go|About 15 minutes by fast train to Hong Kong, half an hour to Guangzhou. Nearly all taxis and buses are electric.|Около 15 минут на скоростном поезде до Гонконга, полчаса до Гуанчжоу. Почти все такси и автобусы электрические.|Тақрибан 15 дақиқа бо қатори тезгард то Ҳонконг, ним соат то Гуанчжоу. Қариб ҳамаи такси ва автобусҳо барқӣ.
+study|Shenzhen University 深圳大学 and SUSTech 南方科技大学, young schools close to tech companies.|Шэньчжэньский университет 深圳大学 и SUSTech 南方科技大学: молодые вузы рядом с технокомпаниями.|Донишгоҳи Шэнчжэн 深圳大学 ва SUSTech 南方科技大学, донишгоҳҳои ҷавон дар наздикии ширкатҳои технологӣ.
+>这 个 手机 多少 钱 ？|How much is this phone?|Сколько стоит этот телефон?|Ин телефон чанд пул аст?
+>可以 用 微信 付 钱 吗 ？|Can I pay with WeChat?|Можно заплатить через WeChat?|Бо WeChat пул додан мумкин аст?
+@chengdu
+see|Pandas early in the morning, tea in People's Park, Jinli and Kuanzhai lanes, the giant Buddha of Leshan on a day trip.|Панды рано утром, чай в Народном парке, улочки Цзиньли и Куаньчжай, Большой Будда в Лэшане за один день.|Пандаҳо субҳи барвақт, чой дар Боғи Халқӣ, кӯчаҳои Зинли ва Куанчжай, Буддои бузурги Лэшан дар як рӯз.
+eat|Hot pot 火锅, mapo tofu 麻婆豆腐, dandan noodles 担担面. The tingling feeling comes from Sichuan pepper.|Хого 火锅, мапо-тофу 麻婆豆腐, лапша даньдань 担担面. Покалывание на языке — от сычуаньского перца.|Хого 火锅, мапо-тофу 麻婆豆腐, угрои дандан 担担面. Ҳисси ларзиш аз қаламфури Сичуан аст.
+go|Two airports. The panda base is about 40 minutes from the centre: go at opening time, when they eat.|Два аэропорта. До центра панд около 40 минут: приезжайте к открытию, когда они едят.|Ду фурудгоҳ. То маркази пандаҳо тақрибан 40 дақиқа: вақти кушодашавӣ биёед, он вақт мехӯранд.
+study|Sichuan University 四川大学 and UESTC 电子科技大学, strong in electronics.|Сычуаньский университет 四川大学 и UESTC 电子科技大学, сильный в электронике.|Донишгоҳи Сичуан 四川大学 ва UESTC 电子科技大学, ки дар электроника қавист.
+>请 不要 太 辣|Not too spicy, please|Пожалуйста, не очень остро|Лутфан хеле тунд набошад
+>大熊猫 几 点 吃 饭 ？|What time do the pandas eat?|Во сколько едят панды?|Пандаҳо соати чанд мехӯранд?
+@hangzhou
+see|A walk around West Lake, Lingyin Temple, the tea village of Longjing, the canal streets of Xiaohe.|Прогулка вокруг озера Сиху, храм Линъинь, чайная деревня Лунцзин, улочки Сяохэ у канала.|Гардиш дар атрофи кӯли Сиху, маъбади Линйин, деҳаи чойи Лунзин, кӯчаҳои Сяохэ назди канал.
+eat|Fish in sweet and sour sauce 西湖醋鱼, shrimps with Longjing tea 龙井虾仁, Dongpo pork.|Рыба в кисло-сладком соусе 西湖醋鱼, креветки с чаем лунцзин 龙井虾仁, свинина Дунпо.|Моҳӣ дар қиёми турушу ширин 西湖醋鱼, майгу бо чойи лунзин 龙井虾仁.
+go|About one hour from Shanghai by high-speed train. Rent a bicycle: the lake road is 15 kilometres.|Около часа от Шанхая на скоростном поезде. Возьмите велосипед: дорога вокруг озера — 15 километров.|Тақрибан як соат аз Шанхай бо қатори тезгард. Велосипед гиред: роҳи атрофи кӯл 15 километр.
+study|Zhejiang University 浙江大学, among the best in China, and the China Academy of Art 中国美术学院.|Чжэцзянский университет 浙江大学, один из лучших в Китае, и Китайская академия искусств 中国美术学院.|Донишгоҳи Чжэзян 浙江大学, яке аз беҳтаринҳои Чин, ва Академияи санъати Чин 中国美术学院.
+>西湖 太 漂亮 了 ！|West Lake is so beautiful!|Озеро Сиху такое красивое!|Кӯли Сиху чӣ қадар зебост!
+>我 想 喝 龙井 茶|I would like Longjing tea|Я хочу чай лунцзин|Ман чойи лунзин мехоҳам
+@yiwu
+see|International Trade City with about 75,000 shops in five districts, the night market at Santing Road, the old town of Fotang.|Международный торговый город: около 75 000 магазинов в пяти районах, ночной рынок на Саньтин, старый городок Фотан.|Шаҳраки савдои байналмилалӣ бо тақрибан 75 000 мағоза дар панҷ ноҳия, бозори шабонаи Сантин, шаҳраки қадимаи Фотан.
+eat|Food from the whole world: Turkish, Arab, Uzbek and Tajik cafes stand next to each other. Local: Dongyang noodles.|Еда со всего мира: рядом стоят турецкие, арабские, узбекские и таджикские кафе. Местное — дунъянская лапша.|Хӯроки тамоми дунё: қаҳвахонаҳои туркӣ, арабӣ, ӯзбекӣ ва тоҷикӣ паҳлӯи ҳам. Маҳаллӣ: угрои Дунян.
+go|About two hours from Shanghai by train. Freight trains leave from here all the way to Europe and Central Asia.|Около двух часов на поезде от Шанхая. Отсюда грузовые поезда идут до Европы и Центральной Азии.|Тақрибан ду соат бо қатор аз Шанхай. Аз ин ҷо қаторҳои боркаш то Аврупо ва Осиёи Марказӣ мераванд.
+study|Yiwu Industrial & Commercial College 义乌工商职业技术学院: Chinese courses and online trade.|Иуский торгово-промышленный колледж 义乌工商职业技术学院: курсы китайского и онлайн-торговля.|Коллеҷи саноатӣ-тиҷоратии Иу 义乌工商职业技术学院: курсҳои чинӣ ва савдои онлайн.
+>能 便宜 一点儿 吗 ？|Can it be a little cheaper?|Можно немного дешевле?|Каме арзонтар мумкин аст?
+>一 箱 有 多少 个 ？|How many are in one box?|Сколько штук в одной коробке?|Дар як қуттӣ чанд дона аст?
+@harbin
+see|Ice and Snow World in winter, Saint Sophia Cathedral, Central Street with its Russian houses, Sun Island.|Зимой — «Мир льда и снега», собор Святой Софии, Центральная улица с русскими домами, остров Солнца.|Дар зимистон «Ҷаҳони яху барф», калисои Софияи Муқаддас, кӯчаи Марказӣ бо хонаҳои русӣ, ҷазираи Офтоб.
+eat|Crispy sweet and sour pork 锅包肉, dumplings 饺子, dark bread, the famous Madier ice cream even at minus twenty.|Хрустящая свинина в кисло-сладком соусе 锅包肉, пельмени 饺子, чёрный хлеб и мороженое «Модерн» даже в минус двадцать.|Тушбера 饺子, нони сиёҳ ва яхмоси машҳури «Модерн» ҳатто дар минус бист.
+go|The festival opens around 5 January. Bring very warm shoes and keep your phone in an inner pocket.|Фестиваль открывается около 5 января. Возьмите очень тёплую обувь, а телефон держите во внутреннем кармане.|Ҷашнвора тақрибан 5 январ кушода мешавад. Пойафзоли хеле гарм гиред ва телефонро дар кисаи дарунӣ нигоҳ доред.
+study|Harbin Institute of Technology 哈尔滨工业大学, strong in space engineering, and Heilongjiang University 黑龙江大学, known for Russian.|Харбинский политех 哈尔滨工业大学, силён в космической технике, и Хэйлунцзянский университет 黑龙江大学, известный русистикой.|Донишгоҳи политехникии Харбин 哈尔滨工业大学, қавӣ дар техникаи кайҳонӣ, ва Донишгоҳи Хэйлунзян 黑龙江大学.
+>今天 零下 二十 度 ， 太 冷 了|It is minus twenty today, so cold|Сегодня минус двадцать, очень холодно|Имрӯз минус бист дараҷа, хеле хунук
+>我 想 看 冰雪大世界|I want to see Ice and Snow World|Я хочу увидеть «Мир льда и снега»|Ман «Ҷаҳони яху барф»-ро дидан мехоҳам
+@guilin
+see|A boat on the Li River to Yangshuo, the rice terraces of Longji, Reed Flute Cave, Elephant Trunk Hill.|Лодка по реке Лицзян до Яншо, рисовые террасы Лунцзи, пещера Тростниковой флейты, холм Хобот слона.|Қаиқ дар дарёи Лизян то Яншо, айвонҳои биринҷи Лунзи, ғори Найи қамишӣ, теппаи Хартуми фил.
+eat|Guilin rice noodles 桂林米粉 for breakfast, beer fish in Yangshuo 啤酒鱼.|Гуйлиньская рисовая лапша 桂林米粉 на завтрак, рыба в пиве в Яншо 啤酒鱼.|Угрои биринҷии Гуйлин 桂林米粉 барои наҳорӣ.
+go|High-speed train from Guangzhou in two and a half to three hours. Best months: April to October.|Скоростной поезд из Гуанчжоу — два с половиной – три часа. Лучшее время: с апреля по октябрь.|Қатори тезгард аз Гуанчжоу дуюним то се соат. Вақти беҳтарин: апрел то октябр.
+study|Guangxi Normal University 广西师范大学, a quiet and inexpensive place to learn Chinese.|Гуансийский педагогический университет 广西师范大学: спокойное и недорогое место для изучения китайского.|Донишгоҳи омӯзгории Гуанси 广西师范大学: ҷои ором ва арзони омӯзиши чинӣ.
+>我们 坐 船 去 阳朔 吧|Let's take the boat to Yangshuo|Давай поедем в Яншо на лодке|Биё бо қаиқ ба Яншо равем
+>这里 的 山 真 好看|The mountains here are really beautiful|Горы здесь очень красивые|Кӯҳҳои ин ҷо хеле зебоянд
+@nanjing
+see|The Ming city wall, the Sun Yat-sen Mausoleum on Purple Mountain, Confucius Temple and the Qinhuai River lights.|Минская городская стена, мавзолей Сунь Ятсена на Пурпурной горе, храм Конфуция и огни реки Циньхуай.|Девори шаҳри замони Мин, мақбараи Сун Ятсен дар Кӯҳи Арғувонӣ, маъбади Конфутсий ва чароғҳои дарёи Синхуай.
+eat|Salted duck 盐水鸭, duck blood soup with noodles, beef pot stickers 牛肉锅贴 (often halal).|Солёная утка 盐水鸭, суп с лапшой и уткой, жареные пельмени с говядиной 牛肉锅贴 (часто халяль).|Мурғобии шӯр 盐水鸭, шӯрбои мурғобӣ бо угро, тушбераи бирёни говӣ 牛肉锅贴 (аксар ҳалол).
+go|Between one and two hours from Shanghai by high-speed train. In spring see the plum and cherry blossoms.|Один–два часа от Шанхая на скоростном поезде. Весной смотрите цветение сливы и вишни.|Як-ду соат аз Шанхай бо қатори тезгард. Баҳор гулҳои олу ва гелосро бинед.
+study|Nanjing University 南京大学 and Southeast University 东南大学, both with old and beautiful campuses.|Нанкинский университет 南京大学 и Юго-Восточный университет 东南大学 со старыми красивыми кампусами.|Донишгоҳи Нанкин 南京大学 ва Донишгоҳи Ҷанубу Шарқӣ 东南大学 бо шаҳракҳои кӯҳнаи зебо.
+>这 个 城市 有 很 长 的 历史|This city has a long history|У этого города долгая история|Ин шаҳр таърихи дароз дорад
+>我 想 吃 盐水鸭|I want to eat salted duck|Я хочу солёную утку|Ман мурғобии шӯр мехоҳам
+@suzhou
+see|The Humble Administrator's Garden, the water street Pingjiang Road, Tiger Hill, the museum by I. M. Pei.|Сад Скромного чиновника, улица у воды Пинцзян, Тигровый холм, музей архитектора Бэй Юймина.|Боғи Мансабдори хоксор, кӯчаи лаби оби Пинзян, Теппаи Паланг, осорхонаи меъмор Бэй Юймин.
+eat|Squirrel-shaped fish 松鼠鱼, noodles in clear soup, sweet rice cakes, mooncakes with meat.|Рыба-«белка» 松鼠鱼, лапша в прозрачном бульоне, сладкие рисовые пирожные, лунные пряники с мясом.|Моҳии «санҷобшакл» 松鼠鱼, угро дар шӯрбои шаффоф, кулчаҳои ширини биринҷӣ.
+go|Half an hour from Shanghai by train. Listen to pingtan, singing with a lute, in a small tea house.|Полчаса от Шанхая на поезде. Послушайте пинтань, пение под лютню, в маленькой чайной.|Ним соат аз Шанхай бо қатор. Дар чойхонаи хурд пинтан, суруд бо уд, гӯш кунед.
+study|Soochow University 苏州大学, known for silk and textiles, and Xi'an Jiaotong-Liverpool University with lessons in English.|Сучжоуский университет 苏州大学, известен шёлком и текстилем, и Xi'an Jiaotong-Liverpool с обучением на английском.|Донишгоҳи Сучжоу 苏州大学, машҳур бо абрешим, ва Xi'an Jiaotong-Liverpool бо дарсҳои англисӣ.
+>苏州 的 园林 很 有名|The gardens of Suzhou are famous|Сады Сучжоу знамениты|Боғҳои Сучжоу машҳуранд
+>这 是 真 丝 的 吗 ？|Is this real silk?|Это настоящий шёлк?|Ин абрешими ҳақиқӣ аст?
+@chongqing
+see|Hongya Cave at night, the train that drives through a house at Liziba, a cable car over the Yangtze, the Dazu rock carvings.|Хунъядун ночью, поезд, который проходит сквозь дом в Лицзыба, канатная дорога над Янцзы, скальные рельефы Дацзу.|Хунядун дар шаб, қаторе, ки дар Лизиба аз даруни хона мегузарад, роҳи арғамчинӣ болои Янсзи, кандакориҳои Дазу.
+eat|The hottest hot pot in China 重庆火锅, small noodles 小面 for breakfast.|Самый острый хого в Китае 重庆火锅, лапша сяомянь 小面 на завтрак.|Тундтарин хогои Чин 重庆火锅, угрои сямян 小面 барои наҳорӣ.
+go|The map is no help here: you enter on the first floor and leave on the eighth, both at street level. Ships to the Three Gorges start here.|Карта тут не поможет: входишь на первом этаже, выходишь на восьмом, и оба на уровне улицы. Отсюда плывут к Трём ущельям.|Дар ин ҷо харита кӯмак намекунад: аз ошёнаи якум медароӣ, аз ҳаштум мебароӣ ва ҳарду дар сатҳи кӯча. Аз ин ҷо киштиҳо ба Се дара мераванд.
+study|Chongqing University 重庆大学 and Southwest University 西南大学.|Чунцинский университет 重庆大学 и Юго-Западный университет 西南大学.|Донишгоҳи Чунсин 重庆大学 ва Донишгоҳи Ҷанубу Ғарбӣ 西南大学.
+>我 在 几 楼 ？|Which floor am I on?|На каком я этаже?|Ман дар ошёнаи чандум?
+>火锅 要 不 辣 的|A hot pot that is not spicy, please|Хого, пожалуйста, не острый|Хогои бетунд, лутфан
+@dunhuang
+see|The Mogao Caves (book a month ahead), Crescent Lake, a camel ride on the singing sands, Yumen Pass.|Пещеры Могао (бронь за месяц), озеро Полумесяца, верблюды на Поющих песках, застава Юймэнь.|Ғорҳои Могао (як моҳ пеш фармоиш диҳед), кӯли Ҳилол, шутурсаворӣ дар Регҳои хонанда, гузаргоҳи Юймэн.
+eat|Yellow noodles, lamb on skewers, apricot drink 杏皮水, sweet melons.|Жёлтая лапша, бараний шашлык, абрикосовый напиток 杏皮水, сладкие дыни.|Угрои зард, сихкабоби гӯсфандӣ, нӯшокии зардолу 杏皮水, харбузаи ширин.
+go|By plane or by the desert train. Best from May to October; evenings are cool even in summer.|Самолётом или поездом через пустыню. Лучше с мая по октябрь; вечера прохладны даже летом.|Бо ҳавопаймо ё қатори биёбон. Беҳтараш май то октябр; бегоҳҳо ҳатто тобистон салқин.
+study|Lanzhou University 兰州大学 in the same province is famous for the study of Dunhuang.|Ланьчжоуский университет 兰州大学 в той же провинции знаменит изучением Дуньхуана.|Донишгоҳи Ланчжоу 兰州大学 дар ҳамон вилоят бо омӯзиши Дунхуан машҳур аст.
+>沙漠 里 晚上 冷 吗 ？|Is it cold in the desert at night?|В пустыне ночью холодно?|Дар биёбон шабона хунук аст?
+>我 想 骑 骆驼|I want to ride a camel|Я хочу покататься на верблюде|Ман шутурсаворӣ кардан мехоҳам
+@kunming
+see|The Stone Forest, gulls on Green Lake in winter, the Dounan flower market at night, Western Hills over Dian Lake.|Каменный лес, зимние чайки на Зелёном озере, ночной цветочный рынок Доунань, Западные горы над озером Дяньчи.|Ҷангали сангӣ, мурғони моҳихӯр дар Кӯли Сабз дар зимистон, бозори шабонаи гули Доунан, Кӯҳҳои Ғарбӣ.
+eat|Crossing-the-bridge noodles 过桥米线, flower cakes 鲜花饼, wild mushrooms in summer.|Лапша «через мост» 过桥米线, пирожные с лепестками роз 鲜花饼, летом — лесные грибы.|Угрои «аз пул гузашта» 过桥米线, кулчаи гулбарг 鲜花饼, тобистон занбӯруғи ҷангалӣ.
+go|Spring weather all year. From here fast trains go to Dali and Lijiang, and a railway leads to Laos.|Весна круглый год. Отсюда скоростные поезда идут в Дали и Лицзян, а железная дорога — в Лаос.|Тамоми сол баҳор. Аз ин ҷо қаторҳои тезгард ба Дали ва Лизян мераванд ва роҳи оҳан то Лаос.
+study|Yunnan University 云南大学, with one of the prettiest old campuses in China.|Юньнаньский университет 云南大学 с одним из самых красивых старых кампусов.|Донишгоҳи Юннан 云南大学 бо яке аз зеботарин шаҳракҳои кӯҳна.
+>昆明 的 天气 真 好|The weather in Kunming is really good|В Куньмине отличная погода|Ҳавои Кунмин хеле хуб аст
+>我 要 买 花|I want to buy flowers|Я хочу купить цветы|Ман гул харидан мехоҳам
+@qingdao
+see|Zhanqiao Pier, the villas of Badaguan, Mount Lao above the sea, the beer museum, wide clean beaches.|Пирс Чжаньцяо, виллы Бадагуань, гора Лаошань над морем, музей пива, широкие чистые пляжи.|Пирси Чжансяо, виллаҳои Бадагуан, кӯҳи Лаошан болои баҳр, соҳилҳои васеъ ва тоза.
+eat|Fresh clams 蛤蜊, mackerel dumplings 鲅鱼水饺, grilled squid on the street.|Свежие моллюски 蛤蜊, пельмени со скумбрией 鲅鱼水饺, жареный кальмар на улице.|Садафи тоза 蛤蜊, тушбера бо моҳии скумбрия 鲅鱼水饺, каламари бирён дар кӯча.
+go|Three to four hours from Beijing by high-speed train. Best time to swim: July to September.|Три–четыре часа от Пекина на скоростном поезде. Купаться лучше с июля по сентябрь.|Се-чор соат аз Пекин бо қатори тезгард. Барои оббозӣ: июл то сентябр.
+study|Ocean University of China 中国海洋大学 and Qingdao University 青岛大学.|Китайский океанологический университет 中国海洋大学 и Циндаоский университет 青岛大学.|Донишгоҳи уқёнусии Чин 中国海洋大学 ва Донишгоҳи Синдао 青岛大学.
+>海边 离 酒店 近 吗 ？|Is the beach near the hotel?|Пляж близко от отеля?|Соҳил ба меҳмонхона наздик аст?
+>这 条 鱼 很 新鲜|This fish is very fresh|Эта рыба очень свежая|Ин моҳӣ хеле тару тоза аст
+@luoyang
+see|The Longmen Grottoes, the peony festival in April, White Horse Temple, the lights of the old town at Luoyi.|Пещеры Лунмэнь, праздник пионов в апреле, храм Белой лошади, огни старого города Лои.|Ғорҳои Лунмэн, ҷашни пион дар апрел, маъбади Аспи Сафед, чароғҳои шаҳри кӯҳнаи Лои.
+eat|The Water Banquet 水席: a row of soups and dishes in broth. Beef soup for breakfast.|«Водный банкет» 水席: череда супов и блюд в бульоне. Говяжий суп на завтрак.|«Зиёфати обӣ» 水席: қатори шӯрбоҳо. Шӯрбои говӣ барои наҳорӣ.
+go|About an hour and a half from Xi'an by high-speed train. Shaolin Monastery is an easy day trip.|Около полутора часов от Сианя на скоростном поезде. До монастыря Шаолинь легко съездить за день.|Тақрибан якуним соат аз Сиан бо қатори тезгард. Ба дайри Шаолин дар як рӯз рафта метавонед.
+study|Henan University of Science and Technology 河南科技大学.|Хэнаньский университет науки и технологий 河南科技大学.|Донишгоҳи илм ва технологияи Хэнан 河南科技大学.
+>牡丹花 什么 时候 开 ？|When do the peonies bloom?|Когда цветут пионы?|Гули пион кай мешукуфад?
+>我 想 去 少林寺|I want to go to Shaolin Monastery|Я хочу поехать в Шаолинь|Ман ба Шаолин рафтан мехоҳам
+@tianjin
+see|The Tianjin Eye, a big wheel on a bridge, the Italian quarter, the Five Avenues, the white library of Binhai.|Колесо «Глаз Тяньцзиня» на мосту, итальянский квартал, Пять проспектов, белая библиотека Биньхай.|Чархи «Чашми Тянзин» болои пул, маҳаллаи итолиёвӣ, Панҷ хиёбон, китобхонаи сафеди Бинхай.
+eat|Goubuli steamed buns 狗不理包子, sweet fried twists 麻花, breakfast pancake 煎饼果子.|Паровые булочки 狗不理包子, сладкая хрустящая косичка 麻花, утренний блин 煎饼果子.|Мантуи буғии 狗不理包子, печенеи тобхӯрдаи 麻花, тунуки саҳарии 煎饼果子.
+go|Only half an hour from Beijing by high-speed train, perfect for one day.|Всего полчаса от Пекина на скоростном поезде, идеально на один день.|Ҳамагӣ ним соат аз Пекин бо қатори тезгард, барои як рӯз олӣ.
+study|Nankai University 南开大学 and Tianjin University 天津大学, the oldest modern university in China (1895).|Нанькайский университет 南开大学 и Тяньцзиньский университет 天津大学, старейший современный вуз Китая (1895).|Донишгоҳи Нанкай 南开大学 ва Донишгоҳи Тянзин 天津大学, қадимтарин донишгоҳи муосири Чин (1895).
+>从 北京 到 天津 只要 半 个 小时|From Beijing to Tianjin it takes only half an hour|От Пекина до Тяньцзиня всего полчаса|Аз Пекин то Тянзин ҳамагӣ ним соат
+>早上 吃 煎饼 吧|Let's have pancakes this morning|Давай утром съедим блинчики|Биё саҳар тунук мехӯрем
+@xiamen
+see|Gulangyu island with its pianos and villas, Nanputuo Temple, the coast road by bike, the round tulou houses on a day trip.|Остров Гуланъюй с роялями и виллами, храм Наньпуто, велодорога вдоль моря, круглые дома тулоу за один день.|Ҷазираи Гуланюй бо пианинову виллаҳо, маъбади Нанпуто, роҳи велосипед дар лаби баҳр, хонаҳои гирди тулоу дар як рӯз.
+eat|Peanut noodle soup 沙茶面, oyster omelette 海蛎煎, peanut soup 花生汤.|Лапша в арахисовом соусе 沙茶面, омлет с устрицами 海蛎煎, арахисовый суп 花生汤.|Угро дар қиёми арахис 沙茶面, шӯрбои арахис 花生汤, маҳсулоти баҳрӣ.
+go|Book the ferry to Gulangyu before you come. Warm all year: even January is mild.|Паром на Гуланъюй бронируйте заранее. Тепло круглый год: даже январь мягкий.|Паромро ба Гуланюй пешакӣ фармоиш диҳед. Тамоми сол гарм: ҳатто январ нарм аст.
+study|Xiamen University 厦门大学, often called the most beautiful campus in China, right by the sea.|Сямэньский университет 厦门大学: его часто называют самым красивым кампусом Китая, прямо у моря.|Донишгоҳи Сямэн 厦门大学, ки аксар зеботарин шаҳраки Чин меноманд, дар лаби баҳр.
+>去 鼓浪屿 的 船 在 哪儿 坐 ？|Where is the boat to Gulangyu?|Где садиться на паром до Гуланъюя?|Қаиқ ба Гуланюй аз куҷост?
+>我 喜欢 听 大海 的 声音|I like listening to the sea|Я люблю слушать море|Ман садои баҳрро гӯш карданро дӯст медорам
+@wuhan
+see|Yellow Crane Tower, cherry blossoms at Wuhan University in March, East Lake, the Yangtze ferry for a few coins.|Башня Жёлтого журавля, сакура в Уханьском университете в марте, озеро Дунху, паром через Янцзы за пару монет.|Бурҷи Кланги Зард, гелосгули Донишгоҳи Ухан дар март, кӯли Дунху, пароми Янсзи бо чанд танга.
+eat|Hot dry noodles 热干面: people eat them walking to work. Lotus root soup 莲藕汤.|Горячая сухая лапша 热干面: её едят на ходу по дороге на работу. Суп с корнем лотоса 莲藕汤.|Угрои хушки гарм 热干面: онро дар роҳи кор мехӯранд. Шӯрбои решаи лотос 莲藕汤.
+go|In the middle of the country: about four hours by fast train to Beijing, Shanghai or Guangzhou.|В самом центре страны: около четырёх часов на скоростном поезде до Пекина, Шанхая или Гуанчжоу.|Дар маркази кишвар: тақрибан чор соат бо қатори тезгард то Пекин, Шанхай ё Гуанчжоу.
+study|Wuhan University 武汉大学 and Huazhong University of Science and Technology 华中科技大学. The city has about a million students.|Уханьский университет 武汉大学 и Хуачжунский университет науки и технологий 华中科技大学. В городе около миллиона студентов.|Донишгоҳи Ухан 武汉大学 ва Донишгоҳи илм ва технологияи Хуачжун 华中科技大学. Дар шаҳр тақрибан як миллион донишҷӯ.
+>春天 的 武汉 最 美|Wuhan is most beautiful in spring|Ухань красивее всего весной|Ухан дар баҳор зеботарин аст
+>来 一 碗 热干面|One bowl of hot dry noodles, please|Одну миску горячей сухой лапши, пожалуйста|Як коса угрои хушки гарм, лутфан

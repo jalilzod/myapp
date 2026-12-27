@@ -258,3 +258,58 @@ story_next|Next story|Следующая история|Ҳикояи навба�
 story_read|stories read|историй прочитано|ҳикоя хонда шуд
 story_word|This word isn't in the lessons yet, but you can hear it.|Этого слова пока нет в уроках, но его можно послушать.|Ин калима ҳоло дар дарсҳо нест, вале онро шунидан мумкин аст.
 login_off|This login isn't switched on in Supabase yet.|Этот вход ещё не включён в Supabase.|Ин тарзи даромадан ҳанӯз дар Supabase фаъол нест.
+tone_check|Tone Check|Проверка тонов|Санҷиши оҳанг
+tone_check_about|Speak and see your own voice as a line|Скажите слово и увидьте линию своего голоса|Гап зан ва хати овози худро бин
+tc_start|Listen, then tap the microphone and say it.|Послушайте, затем нажмите на микрофон и повторите.|Гӯш кун, баъд микрофонро пахш карда, такрор кун.
+tc_listening|Speak now…|Говорите…|Гап зан…
+tc_nothing|I could not hear a clear word. Come closer to the phone and try again.|Не слышно слова. Говорите ближе к телефону и попробуйте ещё раз.|Калима равшан шунида нашуд. Наздиктар гап зан ва боз кӯшиш кун.
+tc_great|Excellent! That sounds right.|Отлично! Звучит правильно.|Олӣ! Дуруст садо медиҳад.
+tc_good|Good, the tones are right. Make the line a little clearer.|Хорошо, тоны верные. Сделайте линию чуть чётче.|Хуб, оҳангҳо дурустанд. Хатро каме равшантар кун.
+tc_tip1|First tone: hold your voice high and flat, like one long note.|Первый тон: держите голос высоко и ровно, как одну долгую ноту.|Оҳанги якум: овозро баланд ва ҳамвор нигоҳ дор, мисли як нотаи дароз.
+tc_tip2|Second tone: let your voice go up, as if you ask “What?”|Второй тон: голос идёт вверх, как в вопросе «Что?»|Оҳанги дуюм: овоз боло меравад, мисли саволи «Чӣ?»
+tc_tip3|Third tone: go low and stay low, then come up a little at the end.|Третий тон: опустите голос низко, а в конце немного поднимите.|Оҳанги сеюм: овозро паст фуровар ва дар охир каме боло бардор.
+tc_tip4|Fourth tone: fall fast from high to low, like a firm “No!”|Четвёртый тон: быстро вниз, как твёрдое «Нет!»|Оҳанги чорум: тез аз боло ба поён, мисли «Не!»-и қатъӣ.
+tc_no_mic|Hanora may not use the microphone. Allow it in the phone settings, under Hanora.|Нет доступа к микрофону. Разрешите его в настройках телефона, раздел Hanora.|Дастрасӣ ба микрофон нест. Дар танзимоти телефон, қисми Hanora, иҷозат деҳ.
+tc_right_line|Right tone|Верный тон|Оҳанги дуруст
+tc_your_line|Your voice|Ваш голос|Овози ту
+tc_slow|Slowly|Медленно|Оҳиста
+tc_speak|Say it|Сказать|Гуфтан
+tc_private|Your voice stays on this phone. It is not saved or sent.|Голос остаётся на телефоне: не сохраняется и не отправляется.|Овозат дар телефон мемонад: сабт ва фиристода намешавад.
+my_name|Your Chinese name|Ваше китайское имя|Номи чинии ту
+my_name_about|Type your name and get a Chinese one that sounds like it and has a beautiful meaning.|Введите имя и получите китайское: похожее по звучанию и с красивым значением.|Номатро навис ва номи чиние гир, ки ба он монанд ва маънояш зебост.
+name_type|Your name|Ваше имя|Номат
+name_man|For a man|Мужское|Барои мард
+name_woman|For a woman|Женское|Барои зан
+name_make|Find my name|Подобрать имя|Номамро ёб
+name_share|Share my name|Поделиться именем|Номамро фирист
+name_mine|My Chinese name|Моё китайское имя|Номи чинии ман
+name_share_failed|The picture could not be shared. Please try again.|Не удалось поделиться картинкой. Попробуйте ещё раз.|Расм фиристода нашуд. Боз кӯшиш кунед.
+name_note|A fun suggestion. For official papers, ask a Chinese friend or teacher.|Это весёлая подсказка. Для документов спросите китайского друга или учителя.|Ин пешниҳоди шавқовар аст. Барои ҳуҷҷат аз дӯст ё муаллими чинӣ пурс.
+story_today|Story of the day|История дня|Ҳикояи рӯз
+story_use|How to use it|Как это сказать|Чӣ тавр мегӯянд
+guide_see|See|Посмотреть|Дидан
+guide_eat|Eat|Попробовать|Хӯрдан
+guide_go|Get around|Как добраться|Роҳ
+guide_study|Study|Учиться|Таҳсил
+guide_say|Say it there|Пригодится там|Дар он ҷо гӯед
+journey_stop|Stop|Остановка|Истгоҳи
+s_life|Real life|Жизнь в Китае|Зиндагӣ дар Чин
+s_uni|Universities|Университеты|Донишгоҳҳо
+guide_strong|Good to know|Важно знать|Донистан лозим
+guide_apply|Before you apply|Перед подачей|Пеш аз дархост
+guide_subjects|Strong subjects|Сильные направления|Ихтисосҳои қавӣ
+author|About the author|Об авторе|Дар бораи муаллиф
+author_hello|Hello! I am the author of Hanora|Здравствуйте! Я автор Hanora|Салом! Ман муаллифи Hanora
+author_from|From Tajikistan, living in China|Из Таджикистана, живу в Китае|Аз Тоҷикистон, дар Чин зиндагӣ мекунам
+author_2017|I started to learn Chinese in Tajikistan.|Я начал учить китайский в Таджикистане.|Дар Тоҷикистон ба омӯхтани забони чинӣ сар кардам.
+author_2022|I received a full scholarship and came to China to study computer science in Shanghai.|Я получил полную стипендию и приехал в Китай изучать информатику в Шанхае.|Стипендияи пурра гирифтам ва барои омӯхтани информатика ба Шанхай омадам.
+author_2026|I graduated and opened my own company in Yiwu. The same year I made Hanora.|Я окончил университет и открыл свою компанию в Иу. В том же году я создал Hanora.|Донишгоҳро хатм кардам ва дар Иву ширкати худро кушодам. Ҳамон сол Hanora-ро сохтам.
+author_letter|Why I made this app|Почему я создал это приложение|Чаро ман ин барномаро сохтам
+author_p1|My name is Qiyomiddin Jalilov. My journey began in Tajikistan in 2017 with my first Chinese words. I did not know then how far this language would take me.|Меня зовут Киёмиддин Джалилов. Мой путь начался в Таджикистане в 2017 году с первых китайских слов. Тогда я не знал, как далеко приведёт меня этот язык.|Номи ман Қиёмиддин Ҷалилов аст. Роҳи ман соли 2017 дар Тоҷикистон аз калимаҳои аввалини чинӣ сар шуд. Он вақт намедонистам, ки ин забон маро то куҷо мебарад.
+author_p2|Five years later China opened its door to me: a full scholarship and a place at a university in Shanghai. I came as a student. Today China is the place where I live and work.|Через пять лет Китай открыл мне дверь: полная стипендия и место в университете в Шанхае. Я приехал студентом. Сегодня в Китае я живу и работаю.|Баъди панҷ сол Чин дари худро ба рӯи ман кушод: стипендияи пурра ва ҷой дар донишгоҳи Шанхай. Ман донишҷӯ омадам. Имрӯз дар Чин зиндагӣ ва кор мекунам.
+author_p3|Hanora is my way to say thank you to the Chinese government and to the people of China for this chance. I want to help others to know this country, its language, its history and its people.|Hanora — это моё спасибо правительству Китая и китайскому народу за эту возможность. Я хочу помочь другим узнать эту страну, её язык, историю и людей.|Hanora миннатдории ман ба ҳукумати Чин ва мардуми Чин барои ин имконият аст. Мехоҳам ба дигарон кӯмак кунам, ки ин кишвар, забон, таърих ва мардуми онро шиносанд.
+author_p4|If you are at your first word today, remember: I was there too. Learn a little every day. I hope my work will help you on your way.|Если сегодня вы учите своё первое слово, помните: я тоже с этого начинал. Учитесь понемногу каждый день. Надеюсь, моя работа поможет вам в пути.|Агар имрӯз калимаи аввалинро омӯзед, дар хотир доред: ман ҳам аз ҳамин ҷо сар карда будам. Ҳар рӯз кам-кам омӯзед. Умедворам, ки кори ман дар ин роҳ ба шумо кӯмак мекунад.
+author_thanks|When you drink water, remember the spring|Когда пьёшь воду, помни об источнике|Вақте об менӯшӣ, чашмаро ёд кун
+author_write|Ideas or feedback? Write to me|Есть идеи или отзыв? Напишите мне|Фикр ё пешниҳод доред? Ба ман нависед
+author_send|Write an email|Написать письмо|Нома навиштан
+author_copied|The email address is copied.|Адрес почты скопирован.|Суроғаи почта нусхабардорӣ шуд.
