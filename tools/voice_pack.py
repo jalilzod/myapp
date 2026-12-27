@@ -1,0 +1,35 @@
+"""Puts all recordings into 64 files for the app: app/assets/voice/00.bin to 63.bin.
+
+python3 tools/voice_pack.py <folder with clips.json and mp3 files> <output folder>
+clips.json: {"key of the text": "file.mp3"}. Each .bin: length of the index (4 bytes),
+the index {"key": [start, length]} and then the sounds.
+"""
+import json, struct, sys
+from pathlib import Path
+
+PACKS = 64
+
+
+def pack_of(key):
+    h = 0x811c9dc5
+    for b in key.encode():
+        h = ((h ^ b) * 0x01000193) & 0xffffffff
+    return h % PACKS
+
+
+if __name__ == '__main__':
+    src, dst = Path(sys.argv[1]), Path(sys.argv[2])
+    dst.mkdir(parents=True, exist_ok=True)
+    packs = [{} for _ in range(PACKS)]
+    for key, name in json.loads((src / 'clips.json').read_text('utf8')).items():
+        packs[pack_of(key)][key] = (src / name).read_bytes()
+    total = 0
+    for n, clips in enumerate(packs):
+        index, body = {}, b''
+        for key in sorted(clips):
+            index[key] = [len(body), len(clips[key])]
+            body += clips[key]
+        head = json.dumps(index, ensure_ascii=False, separators=(',', ':')).encode()
+        (dst / f'{n:02d}.bin').write_bytes(struct.pack('<I', len(head)) + head + body)
+        total += 4 + len(head) + len(body)
+    print(sum(map(len, packs)), 'recordings', round(total / 1e6, 1), 'MB')

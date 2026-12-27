@@ -37,7 +37,7 @@ Read each one in your language or in easy Chinese with pinyin. Tap a word to hea
 SAFE
 No ads. No chat.
 
-Sound uses the Chinese voice of your phone. On some phones you need to download it once in the settings.
+Two natural voices, made with AI, read every word, sentence and story. They work without internet.
 
 Hanora is an independent app. It is not connected with the organisers of the HSK exam.'''),
  'ru': dict(
@@ -76,7 +76,7 @@ Hanora возвращает слово как раз перед тем, как �
 БЕЗОПАСНО
 Без рекламы. Без чата.
 
-Для озвучки используется китайский голос вашего телефона. На некоторых телефонах его нужно один раз скачать в настройках.
+Два естественных голоса, созданных с помощью ИИ, читают каждое слово, предложение и историю. Они работают без интернета.
 
 Hanora — независимое приложение. Оно не связано с организаторами экзамена HSK.'''),
  'tg': dict(

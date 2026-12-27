@@ -386,11 +386,11 @@ class _ArticlePageState extends State<ArticlePage> {
         ]),
       );
 
-  Widget _listen(String text, {double size = 26, bool slow = false}) => IconButton(
+  Widget _listen(String text, {double size = 26, bool slow = false, bool story = false}) => IconButton(
         tooltip: app.t(slow ? 'slow' : 'listen'),
         iconSize: size,
         color: gold,
-        onPressed: () => app.voice.say(text, slow: slow),
+        onPressed: () => app.voice.say(text, slow: slow, story: story),
         icon: Icon(slow ? Icons.slow_motion_video_rounded : Icons.volume_up_rounded),
       );
 
@@ -446,7 +446,7 @@ class _ArticlePageState extends State<ArticlePage> {
           Expanded(
             child: FilledButton.icon(
               style: FilledButton.styleFrom(backgroundColor: gold, foregroundColor: night),
-              onPressed: () => app.voice.say(a.chineseText),
+              onPressed: () => app.voice.sayAll([for (final s in a.chinese) s.map((t) => t.text).join()], story: true),
               icon: const Icon(Icons.play_arrow_rounded),
               label: Text(app.t('story_play'), textAlign: TextAlign.center),
             ),
@@ -482,7 +482,7 @@ class _ArticlePageState extends State<ArticlePage> {
                     crossAxisAlignment: WrapCrossAlignment.end,
                     children: [for (final t in s) _word(context, t)]),
               ),
-              _listen(s.map((t) => t.text).join(), size: 24),
+              _listen(s.map((t) => t.text).join(), size: 24, story: true),
             ]),
           ),
       ];

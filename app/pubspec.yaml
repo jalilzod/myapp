@@ -1,7 +1,7 @@
 name: hanora
 description: Learn Chinese in your own language.
 publish_to: none
-version: 2.1.0+14
+version: 2.2.0+15
 
 environment:
   sdk: ">=3.4.0 <4.0.0"
@@ -10,7 +10,9 @@ dependencies:
   flutter:
     sdk: flutter
   supabase_flutter: ^2.8.0
-  flutter_tts: ^4.2.0
+  audioplayers: ^6.1.0 # plays the recorded voices
+  path_provider: ^2.1.0
+  flutter_tts: ^4.2.0 # only for texts without a recording
   shared_preferences: ^2.3.0
   # Version 19 on purpose: 20 and later need a newer Flutter and Android setup.
   flutter_local_notifications: ^19.5.0
@@ -48,6 +50,7 @@ flutter:
     - assets/art/
     - assets/stories/
     - assets/photos/
+    - assets/voice/
   fonts:
     - family: Onest
       fonts:

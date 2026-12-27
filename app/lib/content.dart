@@ -104,8 +104,6 @@ class Article {
   final List<List<Token>> chinese; // sentences of the easy Chinese version
   final Sentence? example; // how the expression is used today
   final Guide? guide; // cities only
-
-  String get chineseText => chinese.map((s) => s.map((t) => t.text).join()).join();
 }
 
 class Glyph {

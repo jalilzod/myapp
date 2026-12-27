@@ -27,6 +27,7 @@ import 'package:hanora/screens/tone_check.dart';
 import 'package:hanora/state.dart';
 import 'package:hanora/theme.dart';
 import 'package:hanora/tones.dart';
+import 'package:hanora/voice.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -41,6 +42,42 @@ void main() {
     expect(withTone('nǚ', 4), 'nǜ');
     expect(toneOf('péng'), 2);
     expect(toneOf('you'), 0);
+  });
+
+  test('every text of the app has a recorded voice', () async {
+    expect(Voice.keyOf('你好，朋友！'), '你好朋友');
+    expect(Voice.packOf('你好'), 35);
+    final c = Content();
+    for (final p in Content.packs) {
+      c.apply(p, await Content.bundled(p));
+    }
+    final voice = Voice();
+    final missing = <String>[];
+    Future<void> need(String text, {bool story = false}) async {
+      if (await voice.clip(Voice.keyOf(text, story: story)) == null) missing.add(text);
+    }
+
+    for (final w in c.words.values) {
+      await need(w.id);
+    }
+    for (final u in c.units) {
+      for (final s in u.sentences) {
+        await need(s.text);
+      }
+    }
+    for (final a in c.articles) {
+      await need(a.zh);
+      for (final s in a.chinese) {
+        await need(s.map((t) => t.text).join(), story: true);
+        for (final t in s.where((t) => t.py.isNotEmpty)) {
+          await need(t.zh);
+        }
+      }
+      for (final s in [if (a.example != null) a.example!, ...?a.guide?.phrases]) {
+        await need(s.text);
+      }
+    }
+    expect(missing, isEmpty);
   });
 
   test('challenges: more right answers win, then speed', () {

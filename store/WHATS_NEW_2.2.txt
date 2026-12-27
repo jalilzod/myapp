@@ -1,0 +1,7 @@
+Hanora 2.2 - What's new
+
+ENGLISH
+Two new natural voices, made with AI: a woman reads every word and sentence, a man reads the stories about China. They work without internet and sound the same on every phone.
+
+RUSSIAN
+Два новых естественных голоса, созданных с помощью ИИ: женский читает каждое слово и предложение, мужской читает истории о Китае. Они работают без интернета и звучат одинаково на любом телефоне.

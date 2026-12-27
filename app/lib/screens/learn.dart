@@ -50,10 +50,6 @@ class _LearnScreenState extends State<LearnScreen> {
                 _quests(context),
                 if (app.dueWords.isNotEmpty) ...[const SizedBox(height: 12), _review(context)],
                 if (app.reminderAt == null && app.done.isNotEmpty) ...[const SizedBox(height: 12), _askReminder(context)],
-                if (!app.voice.available) ...[
-                  const SizedBox(height: 12),
-                  Panel(color: noticePale, child: Text(app.t('no_voice'), style: soft.copyWith(color: ink))),
-                ],
                 const SizedBox(height: 12),
                 IntrinsicHeight(
                   child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [

@@ -5,6 +5,7 @@ EMAIL = 'hanora.app@gmail.com'          # people write here for help and for del
 OWNER = 'Qiyomiddin Jalilov'   # the same name as in your store accounts
 REGION = 'Germany'            # Supabase > Project Settings > General, for example: Frankfurt, Germany
 DATE = '27.12.2026'                   # change it when you change the policy
+APP_STORE = 'https://apps.apple.com/app/id6851204697'
 # ----------------------------------------------------------
 H = os.path.dirname(os.path.abspath(__file__)); OUT = f'{H}/public'; A = f'{H}/../app/assets'
 LANG = {'en': 'English', 'ru': 'Русский', 'tg': 'Тоҷикӣ'}
@@ -114,7 +115,7 @@ Hanora-ро кушоед, баъд Профил, баъд «Нест карда�
 P['support'] = {
  'en': ('Help and contact', f'''Write to {EMAIL}. Please say which phone you have.
 # There is no sound
-The app speaks with your phone's own Chinese voice. In the phone settings, open Text-to-speech and download Chinese (Mandarin).
+Turn up the media volume and check your headphones. If it is still quiet, close the app, open it again, and install the newest version of Hanora.
 # My progress is gone
 Sign in the same way as before: Google, Apple or the same email. A guest's progress is lost when the app is removed, so create an account.
 # Someone is bothering me
@@ -123,7 +124,7 @@ If a username in the rankings is offensive, send it to us and we will remove it.
 Thank you! Send us the word and your correction.'''),
  'ru': ('Помощь и контакты', f'''Пишите на {EMAIL}. Укажите, пожалуйста, модель телефона.
 # Нет звука
-Приложение говорит китайским голосом вашего телефона. В настройках телефона откройте «Синтез речи» и скачайте китайский (путунхуа).
+Прибавьте громкость мультимедиа и проверьте наушники. Если всё равно тихо, закройте и снова откройте приложение и установите последнюю версию Hanora.
 # Пропал прогресс
 Войдите тем же способом: Google, Apple или та же почта. Прогресс гостя теряется при удалении приложения, поэтому создайте аккаунт.
 # Мне кто-то мешает
@@ -132,7 +133,7 @@ Thank you! Send us the word and your correction.'''),
 Спасибо! Пришлите нам слово и свой вариант.'''),
  'tg': ('Кӯмак ва тамос', f'''Ба {EMAIL} нависед. Лутфан модели телефонро гӯед.
 # Овоз нест
-Барнома бо овози чинии телефони шумо гап мезанад. Дар танзимоти телефон «Синтези нутқ»-ро кушоед ва забони чиниро (путунхуа) бор кунед.
+Овози медиаро баланд кунед ва гӯшмонакро санҷед. Агар боз овоз набошад, барномаро пӯшида аз нав кушоед ва версияи навтарини Hanora-ро насб кунед.
 # Пешрафт гум шуд
 Бо ҳамон роҳ дароед: Google, Apple ё ҳамон почта. Пешрафти меҳмон ҳангоми нест кардани барнома гум мешавад, бинобар ин ҳисоб кушоед.
 # Касе маро безор мекунад
@@ -143,6 +144,7 @@ P['confirmed'] = {
  'en': ('Your email is confirmed', 'Go back to Hanora and sign in with your email.'),
  'ru': ('Почта подтверждена', 'Вернитесь в Hanora и войдите по почте.'),
  'tg': ('Почтаи шумо тасдиқ шуд', 'Ба Hanora баргардед ва бо почта дароед.')}
+GET = {'en': 'Download on the App Store', 'ru': 'Скачать в App Store', 'tg': 'Аз App Store бор кунед'}
 LINKS = {'privacy': {l: P['privacy'][l][0] for l in LANG}, 'delete': {l: P['delete'][l][0] for l in LANG}, 'support': {l: P['support'][l][0] for l in LANG}}
 CUB = {'index': 'hi', 'privacy': 'read', 'delete': 'oops', 'support': 'hi', 'confirmed': 'joy'}
 CSS = '''@font-face{font-family:Onest;src:url(Onest-500.ttf);font-weight:400 500;font-display:swap}@font-face{font-family:Onest;src:url(Onest-700.ttf);font-weight:700;font-display:swap}@font-face{font-family:Onest;src:url(Onest-900.ttf);font-weight:900;font-display:swap}
@@ -152,6 +154,7 @@ header{background:var(--sky) top right/cover;padding:20px 20px 0}.in{max-width:7
 button{font:700 14px Onest,system-ui;min-height:44px;padding:0 15px;border-radius:30px;border:1.5px solid var(--l);background:var(--s);color:var(--i);cursor:pointer}button[aria-pressed=true]{background:var(--b);color:var(--on);border-color:var(--b)}:focus-visible{outline:3px solid #ffc24b;outline-offset:2px}
 @media(max-width:480px){.logo{flex-basis:100%}}.cub{display:block;width:190px;height:190px;margin:26px auto -14px;position:relative}main{background:var(--s);border-radius:28px;padding:34px 30px;margin:0 auto 30px;max-width:760px;border:1.5px solid var(--l);border-bottom-width:6px}.wrap{padding:0 14px}
 h1{font-size:clamp(28px,6vw,40px);line-height:1.15;font-weight:900;margin:0 0 14px;text-wrap:balance}h2{font-size:20px;line-height:1.3;margin:28px 0 6px}p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}li{margin:6px 0}a{color:var(--b)}
+.get{display:inline-block;margin-top:14px;padding:15px 28px;border-radius:18px;background:var(--b);color:var(--on);font-weight:700;font-size:18px;text-decoration:none}
 footer{max-width:760px;margin:0 auto 40px;padding:0 20px;display:flex;gap:20px;flex-wrap:wrap}footer a{padding:10px 0}[hidden]{display:none!important}'''
 JS = '''const L=["en","ru","tg"];function show(l){document.documentElement.lang=l;document.querySelectorAll("[data-l]").forEach(e=>e.hidden=e.dataset.l!==l);document.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.value===l));document.title=document.querySelector("section:not([hidden]) h1").textContent+" · Hanora";document.querySelectorAll("a[data-p]").forEach(a=>a.href=a.dataset.p+"?lang="+l)}
 let q=new URLSearchParams(location.search).get("lang"),n=(navigator.language||"en").slice(0,2);show(L.includes(q)?q:L.includes(n)?n:"en");document.querySelectorAll("button").forEach(b=>b.onclick=()=>show(b.value))'''
@@ -162,11 +165,12 @@ def body(t):
         if l.startswith('- ') != ul: out += '<ul>' if not ul else '</ul>'; ul = not ul
         out += f'<li>{x}</li>' if ul else f'<h2>{x}</h2>' if l.startswith('#') else f'<p>{x}</p>'
     return out + ('</ul>' if ul else '')
+def get(page, l): return f'<p><a class="get" href="{APP_STORE}">{GET[l]}</a></p>' if page == 'index' else ''
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 for f in ['art/land_light.png', 'art/land_dark.png'] + [f'fonts/Onest-{w}.ttf' for w in (500, 700, 900)]: shutil.copy(f'{A}/{f}', OUT)
 for f in ['seal.png', 'icon.png']: shutil.copy(f'{H}/art/{f}', OUT)
 for page, tr in P.items():
-    sec = ''.join(f'<section data-l="{l}" lang="{l}"{"" if l == "en" else " hidden"}><h1>{html.escape(t)}</h1>{body(b)}</section>' for l, (t, b) in tr.items())
+    sec = ''.join(f'<section data-l="{l}" lang="{l}"{"" if l == "en" else " hidden"}><h1>{html.escape(t)}</h1>{body(b)}{get(page, l)}</section>' for l, (t, b) in tr.items())
     foot = ''.join(f'<a data-p="{k}.html" href="{k}.html">' + ''.join(f'<span data-l="{l}"{"" if l == "en" else " hidden"}>{html.escape(n)}</span>' for l, n in v.items()) + '</a>' for k, v in LINKS.items())
     open(f'{OUT}/{page}.html', 'w', encoding='utf8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hanora</title><link rel="icon" href="icon.png"><style>{CSS}</style></head><body><header><div class="in top"><a class="logo" data-p="index.html" href="index.html">Hanora</a>' + ''.join(f'<button value="{k}" aria-pressed="{str(k == "en").lower()}">{v}</button>' for k, v in LANG.items()) + f'</div><img class="cub" src="seal.png" alt=""></header><div class="wrap"><main>{sec}</main></div><footer>{foot}</footer><script>{JS}</script></body></html>')
 left = [x for x in (EMAIL, OWNER, REGION) if x.isupper() and '-' in x]

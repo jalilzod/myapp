@@ -12,7 +12,6 @@ min|min|мин|дақ
 h|h|ч|с
 today|Today|Сегодня|Имрӯз
 words_learned|words learned|слов выучено|калима омӯхта шуд
-no_voice|Your phone has no Chinese voice yet. In the phone settings, open Text-to-speech and download Chinese (Mandarin).|На телефоне нет китайского голоса. В настройках телефона откройте «Синтез речи» и скачайте китайский (путунхуа).|Дар телефон овози чинӣ нест. Дар танзимоти телефон қисми «Синтези нутқ»-ро кушоед ва забони чиниро (путунхуа) бор кунед.
 review|Review|Повторение|Такрор
 words_due|words to repeat now|слов пора повторить|калима барои такрор
 grammar|Grammar|Грамматика|Грамматика

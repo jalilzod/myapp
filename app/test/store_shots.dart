@@ -91,7 +91,6 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await app.init();
     await app.content.loadStrokes();
-    app.voice.available = true;
     app.reminderAt = 19 * 60;
     app.onboarded = true;
     app.username = 'hanora_fan';

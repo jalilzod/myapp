@@ -34,7 +34,7 @@ chinese,mandarin,hsk,hanzi,pinyin,tones,vocabulary,grammar,characters,writing,di
 Now with HSK 1–5: 3,497 words, 220 stories and guides about China.
 ```
 
-**Full description (both stores)** (1797/4000)
+**Full description (both stores)** (1791/4000)
 
 ```
 Learn Chinese in your own language. Hanora explains everything in English, Russian and Tajik, in lessons of about five minutes.
@@ -68,7 +68,7 @@ Read each one in your language or in easy Chinese with pinyin. Tap a word to hea
 SAFE
 No ads. No chat.
 
-Sound uses the Chinese voice of your phone. On some phones you need to download it once in the settings.
+Two natural voices, made with AI, read every word, sentence and story. They work without internet.
 
 Hanora is an independent app. It is not connected with the organisers of the HSK exam.
 ```
@@ -105,7 +105,7 @@ Hanora: китайский язык
 Теперь HSK 1–5: 3497 слов, 220 историй и гидов о Китае.
 ```
 
-**Full description (both stores)** (1728/4000)
+**Full description (both stores)** (1727/4000)
 
 ```
 Учите китайский на своём языке. Hanora объясняет всё на русском, таджикском и английском, урок занимает около пяти минут.
@@ -139,7 +139,7 @@ Hanora возвращает слово как раз перед тем, как �
 БЕЗОПАСНО
 Без рекламы. Без чата.
 
-Для озвучки используется китайский голос вашего телефона. На некоторых телефонах его нужно один раз скачать в настройках.
+Два естественных голоса, созданных с помощью ИИ, читают каждое слово, предложение и историю. Они работают без интернета.
 
 Hanora — независимое приложение. Оно не связано с организаторами экзамена HSK.
 ```
