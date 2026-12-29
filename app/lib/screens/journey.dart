@@ -7,17 +7,20 @@ import 'china.dart';
 import 'learn.dart';
 
 /// The lessons are a journey across China. Every level visits new places, seen
-/// from above, and HSK 5 leaves the earth. The names are ids of China stories.
+/// from above; HSK 5 ends on the moon and HSK 6 visits the best of the culture.
+/// The names are ids of China stories.
 const _route = <int, List<String>>{
   1: ['beijing', 'changcheng', 'tianjin'],
   2: ['luoyang', 'xian', 'dunhuang'],
   3: ['chengdu', 'chongqing', 'guilin', 'kunming'],
   4: ['guangzhou', 'shenzhen', 'xiamen', 'hangzhou', 'yiwu', 'suzhou'],
   5: ['shanghai', 'nanjing', 'wuhan', 'qingdao', 'harbin', 'gaotie', 'tiangong', 'changetanyue'],
+  6: ['cha', 'ciqi', 'duanwu', 'jingju', 'yuanxiao', 'taiji', 'sichou', 'zhongqiu', 'beidou'],
 };
 
-/// Colours of the stops: jade, river blue, violet, seal red, gold.
-const _levelColors = [Color(0xFF12805C), Color(0xFF1F63C8), Color(0xFF7440B8), Color(0xFFC2261A), Color(0xFFD08A00)];
+/// Colours of the stops: jade, river blue, violet, seal red, gold, porcelain teal.
+const _levelColors = [Color(0xFF12805C), Color(0xFF1F63C8), Color(0xFF7440B8), Color(0xFFC2261A), Color(0xFFD08A00),
+  Color(0xFF0F7F93)];
 Color levelColor(int level) => _levelColors[(level - 1).clamp(0, _levelColors.length - 1)];
 
 const _icons = <String, IconData>{
@@ -87,6 +90,38 @@ const _icons = <String, IconData>{
   'danger5': Icons.warning_rounded, 'help5': Icons.support_rounded, 'good5': Icons.thumb_up_rounded,
   'bad5': Icons.thumb_down_rounded, 'how5': Icons.query_stats_rounded, 'manner5': Icons.format_paint_rounded,
   'link5': Icons.polyline_rounded, 'link52': Icons.schema_rounded, 'little5': Icons.widgets_rounded,
+  // HSK 6 and the topics added with it
+  'land6': Icons.terrain_rounded, 'water6': Icons.water_rounded, 'sky6': Icons.thunderstorm_rounded,
+  'disaster6': Icons.volcano_rounded, 'animal6': Icons.pets_rounded, 'plant6': Icons.local_florist_rounded,
+  'farm6': Icons.agriculture_rounded, 'body6': Icons.accessibility_rounded, 'inner6': Icons.favorite_rounded,
+  'sick6': Icons.sick_rounded, 'cure6': Icons.medication_rounded, 'fit6': Icons.fitness_center_rounded,
+  'food6': Icons.bakery_dining_rounded, 'kitchen6': Icons.kitchen_rounded, 'home6': Icons.chair_rounded,
+  'house6': Icons.apartment_rounded, 'tool6': Icons.hardware_rounded, 'stuff6': Icons.backpack_rounded,
+  'wear6': Icons.checkroom_rounded, 'family6': Icons.family_restroom_rounded,
+  'marry6': Icons.volunteer_activism_rounded, 'people6': Icons.diversity_3_rounded, 'char6': Icons.psychology_rounded,
+  'char62': Icons.emoji_people_rounded, 'happy6': Icons.celebration_rounded, 'sad6': Icons.water_drop_rounded,
+  'mind6': Icons.lightbulb_rounded, 'view6': Icons.visibility_rounded, 'talk6': Icons.question_answer_rounded,
+  'say6': Icons.mic_rounded, 'argue6': Icons.balance_rounded, 'study6': Icons.menu_book_rounded,
+  'uni6': Icons.school_rounded, 'lang6': Icons.translate_rounded, 'write6': Icons.edit_note_rounded,
+  'book6': Icons.library_books_rounded, 'media6': Icons.podcasts_rounded, 'film6': Icons.theaters_rounded,
+  'music6': Icons.piano_rounded, 'sport6': Icons.sports_basketball_rounded, 'play6': Icons.toys_rounded,
+  'job6': Icons.badge_rounded, 'career6': Icons.trending_up_rounded, 'office6': Icons.meeting_room_rounded,
+  'firm6': Icons.factory_rounded, 'money6': Icons.savings_rounded, 'finance6': Icons.currency_exchange_rounded,
+  'shop6': Icons.shopping_cart_rounded, 'trade6': Icons.receipt_long_rounded, 'cargo6': Icons.local_shipping_rounded,
+  'net6': Icons.phone_iphone_rounded, 'tech6': Icons.smart_toy_rounded, 'science6': Icons.science_rounded,
+  'space6': Icons.satellite_alt_rounded, 'world6': Icons.language_rounded, 'travel6': Icons.flight_takeoff_rounded,
+  'city6': Icons.location_city_rounded, 'drive6': Icons.traffic_rounded, 'state6': Icons.account_balance_rounded,
+  'law6': Icons.verified_user_rounded, 'army6': Icons.shield_rounded, 'history6': Icons.hourglass_bottom_rounded,
+  'feast6': Icons.festival_rounded, 'life6': Icons.spa_rounded, 'success6': Icons.workspace_premium_rounded,
+  'when6': Icons.history_toggle_off_rounded, 'date6': Icons.today_rounded, 'long6': Icons.all_inclusive_rounded,
+  'often6': Icons.repeat_rounded, 'amount6': Icons.pie_chart_rounded, 'size6': Icons.height_rounded,
+  'place6': Icons.near_me_rounded, 'hand6': Icons.front_hand_rounded, 'act6': Icons.directions_run_rounded,
+  'hide6': Icons.visibility_off_rounded, 'cause6': Icons.device_hub_rounded, 'change6': Icons.transform_rounded,
+  'differ6': Icons.difference_rounded, 'good6': Icons.auto_awesome_rounded, 'bad6': Icons.heart_broken_rounded,
+  'plan6': Icons.map_rounded, 'give6': Icons.redeem_rounded, 'adv6': Icons.tune_rounded,
+  'adv62': Icons.equalizer_rounded, 'link6': Icons.linear_scale_rounded,
+  'online4': Icons.public_rounded, 'train4': Icons.directions_subway_rounded, 'online5': Icons.devices_rounded,
+  'sweet5': Icons.icecream_rounded, 'polite5': Icons.sentiment_satisfied_rounded,
 };
 IconData unitIcon(Unit u) => _icons[u.id] ?? Icons.star_rounded;
 

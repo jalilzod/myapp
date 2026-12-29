@@ -15,7 +15,7 @@ words_learned|words learned|слов выучено|калима омӯхта ш
 review|Review|Повторение|Такрор
 words_due|words to repeat now|слов пора повторить|калима барои такрор
 grammar|Grammar|Грамматика|Грамматика
-hsk_test|HSK practice test|Пробный тест HSK|Санҷиши машқии HSK
+hsk_test|HSK exams|Экзамены HSK|Имтиҳонҳои HSK
 start|Start|Начать|Сар кардан
 lesson|Lesson|Урок|Дарс
 words|Words|Слова|Калимаҳо
@@ -59,7 +59,7 @@ g_speed|60 seconds|60 секунд|60 сония
 g_speed_about|Right or wrong? Answer fast|Верно или нет? Отвечайте быстро|Дуруст ё нодуруст? Тез ҷавоб диҳед
 g_write|Brush hand|Рука мастера|Дасти хаттот
 g_write_about|Write characters stroke by stroke|Пишите иероглифы черта за чертой|Иероглифҳоро хат ба хат нависед
-exam_about|30 questions: 15 listening, 15 reading. You see the answers only at the end. This is practice in the style of HSK, not an official paper.|30 вопросов: 15 на слух и 15 на чтение. Ответы видны только в конце. Это тренировка в стиле HSK, а не официальный вариант.|30 савол: 15 барои гӯшкунӣ ва 15 барои хониш. Ҷавобҳо танҳо дар охир намоён мешаванд. Ин машқ ба тарзи HSK аст, на варианти расмӣ.
+exam_about|New questions every time: 15 listening, 15 reading, 20 minutes. The answers come at the end. An exercise in the style of HSK, not an official paper.|Каждый раз новые вопросы: 15 на слух, 15 на чтение, 20 минут. Ответы в конце. Это тренировка в стиле HSK, а не официальный вариант.|Ҳар дафъа саволҳои нав: 15 барои гӯшкунӣ, 15 барои хониш, 20 дақиқа. Ҷавобҳо дар охир. Ин машқ ба тарзи HSK аст, на варианти расмӣ.
 listening|Listening|Аудирование|Гӯшкунӣ
 reading|Reading|Чтение|Хониш
 exam_pass|Passed. 120 of 200 is the pass mark here.|Сдано. Проходной балл здесь 120 из 200.|Гузаштед. Холи гузариш ин ҷо 120 аз 200 аст.
@@ -312,3 +312,58 @@ author_thanks|When you drink water, remember the spring|Когда пьёшь в
 author_write|Ideas or feedback? Write to me|Есть идеи или отзыв? Напишите мне|Фикр ё пешниҳод доред? Ба ман нависед
 author_send|Write an email|Написать письмо|Нома навиштан
 author_copied|The email address is copied.|Адрес почты скопирован.|Суроғаи почта нусхабардорӣ шуд.
+back|Back|Назад|Ба қафо
+mock_title|Mock exams|Пробные экзамены|Имтиҳонҳои озмоишӣ
+mock_short|The whole exam with the same parts and the same time as the new HSK 3.0.|Полный экзамен: те же части и то же время, что в новом HSK 3.0.|Имтиҳони пурра бо ҳамон қисмҳо ва ҳамон вақти HSK 3.0-и нав.
+quick_title|Quick test|Быстрый тест|Санҷиши зуд
+mock_questions|questions|вопр.|савол
+mock_about|The parts, the number of questions and the time follow the new HSK 3.0. All texts were written for Hanora. This is a practice test, not an official HSK paper. You see the answers at the end.|Части, число вопросов и время такие же, как в новом HSK 3.0. Все тексты написаны для Hanora. Это тренировочный тест, а не официальный вариант HSK. Ответы видны в конце.|Қисмҳо, шумораи саволҳо ва вақт мисли HSK 3.0-и нав аст. Ҳамаи матнҳо барои Hanora навишта шудаанд. Ин санҷиши машқӣ аст, на варианти расмии HSK. Ҷавобҳо дар охир намоён мешаванд.
+mock_whole|Start the whole exam|Начать весь экзамен|Сар кардани имтиҳони пурра
+mock_one_part|Or practise one part|Или потренируйте одну часть|Ё як қисмро машқ кунед
+writing_part|Writing|Письмо|Навиштан
+mock_listen_twice|You hear every recording twice. You can't go back, so choose while you listen.|Каждая запись звучит два раза. Вернуться назад нельзя, поэтому выбирайте ответ сразу.|Ҳар сабт ду бор садо медиҳад. Ба қафо баргаштан мумкин нест, аз ин рӯ ҳангоми гӯш кардан интихоб кунед.
+mock_listen_once|You hear every recording once. You can't go back, so choose while you listen.|Каждая запись звучит один раз. Вернуться назад нельзя, поэтому выбирайте ответ сразу.|Ҳар сабт як бор садо медиҳад. Ба қафо баргаштан мумкин нест, аз ин рӯ ҳангоми гӯш кардан интихоб кунед.
+mock_read_about|You can go back and change your answers until the time is over. Tap the number to see all questions.|Можно возвращаться и менять ответы, пока не закончится время. Нажмите на номер, чтобы увидеть все вопросы.|То тамом шудани вақт метавонед баргардед ва ҷавобҳоро иваз кунед. Рақамро пахш кунед, то ҳамаи саволҳоро бинед.
+mock_write_about|Write with a Chinese keyboard, by pinyin or by hand. After the exam you see an example for every free text.|Пишите с китайской клавиатурой: пиньинем или от руки. После экзамена вы увидите пример для каждого свободного текста.|Бо клавиатураи чинӣ нависед: бо пинйин ё бо даст. Пас аз имтиҳон барои ҳар матни озод намуна мебинед.
+mock_finish_part|Finish this part|Закончить часть|Тамом кардани қисм
+mock_open|Not finished yet|Ещё не всё|Ҳоло тамом нашудааст
+mock_open_about|Questions without an answer: %. Finish this part?|Вопросов без ответа: %. Закончить эту часть?|Саволҳои беҷавоб: %. Ин қисмро тамом мекунед?
+mock_leave|The answers of this part won't be saved.|Ответы этой части не сохранятся.|Ҷавобҳои ин қисм нигоҳ дошта намешаванд.
+mock_jump|Go to a question|Перейти к вопросу|Гузаштан ба савол
+mock_yours|Your answer|Ваш ответ|Ҷавоби шумо
+mock_right|Right answer|Правильный ответ|Ҷавоби дуруст
+mock_example|Example|Пример|Намуна
+mock_check_title|Check yourself|Проверьте себя|Худро санҷед
+mock_check_sentence|Is the given word in your sentence? Does the sentence fit the picture? Is the word order right?|Есть ли в предложении данное слово? Подходит ли оно к картинке? Правильный ли порядок слов?|Оё калимаи додашуда дар ҷумла ҳаст? Ҷумла ба расм мувофиқ аст? Тартиби калимаҳо дуруст аст?
+mock_check_text|Is the text long enough and about the topic? Does it have a beginning, a middle and an end? Did you use linking words such as 因为, 但是, 后来? Are the characters and signs right?|Хватает ли длины и раскрыта ли тема? Есть ли начало, середина и конец? Использовали ли вы связки: 因为, 但是, 后来? Верны ли иероглифы и знаки?|Матн ба қадри кофӣ дароз ва дар бораи мавзӯъ аст? Оғоз, миёна ва анҷом дорад? Калимаҳои пайвандак, мисли 因为, 但是, 后来, ҳастанд? Иероглифҳо ва аломатҳо дурустанд?
+mock_write_here|Write in Chinese|Напишите по-китайски|Бо чинӣ нависед
+mock_one_character|One character|Один иероглиф|Як иероглиф
+mock_right_count|Right|Верно|Дуруст
+mock_free|Free texts have no score. Compare them with the example.|Свободные тексты без баллов. Сравните их с примером.|Матнҳои озод хол надоранд. Онҳоро бо намуна муқоиса кунед.
+mock_pass|Well done! You have 60% or more.|Отлично! У вас 60% или больше.|Офарин! Шумо 60% ё бештар доред.
+mock_fail|Aim for 60%. Look at the mistakes, then try again.|Цель: 60%. Разберите ошибки и попробуйте ещё раз.|Ҳадаф 60% аст. Хатоҳоро бинед ва боз кӯшиш кунед.
+mock_mistakes|Look at the mistakes|Разобрать ошибки|Дидани хатоҳо
+mock_heard|What was said|Что прозвучало|Чӣ гуфта шуд
+rule_pic3|Listen and choose the picture.|Послушайте и выберите картинку.|Гӯш кунед ва расмро интихоб кунед.
+rule_ask3|Listen to the question and choose the picture that fits.|Послушайте вопрос и выберите подходящую картинку.|Саволро гӯш кунед ва расми мувофиқро интихоб кунед.
+rule_match_pic|Listen to the dialogue and find its picture. One picture is left over.|Послушайте диалог и найдите его картинку. Одна картинка лишняя.|Муколамаро гӯш кунед ва расми онро ёбед. Як расм зиёдатӣ аст.
+rule_talk3|Listen to the text and answer the question.|Послушайте текст и ответьте на вопрос.|Матнро гӯш кунед ва ба савол ҷавоб диҳед.
+rule_dialog3|Listen to the dialogue and answer the question.|Послушайте диалог и ответьте на вопрос.|Муколамаро гӯш кунед ва ба савол ҷавоб диҳед.
+rule_dialog4|Listen to the dialogue and answer the question.|Послушайте диалог и ответьте на вопрос.|Муколамаро гӯш кунед ва ба савол ҷавоб диҳед.
+rule_talk4|Listen to the text and answer the questions about it.|Послушайте текст и ответьте на вопросы к нему.|Матнро гӯш кунед ва ба саволҳо дар бораи он ҷавоб диҳед.
+rule_news|Listen to the news and choose the sentence that fits it.|Послушайте новость и выберите предложение, которое ей соответствует.|Хабарро гӯш кунед ва ҷумлаи мувофиқро интихоб кунед.
+rule_interview|Listen to the interview and answer the questions.|Послушайте интервью и ответьте на вопросы.|Мусоҳибаро гӯш кунед ва ба саволҳо ҷавоб диҳед.
+rule_read_pic|Read the sentence and find its picture. One picture is left over.|Прочитайте предложение и найдите его картинку. Одна картинка лишняя.|Ҷумларо хонед ва расми онро ёбед. Як расм зиёдатӣ аст.
+rule_read_reply|Find the sentence that goes with it. One is left over.|Найдите подходящее предложение. Одно лишнее.|Ҷумлаи мувофиқро ёбед. Як ҷумла зиёдатӣ аст.
+rule_read_word|Choose the word for the gap. One is left over.|Выберите слово для пропуска. Одно слово лишнее.|Калимаро барои ҷойи холӣ интихоб кунед. Як калима зиёдатӣ аст.
+rule_read_text|Read the text and finish the sentence with the star.|Прочитайте текст и закончите предложение со звёздочкой.|Матнро хонед ва ҷумлаи ситорадорро тамом кунед.
+rule_read_passage|Read the text and answer the questions.|Прочитайте текст и ответьте на вопросы.|Матнро хонед ва ба саволҳо ҷавоб диҳед.
+rule_read_blank|Choose the part that fits in the gap. One is left over.|Выберите часть, которая подходит в пропуск. Одна лишняя.|Қисмеро интихоб кунед, ки ба ҷойи холӣ мувофиқ аст. Як қисм зиёдатӣ аст.
+rule_read_cloze|Choose the right word for every gap.|Выберите подходящее слово для каждого пропуска.|Барои ҳар ҷойи холӣ калимаи дурустро интихоб кунед.
+rule_read_order|Put the parts of the text in the right order. 第一段 is the first part.|Расставьте части текста по порядку. 第一段 значит «первая часть».|Қисмҳои матнро ба тартиби дуруст гузоред. 第一段 маънои «қисми якум»-ро дорад.
+rule_write_choose|Choose the right word for every gap. One is left over.|Выберите слово для каждого пропуска. Одно лишнее.|Барои ҳар ҷойи холӣ калима интихоб кунед. Яктоаш зиёдатӣ аст.
+rule_write_char|Write the character for the pinyin.|Напишите иероглиф по пиньиню.|Иероглифро аз рӯи пинйин нависед.
+rule_write_sentence|Write one sentence about the picture with the given word.|Напишите одно предложение по картинке с данным словом.|Бо калимаи додашуда дар бораи расм як ҷумла нависед.
+rule_write_essay|Write a short text about the topic.|Напишите небольшой текст на тему.|Дар бораи мавзӯъ матни кӯтоҳ нависед.
+rule_write_story|Tell the story of the four pictures.|Расскажите историю по четырём картинкам.|Аз рӯи чор расм ҳикоя нависед.
+rule_write_notice|Write the notice that is asked for.|Напишите нужное объявление.|Эълони хостаро нависед.

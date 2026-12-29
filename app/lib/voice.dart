@@ -12,7 +12,9 @@ import 'package:path_provider/path_provider.dart';
 /// The recordings are in assets/voice, many in one file (see tools/voice_pack.py).
 /// The phone's own voice speaks only when something has no recording.
 class Voice {
-  static const packs = 64;
+  /// The sets of recordings and how many files each has: '' is 00.bin to 63.bin
+  /// (version 2.2), 'a' is a00.bin to a15.bin (version 2.3), 'b' the exams (2.4).
+  static const sets = {'': 64, 'a': 16, 'b': 8};
 
   final FlutterTts _tts = FlutterTts();
   AudioPlayer? _player;
@@ -23,7 +25,7 @@ class Voice {
   Completer<void>? _halt;
 
   /// Files opened last, so a story doesn't read the same file twice.
-  final Map<int, (Map<String, dynamic>, ByteData, int)> _open = {};
+  final Map<String, (Map<String, dynamic>, ByteData, int)> _open = {};
 
   static final _signs = RegExp(r'[^\u3400-\u9fffA-Za-z0-9]');
 
@@ -31,7 +33,7 @@ class Voice {
   static String keyOf(String text, {bool story = false}) => '${story ? 's:' : ''}${text.replaceAll(_signs, '')}';
 
   /// The file a recording is in: FNV-1a, the same as in tools/voice_pack.py.
-  static int packOf(String key) {
+  static int packOf(String key, [int packs = 64]) {
     var h = 0x811c9dc5;
     for (final b in utf8.encode(key)) {
       h = ((h ^ b) * 0x01000193) & 0xffffffff;
@@ -63,21 +65,24 @@ class Voice {
   /// The sound of one recording, or null when there is none.
   Future<Uint8List?> clip(String key) async {
     if (key.isEmpty || key == 's:') return null;
-    final pack = await _pack(packOf(key));
-    final at = pack?.$1[key] as List?;
-    if (pack == null || at == null) return null;
-    return pack.$2.buffer.asUint8List(pack.$2.offsetInBytes + pack.$3 + (at[0] as int), at[1] as int);
+    for (final MapEntry(key: set, value: packs) in sets.entries) {
+      final pack = await _pack('$set${packOf(key, packs).toString().padLeft(2, '0')}');
+      final at = pack?.$1[key] as List?;
+      if (pack == null || at == null) continue;
+      return pack.$2.buffer.asUint8List(pack.$2.offsetInBytes + pack.$3 + (at[0] as int), at[1] as int);
+    }
+    return null;
   }
 
-  Future<(Map<String, dynamic>, ByteData, int)?> _pack(int n) async {
+  Future<(Map<String, dynamic>, ByteData, int)?> _pack(String n) async {
     final open = _open[n];
     if (open != null) return open;
     try {
-      final data = await rootBundle.load('assets/voice/${n.toString().padLeft(2, '0')}.bin');
+      final data = await rootBundle.load('assets/voice/$n.bin');
       final head = data.getUint32(0, Endian.little);
       final index = jsonDecode(utf8.decode(data.buffer.asUint8List(data.offsetInBytes + 4, head)));
       final pack = (index as Map<String, dynamic>, data, 4 + head);
-      if (_open.length >= 4) _open.remove(_open.keys.first);
+      if (_open.length >= 6) _open.remove(_open.keys.first);
       _open[n] = pack;
       return pack;
     } catch (e) {
@@ -117,6 +122,29 @@ class Voice {
       if (i + 1 < texts.length && pause > Duration.zero) await Future<void>.delayed(pause);
       if (turn != _turn) return;
     }
+  }
+
+  /// Plays the lines of an exam: text, man's voice or not, silence before it.
+  /// True when all of it was heard to the end.
+  Future<bool> play(List<(String, bool, int)> lines, {void Function(int)? onLine}) async {
+    final turn = ++_turn;
+    await _quiet();
+    if (turn != _turn) return false;
+    final halt = _halt = Completer<void>();
+    for (var i = 0; i < lines.length; i++) {
+      final (text, man, wait) = lines[i];
+      final sound = await clip(keyOf(text, story: man)) ?? await clip(keyOf(text, story: !man));
+      if (wait > 0) await Future.any<void>([Future<void>.delayed(Duration(milliseconds: wait)), halt.future]);
+      if (turn != _turn) return false;
+      onLine?.call(i);
+      if (sound == null || !await _play(sound, i, false, turn, halt)) {
+        if (turn != _turn) return false;
+        await _speak(text, false);
+        await Future.any<void>([Future<void>.delayed(Duration(milliseconds: 600 + 260 * text.length)), halt.future]);
+      }
+      if (turn != _turn) return false;
+    }
+    return true;
   }
 
   /// Plays one recording to its end. False when it can't be played.

@@ -125,8 +125,8 @@ class Content {
   final Map<String, Glyph?> _glyphs = {};
 
   /// Version of the content inside this app. Packs on the server need a higher
-  /// number to be loaded: python tools/build_content.py 23
-  static const bundle = 22;
+  /// number to be loaded: python tools/build_content.py 24
+  static const bundle = 24;
   static const packs = ['words', 'grammar', 'china', 'ui'];
 
   static Future<String> bundled(String name) =>

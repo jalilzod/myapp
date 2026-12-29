@@ -28,13 +28,13 @@ Learn Chinese in English, Russian or Tajik: HSK words, tones, games and tests.
 chinese,mandarin,hsk,hanzi,pinyin,tones,vocabulary,grammar,characters,writing,dictionary,china
 ```
 
-**Promotional text (App Store)** (66/170)
+**Promotional text (App Store)** (96/170)
 
 ```
-Now with HSK 1–5: 3,497 words, 220 stories and guides about China.
+New: six full HSK mock exams! And HSK 1–6 complete: 5,334 words, 280 topics, 89 grammar lessons.
 ```
 
-**Full description (both stores)** (1791/4000)
+**Full description (both stores)** (1943/4000)
 
 ```
 Learn Chinese in your own language. Hanora explains everything in English, Russian and Tajik, in lessons of about five minutes.
@@ -42,12 +42,12 @@ Learn Chinese in your own language. Hanora explains everything in English, Russi
 SEE THE TONES
 Every tone has its own colour and line, everywhere in the app. You see the melody of a word, hear it, and train it in the Tone Master game. In Tone Check you say the word yourself and see your own tones. Your voice stays on your phone.
 
-HSK 1–5, STEP BY STEP
-• 3,497 words, following the new HSK 3.0 word list
+HSK 1–6, STEP BY STEP
+• 5,334 words, following the new HSK 3.0 word list
 • A lesson map that takes you across China, from Beijing to the space station
 • Sound for every word and sentence, also slowly
 • Animated stroke order, and writing with your finger
-• 51 grammar lessons (HSK 1–4), with typical mistakes and the right way to say it
+• 89 grammar lessons (HSK 1–6), with typical mistakes and the right way to say it
 
 WORDS THAT STAY
 Hanora brings each word back just before you forget it. Lessons, games and the dictionary work without internet.
@@ -58,7 +58,7 @@ PLAY AND COMPETE
 • Daily quests and badges with Xiao Shi, the lion cub
 
 GET READY FOR HSK
-Practice tests with listening and reading, against the clock, with your mistakes explained at the end.
+Six full mock exams, HSK 1 to HSK 6, with the parts and times of the new HSK 3.0: listening with two voices, reading and writing. At the end you see your score, every right answer and the text of the recordings. Quick tests with new questions every time.
 
 DISCOVER CHINA
 220 illustrated stories and guides: festivals, cities, old dynasties, modern success stories, chengyu, great people, technology.
@@ -99,13 +99,13 @@ Hanora: китайский язык
 китайский,hsk,иероглифы,пиньинь,тоны,слова,грамматика,словарь,путунхуа,учить,китай,прописи
 ```
 
-**Promotional text (App Store)** (55/170)
+**Promotional text (App Store)** (101/170)
 
 ```
-Теперь HSK 1–5: 3497 слов, 220 историй и гидов о Китае.
+Новое: шесть полных пробных экзаменов HSK! И весь HSK 1–6: 5334 слова, 280 тем, 89 уроков грамматики.
 ```
 
-**Full description (both stores)** (1727/4000)
+**Full description (both stores)** (1890/4000)
 
 ```
 Учите китайский на своём языке. Hanora объясняет всё на русском, таджикском и английском, урок занимает около пяти минут.
@@ -113,12 +113,12 @@ Hanora: китайский язык
 ТОНЫ МОЖНО УВИДЕТЬ
 У каждого тона свой цвет и линия во всём приложении. Вы видите мелодию слова, слышите её и тренируете в игре «Мастер тонов». В «Проверке тонов» вы сами говорите слово и видите свои тоны. Голос остаётся на вашем телефоне.
 
-HSK 1–5 ШАГ ЗА ШАГОМ
-• 3497 слов по новому списку HSK 3.0
+HSK 1–6 ШАГ ЗА ШАГОМ
+• 5334 слова по новому списку HSK 3.0
 • Карта уроков через весь Китай: от Пекина до космической станции
 • Озвучка каждого слова и предложения, в том числе медленная
 • Анимация порядка черт и письмо пальцем
-• 51 урок грамматики (HSK 1–4) с типичными ошибками и правильным вариантом
+• 89 уроков грамматики (HSK 1–6) с типичными ошибками и правильным вариантом
 
 СЛОВА ОСТАЮТСЯ В ПАМЯТИ
 Hanora возвращает слово как раз перед тем, как вы его забудете. Уроки, игры и словарь работают без интернета.
@@ -129,7 +129,7 @@ Hanora возвращает слово как раз перед тем, как �
 • Задания дня и награды вместе с львёнком Сяо Ши
 
 ПОДГОТОВКА К HSK
-Пробные тесты с аудированием и чтением на время и разбором ошибок в конце.
+Шесть полных пробных экзаменов от HSK 1 до HSK 6 с частями и временем нового HSK 3.0: аудирование на два голоса, чтение и письмо. В конце вы видите баллы, правильные ответы и текст записей. Быстрые тесты каждый раз с новыми вопросами.
 
 ОТКРОЙТЕ КИТАЙ
 220 историй и гидов с картинками: праздники, города, древние династии, успехи современности, чэнъюй, великие люди, технологии.
@@ -164,10 +164,10 @@ Hanora: забони чинӣ
 Забони чинӣ бо тоҷикӣ: калимаҳои HSK, оҳангҳо, иероглифҳо ва бозиҳо.
 ```
 
-**Promotional text (App Store)** (63/170)
+**Promotional text (App Store)** (69/170)
 
 ```
-Акнун HSK 1–5: 3497 калима, 220 ҳикоя ва роҳнамо дар бораи Чин.
+Нав: шаш имтиҳони пурраи озмоишии HSK! Ва HSK 1–6 пурра: 5334 калима.
 ```
 
 **Full description (both stores)** (948/4000)
@@ -178,11 +178,11 @@ Hanora: забони чинӣ
 ОҲАНГҲОРО ДИДАН МУМКИН
 Дар барнома ҳар оҳанг ранг ва хати худро дорад. Шумо оҳанги калимаро мебинед, мешунавед ва дар бозии «Устоди оҳангҳо» машқ мекунед.
 
-HSK 1–5 ҚАДАМ БА ҚАДАМ
-• 3497 калима аз рӯи рӯйхати нави HSK 3.0
+HSK 1–6 ҚАДАМ БА ҚАДАМ
+• 5334 калима аз рӯи рӯйхати нави HSK 3.0
 • Овози ҳар калима ва ҷумла, оҳиста ҳам
 • Тартиби хатҳо ва навиштан бо ангушт
-• 51 дарси грамматика бо хатоҳои маъмул ва шакли дуруст
+• 89 дарси грамматика бо хатоҳои маъмул ва шакли дуруст
 
 БОЗӢ ВА МУСОБИҚА
 • 7 бозии шавқовар

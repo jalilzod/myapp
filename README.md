@@ -24,7 +24,7 @@ Use the same `--dart-define-from-file=config.json` for release builds.
 
 ## Change the content
 
-Everything is plain text in `content/`: `words1.txt` to `words4.txt`, `grammar.txt`, `china.txt`, `stories.txt`, `ui.txt`.
+Everything is plain text in `content/`: `words1.txt` to `words6.txt`, `grammar.txt`, `china.txt`, `stories.txt`, `ui.txt`.
 After a change:
 
     pip install pypinyin jieba
@@ -32,9 +32,12 @@ After a change:
 
 **More sentences:** add them to `sentences.txt` under the topic id. In `grammar.txt` a line `!wrong|right` shows a typical mistake.
 
-**More words:** make `words5.txt` in the same format (`#topic`, words, `>sentences`).
+**More words:** make `words7.txt` in the same format (`#topic`, words, `>sentences`).
 
 **Update phones without a new release:** `python tools/build_content.py 2` (then 3, 4 …) and run the new `seed.sql`.
+
+**Mock exams:** plain text in `content/exams/hsk1.txt` to `hsk6.txt`; the format is explained at the top of
+`tools/build_exams.py`. Run `python tools/build_exams.py` after a change. Pictures are in `app/assets/exam`.
 
 **New language:** in `ui.txt` add for example `@uz|Oʻzbekcha`, then add one more `|translation` to each line of
 all files. In `grammar.txt` and `china.txt` also add a line that starts with the first letter of the code (`U:`).

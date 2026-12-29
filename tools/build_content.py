@@ -12,13 +12,13 @@ import jieba
 from pypinyin import Style, load_phrases_dict, pinyin
 jieba.setLogLevel(logging.ERROR)
 for w in '雷军 后羿 嫦娥 屈原 王羲之 张骞 小米粥 广交会 过桥米线 月牙泉 比亚迪 杨利伟 董明珠 王传福 马化腾 任正非 张艺谋 章子怡 刘亦菲 二维码 支付宝 宇航员 航天员 南郭先生 叶公 赵括 小笼包 元宵节 国民党 灯谜 春城 石林 越国 苏东坡 杜甫 神仙姐姐 粽子 青花瓷 微信 淘宝 羊圈 牡丹花 兵马俑 龙门石窟 指南针 卧虎藏龙 红高粱 改革开放 世贸组织 经济特区 更羸 祖逖 刘琨 孙康 车胤 匡衡 江淹 曹刿 养由基 邹忌 陈尧咨 宗悫 嵇绍 常建 赵嘏 庾信 季布 子期 刘禅 热干面 鼓浪屿 摩天轮'.split(): jieba.add_word(w, 10**7)
-for w in '大又圆 人不知 找水 没学 画画 船去 人死 本书 人民币 不高 中国人民 大多 过去 去学 个人 上卖 地说 牛马 日本军队 说明 上学习 鹏飞 火把 回天 是从 书写 头牛 穷孩子 穷学生 三层楼 两句诗 一百步 结了婚 往后走 往前走 往北走 受过伤 小石头 天津人 盖房子 一百次 小口 鸡叫 走错'.split(): jieba.del_word(w)
+for w in '天下 就算 大又圆 人不知 找水 没学 画画 船去 人死 本书 人民币 不高 中国人民 大多 过去 去学 个人 上卖 地说 牛马 日本军队 说明 上学习 鹏飞 火把 回天 是从 书写 头牛 穷孩子 穷学生 三层楼 两句诗 一百步 结了婚 往后走 往前走 往北走 受过伤 小石头 天津人 盖房子 一百次 小口 鸡叫 走错'.split(): jieba.del_word(w)
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SRC, OUT = f'{ROOT}/content', f'{ROOT}/app/assets/content'
 LANGS = [l[1:].split('|')[0] for l in open(f'{SRC}/ui.txt', encoding='utf8') if l[0] == '@']
 PUNCT = '，。？！；：'
 # Names and set phrases in the stories that must stay in one piece.
-NAMES = set('上海交通大学 西安交通大学 山东大学 中山大学 北京语言大学 天文学 联合国 山东 服务员 地铁站 火车站 成绩单 工作人员 手机卡 袁隆平 毛泽东 长江 紫金山 唐人街 天眼 互联网 世博会 机器人 水稻 浦东 贵州 中国城 人们 有的 雷军 太空 人民 大海 大奖 大树 中亚 国外 看书 多大 上海 十字 本事 三国 三天 第一 大事 老大 看见 大夫 下雨 小笼包 长城 春节 中秋节 元宵节 端午节 京剧 故宫 小米 马云 马化腾 长安 南京 北斗 天宫 青花瓷 南郭先生 重庆 上海 北京 天安门 共产党 国民党 嫦娥四号 西湖 嫦娥 后羿 屈原 张骞 诸葛亮 孔子 老子 孙子 唐朝 宋朝 清朝 明朝 秦朝 汉朝 商朝 甲骨文 兵马俑 丝绸之路 太极拳 红楼梦'.split())
+NAMES = set('成都 青出于蓝 射中 射下 什么样 身上 检票口 老骨头 大官 田里 岛上 上海交通大学 西安交通大学 山东大学 中山大学 北京语言大学 天文学 联合国 山东 服务员 地铁站 火车站 成绩单 工作人员 手机卡 袁隆平 毛泽东 长江 紫金山 唐人街 天眼 互联网 世博会 机器人 水稻 浦东 贵州 中国城 人们 有的 雷军 太空 人民 大海 大奖 大树 中亚 国外 看书 多大 上海 十字 本事 三国 三天 第一 大事 老大 看见 大夫 下雨 小笼包 长城 春节 中秋节 元宵节 端午节 京剧 故宫 小米 马云 马化腾 长安 南京 北斗 天宫 青花瓷 南郭先生 重庆 上海 北京 天安门 共产党 国民党 嫦娥四号 西湖 嫦娥 后羿 屈原 张骞 诸葛亮 孔子 老子 孙子 唐朝 宋朝 清朝 明朝 秦朝 汉朝 商朝 甲骨文 兵马俑 丝绸之路 太极拳 红楼梦'.split())
 # Readings that depend on the word before, checked by eye.
 STORY_PY = {k: v.split() for k, v in {
     '还': 'hái', '骨头': 'gǔ tou', '老骨头': 'lǎo gǔ tou', '胡同': 'hú tòng', '划着': 'huá zhe', '划': 'huá', ('不', '着'): 'zháo', ('苗', '长'): 'zhǎng', ('自己', '种'): 'zhòng', ('研究', '种'): 'zhòng',
@@ -65,7 +65,8 @@ def sentence(zh, t, path, n):
     for j, k in enumerate(clean):
         cnt = len(k); part = full[i:i + cnt]; i += cnt
         part = fix.get(k) or erhua(k, part)
-        if k == '过' and py: part = ['guo']       # after a verb it is the light particle
+        if k == '过' and py and clean[j - 1] != '不': part = ['guo']       # after a verb it is the light particle
+        if k == '着' and py: part = ['zhe']
         if k in ('一', '不'): part = [{'一': 'yī', '不': 'bù'}[k]]  # dictionary tone, as in textbooks
         if k == '地' and clean[j + 1:j + 2] != ['上']: part = ['de']  # adverb + 地 + verb
         if k == '长' and clean[j + 1:j + 2] == ['得']: part = ['zhǎng']  # to grow, to look

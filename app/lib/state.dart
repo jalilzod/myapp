@@ -572,6 +572,16 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
     unawaited(_flush());
   }
 
+  /// The best scores of a mock exam: listen, read, write -> 0 to 100.
+  Map<String, int> mockBest(int level) => _counts('mock_$level');
+
+  Future<void> saveMock(int level, Map<String, int> scores) async {
+    final best = mockBest(level);
+    scores.forEach((k, v) => best[k] = v > (best[k] ?? -1) ? v : best[k]!);
+    await _prefs.setString('mock_$level', jsonEncode(best));
+    notifyListeners();
+  }
+
   // ---------- quests and badges ----------
   void _count(String kind, int correct, int total) {
     final today = day(DateTime.now());

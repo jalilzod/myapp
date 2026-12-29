@@ -6,6 +6,8 @@ import '../exercises.dart';
 import '../fun.dart';
 import '../state.dart';
 import '../theme.dart';
+import 'journey.dart';
+import 'mock_exam.dart';
 
 class ExamStart extends StatelessWidget {
   const ExamStart({super.key});
@@ -13,25 +15,45 @@ class ExamStart extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(title: Text(app.t('hsk_test'))),
-        body: ListView(padding: const EdgeInsets.all(16), children: [
-          const Center(child: Cub('read', size: 180)),
-          const SizedBox(height: 10),
-          Text(app.t('exam_about'), style: body),
-          const SizedBox(height: 20),
-          for (final l in app.content.levels)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 12),
-              child: Panel(
-                onTap: () => push(context, ExamScreen(level: l)),
-                child: Row(children: [
-                  Expanded(child: Text('HSK $l', style: h1)),
-                  Text('20 ${app.t('min')}', style: soft),
-                  Icon(Icons.chevron_right, color: brand),
-                ]),
+        body: ListenableBuilder(
+          listenable: app,
+          builder: (context, _) => ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 28), children: [
+            const Center(child: Cub('read', size: 150)),
+            const SizedBox(height: 10),
+            Text(app.t('mock_title'), style: h1),
+            const SizedBox(height: 4),
+            Text(app.t('mock_short'), style: body),
+            const SizedBox(height: 14),
+            for (final l in app.content.levels)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: Panel(
+                  onTap: () => push(context, MockIntro(level: l)),
+                  child: Row(children: [
+                    Expanded(child: Text('HSK $l', style: h1.copyWith(color: levelColor(l)))),
+                    Text(_best(l), style: h2),
+                    Icon(Icons.chevron_right_rounded, color: brand),
+                  ]),
+                ),
               ),
-            ),
-        ]),
+            const SizedBox(height: 18),
+            Text(app.t('quick_title'), style: h1),
+            const SizedBox(height: 4),
+            Text(app.t('exam_about'), style: body),
+            const SizedBox(height: 14),
+            Wrap(spacing: 10, runSpacing: 10, children: [
+              for (final l in app.content.levels)
+                Pill('HSK $l', on: l == app.level, onTap: () => push(context, ExamScreen(level: l))),
+            ]),
+          ]),
+        ),
       );
+
+  /// The best result of the parts that are done, for example "154 / 200".
+  String _best(int level) {
+    final best = app.mockBest(level).values;
+    return best.isEmpty ? '' : '${best.fold(0, (a, b) => a + b)} / ${best.length * 100}';
+  }
 }
 
 /// Like the real thing: a clock, no hints, and the answers only at the end.

@@ -1,0 +1,62 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:hanora/mock.dart';
+import 'package:hanora/screens/mock_exam.dart';
+import 'package:hanora/state.dart';
+import 'package:hanora/theme.dart';
+import 'package:hanora/voice.dart';
+
+/// Draws every page of every mock exam and checks that all of it can be heard.
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('every exam is complete', () async {
+    final voice = Voice();
+    for (final mock in await Mock.load()) {
+      for (final s in mock.sections) {
+        expect(s.pages.expand((p) => p), s.questions);
+        for (final q in s.questions) {
+          final n = mock.choices(q).length;
+          expect(q.free || q.write != null || (n >= 2 && q.answer! < n), isTrue, reason: 'HSK ${mock.level} ${q.number}');
+          for (final o in [...mock.choices(q).where((o) => o.isPicture).map((o) => o.picture), ...q.pictures]) {
+            await rootBundle.load('assets/exam/$o.webp');
+          }
+          if (s.kind == 'listen') expect(mockLines(mock, [q]), isNotEmpty);
+          for (final (text, man, _) in mockLines(mock, [q])) {
+            expect(await voice.clip(Voice.keyOf(text, story: man)) ?? await voice.clip(Voice.keyOf(text, story: !man)), isNotNull,
+                reason: text);
+          }
+        }
+      }
+    }
+  });
+
+  testWidgets('every page of every exam fits on a small phone', (tester) async {
+    tester.view.physicalSize = const Size(720, 1280);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    final mocks = (await tester.runAsync(Mock.load))!;
+    for (final lang in ['en', 'ru', 'tg']) {
+      app.lang = lang;
+      for (final mock in mocks) {
+        final answers = MockAnswers();
+        for (final page in mock.sections.expand((s) => s.pages)) {
+          for (final reveal in [false, true]) {
+            await tester.pumpWidget(MaterialApp(
+                theme: hanoraTheme(),
+                home: Scaffold(
+                    body: ListView(padding: const EdgeInsets.all(20), children: [
+                  MockPage(mock: mock, questions: page, answers: answers, reveal: reveal),
+                ]))));
+            expect(tester.takeException(), isNull, reason: 'HSK ${mock.level} ${page.first.number}');
+          }
+          answers.picks[page.first.number] = 0;
+        }
+        await tester.pumpWidget(MaterialApp(
+            theme: hanoraTheme(), home: MockReport(mock: mock, sections: mock.sections, answers: answers)));
+        expect(tester.takeException(), isNull);
+      }
+    }
+  });
+}
