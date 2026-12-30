@@ -41,11 +41,18 @@ class ExMaker {
 
   /// Three wrong words that can't also be right: other meaning, other sound.
   List<Word> _others(Word w) {
-    final near = <Word>[], far = <Word>[];
-    for (final o in app.content.wordsUpTo(max(level, w.level))) {
-      (o.unit == w.unit ? near : far).add(o);
+    var all = app.content.wordsUpTo(max(level, w.level));
+    // The topics of HSK 7–9 are full of near synonyms, so there the wrong words
+    // come from other topics. Below that they come from the same topic first.
+    final near = <Word>[];
+    if (w.level >= 7) {
+      all = [for (final o in all) if (o.level == w.level && o.unit != w.unit) o];
+    } else {
+      near
+        ..addAll(all.where((o) => o.unit == w.unit))
+        ..shuffle(_r);
     }
-    final pool = (near..shuffle(_r)).followedBy(far..shuffle(_r)); // the same topic first
+    final pool = near.followedBy([for (var i = 0; i < 300; i++) all[_r.nextInt(all.length)]]);
     final gists = {_gist(app.tr(w.t))};
     final sounds = {w.pinyin};
     final out = <Word>[];

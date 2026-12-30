@@ -90,7 +90,7 @@ void main() {
     TestWidgetsFlutterBinding.ensureInitialized();
     SharedPreferences.setMockInitialValues({});
     await app.init();
-    await app.content.loadStrokes();
+    await app.content.loadStrokes(const ['你']);
     app.reminderAt = 19 * 60;
     app.onboarded = true;
     app.username = 'hanora_fan';

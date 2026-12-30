@@ -104,7 +104,7 @@ class _WritingScreenState extends State<WritingScreen> {
   @override
   void initState() {
     super.initState();
-    app.content.loadStrokes().then((_) {
+    app.content.loadStrokes(widget.chars).then((_) {
       if (!mounted) return;
       setState(() {
         chars = widget.chars.where((c) => app.content.glyph(c) != null).take(20).toList();

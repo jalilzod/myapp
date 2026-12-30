@@ -230,7 +230,7 @@ class _PartnersScreenState extends State<PartnersScreen> {
               Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(p.username, style: h2, maxLines: 1, overflow: TextOverflow.ellipsis),
-                Text('HSK ${p.level}  ·  $note', style: soft),
+                Text('${hskName(p.level)}  ·  $note', style: soft),
               ])),
               PopupMenuButton<String>(
                 tooltip: app.t('more'),
@@ -298,7 +298,7 @@ class _PartnersScreenState extends State<PartnersScreen> {
     return [
       Wrap(spacing: 8, runSpacing: 8, children: [
         for (final l in app.content.levels)
-          Pill('HSK $l', on: l == level, onTap: () => setState(() {
+          Pill(hskName(l), on: l == level, onTap: () => setState(() {
                 level = l;
                 _load();
               })),

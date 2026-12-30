@@ -24,10 +24,12 @@ STORY_PY = {k: v.split() for k, v in {
     '还': 'hái', '骨头': 'gǔ tou', '老骨头': 'lǎo gǔ tou', '胡同': 'hú tòng', '划着': 'huá zhe', '划': 'huá', ('不', '着'): 'zháo', ('苗', '长'): 'zhǎng', ('自己', '种'): 'zhòng', ('研究', '种'): 'zhòng',
     ('一起', '种'): 'zhòng', ('可以', '种'): 'zhòng', ('高兴', '地'): 'de', ('一个', '地'): 'de', ('个', '地'): 'de', ('跳下来', '得'): 'dé', ('国外', '得'): 'dé', ('时候', '得'): 'dé',
 }.items()}
-PROPER = {'长城', '故宫', '外滩', '广交会', '西湖', '龙井', '阳朔', '苏州', '昆明', '少林寺', '天津', '鼓浪屿', '武汉', '郑国人', '孟母', '夸父', '后羿', '班超', '微信', '中国', '北京', '汉语', '中文', '小明', '王', '塔吉克斯坦', '上海'}
+PROPER = {'义乌', '清明节', '元宵节', '长城', '故宫', '外滩', '广交会', '西湖', '龙井', '阳朔', '苏州', '昆明', '少林寺', '天津', '鼓浪屿', '武汉', '郑国人', '孟母', '夸父', '后羿', '班超', '微信', '中国', '北京', '汉语', '中文', '小明', '王', '塔吉克斯坦', '上海'}
 
 # Readings the automatic tool gets wrong, or where a spoken form is taught.
 fix = {l.split('|')[0]: l.strip().split('|')[1].split() for l in open(f'{SRC}/pinyin_fixes.txt', encoding='utf8') if '|' in l}
+# Readings of HSK 7-9 words, as in the official list. For the word itself, not for the stories.
+own = {l.split('|')[0]: l.strip().split('|')[1].split() for l in open(f'{SRC}/pinyin_words7.txt', encoding='utf8') if '|' in l}
 load_phrases_dict({k: [[s] for s in v] for k, v in fix.items() if len(k) == len(v) and len(k) > 1})
 
 def die(path, n, why): sys.exit(f'{os.path.basename(path)} line {n}: {why}')
@@ -64,7 +66,7 @@ def sentence(zh, t, path, n):
     full = syllables(''.join(clean)); py, i = [], 0
     for j, k in enumerate(clean):
         cnt = len(k); part = full[i:i + cnt]; i += cnt
-        part = fix.get(k) or erhua(k, part)
+        part = fix.get(k) or own.get(k) or erhua(k, part)
         if k == '过' and py and clean[j - 1] != '不': part = ['guo']       # after a verb it is the light particle
         if k == '着' and py: part = ['zhe']
         if k in ('一', '不'): part = [{'一': 'yī', '不': 'bù'}[k]]  # dictionary tone, as in textbooks
@@ -174,7 +176,7 @@ def words():
             else:
                 (w,), t = fields(path, n, line, 1)
                 if any(x['id'] == w for x in ws): die(path, n, f'{w} is there twice')
-                ws.append({'id': w, 'py': word_py(w), 'u': units[-1]['id'], 'l': units[-1]['l'], 't': t})
+                ws.append({'id': w, 'py': own.get(w) or word_py(w), 'u': units[-1]['id'], 'l': units[-1]['l'], 't': t})
     # more sentences for topics that already exist
     path, by_id, cur = f'{SRC}/sentences.txt', {u['id']: u for u in units}, None
     for n, line in enumerate(open(path, encoding='utf8'), 1):
@@ -219,7 +221,7 @@ def main():
     packs = {
         'words': taught,
         'grammar': [{'id': b['h'][0], 'l': int(b['h'][1]), 'p': b['h'][2], 't': b['t'], 'b': b['b'], 's': b['s'], **({'x': b['x']} if 'x' in b else {})} for b in blocks('grammar', 3)],
-        'china': [{'sec': b['h'][0], 'id': b['h'][1], 'zh': b['h'][2], 'py': ' '.join(fix[b['h'][2] + '@china'] if b['h'][2] + '@china' in fix else word_py(b['h'][2]) if '，' not in b['h'][2] else syllables(b['h'][2])), 't': b['t'], 'b': b['b'], 'z': b['z'], **{k: b[k] for k in 'fxg' if k in b}} for b in cities(stories(blocks('china', 3), {w['id'] for w in taught['words']}))],
+        'china': [{'sec': b['h'][0], 'id': b['h'][1], 'zh': b['h'][2], 'py': ' '.join(fix[b['h'][2] + '@china'] if b['h'][2] + '@china' in fix else word_py(b['h'][2]) if '，' not in b['h'][2] else syllables(b['h'][2])), 't': b['t'], 'b': b['b'], 'z': b['z'], **{k: b[k] for k in 'fxg' if k in b}} for b in cities(stories(blocks('china', 3), {w['id'] for w in taught['words'] if w['l'] < 7}))],
         'ui': ui(),
     }
     for k, v in packs.items():

@@ -66,7 +66,7 @@ class _GamesScreenState extends State<GamesScreen> {
           ),
           PillBar(children: [
             for (final l in app.content.levels)
-              Pill('HSK $l', on: level == l, onTap: () => setState(() => level = l)),
+              Pill(hskName(l), on: level == l, onTap: () => setState(() => level = l)),
           ]),
           const SizedBox(height: 16),
           for (var i = 0; i < games.length; i += 2)

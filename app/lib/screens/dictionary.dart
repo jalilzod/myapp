@@ -71,7 +71,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                     })),
                 Pill(app.t('favourites'), on: saved, onTap: () => setState(() => saved = !saved)),
                 for (final l in app.content.levels)
-                  Pill('HSK $l', on: level == l, onTap: () => setState(() => level = level == l ? 0 : l)),
+                  Pill(hskName(l), on: level == l, onTap: () => setState(() => level = level == l ? 0 : l)),
               ]),
               const SizedBox(height: 6),
               if (saved && list.length >= 4)
@@ -169,7 +169,7 @@ class WordPage extends StatelessWidget {
           Text(word.t[l]!, style: soft, textAlign: TextAlign.center),
         const SizedBox(height: 18),
         Row(children: [
-          Text('HSK ${word.level}', style: soft.copyWith(fontWeight: FontWeight.w700)),
+          Text(hskName(word.level), style: soft.copyWith(fontWeight: FontWeight.w700)),
           const SizedBox(width: 12),
           Expanded(child: Semantics(label: app.t('memory'), child: Bar(box / 6))),
           const SizedBox(width: 12),
@@ -209,7 +209,7 @@ class _StrokePlayerState extends State<StrokePlayer> with SingleTickerProviderSt
   void initState() {
     super.initState();
     c = AnimationController(vsync: this); // made here, because the page can close before the strokes are loaded
-    app.content.loadStrokes().then((_) {
+    app.content.loadStrokes([widget.char]).then((_) {
       if (!mounted) return;
       setState(() => glyph = app.content.glyph(widget.char));
       final g = glyph;

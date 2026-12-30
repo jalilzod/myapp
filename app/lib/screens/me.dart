@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' show PostgrestException;
 import 'package:url_launcher/url_launcher.dart';
 
+import '../content.dart';
 import '../countries.dart';
 import '../fun.dart';
 import '../state.dart';
@@ -115,7 +116,7 @@ class MeScreen extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             for (final l in app.content.levels)
               ListTile(
-                title: Text('HSK $l', style: body),
+                title: Text(hskName(l), style: body),
                 trailing: l == app.level ? Icon(Icons.check, color: brand) : null,
                 onTap: () {
                   Navigator.of(context).pop();
@@ -216,7 +217,7 @@ class MeScreen extends StatelessWidget {
                 const SizedBox(height: 4),
                 if (app.signedIn) _row(Icons.badge_outlined, app.t('username'), app.username, () => editUsername(context)),
                 _row(Icons.translate, app.t('language'), app.content.languages[app.lang] ?? '', () => _pickLanguage(context)),
-                _row(Icons.school_outlined, app.t('my_level'), 'HSK ${app.level}', () => _pickLevel(context)),
+                _row(Icons.school_outlined, app.t('my_level'), hskName(app.level), () => _pickLevel(context)),
                 _row(Icons.notifications_outlined, app.t('reminder'), reminderText(), () => pickReminder(context)),
                 if ((app.reminderAt ?? -1) >= 0)
                   _row(Icons.notifications_off_outlined, app.t('reminder_off'), '', () => app.setReminder(-1)),

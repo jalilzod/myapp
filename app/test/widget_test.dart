@@ -1,3 +1,5 @@
+import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
 
@@ -51,10 +53,22 @@ void main() {
     for (final p in Content.packs) {
       c.apply(p, await Content.bundled(p));
     }
-    final voice = Voice();
+    // Only the list at the start of every file, once: all sounds together are too big for the memory.
+    final recorded = <String>{};
+    for (final MapEntry(key: set, value: packs) in Voice.sets.entries) {
+      for (var n = 0; n < packs; n++) {
+        final file = File('assets/voice/$set${n.toString().padLeft(2, '0')}.bin').openSync();
+        final head = ByteData.sublistView(file.readSync(4)).getUint32(0, Endian.little);
+        for (final key in (jsonDecode(utf8.decode(file.readSync(head))) as Map).keys) {
+          expect(Voice.packOf('$key', packs), n);
+          recorded.add('$key');
+        }
+        file.closeSync();
+      }
+    }
     final missing = <String>[];
     Future<void> need(String text, {bool story = false}) async {
-      if (await voice.clip(Voice.keyOf(text, story: story)) == null) missing.add(text);
+      if (!recorded.contains(Voice.keyOf(text, story: story))) missing.add(text);
     }
 
     for (final w in c.words.values) {
@@ -142,8 +156,8 @@ void main() {
     for (final p in Content.packs) {
       app.content.apply(p, await Content.bundled(p));
     }
-    expect(app.content.words.length, greaterThan(3400));
-    expect(app.content.levels, [1, 2, 3, 4, 5]);
+    expect(app.content.words.length, greaterThan(10800));
+    expect(app.content.levels, [1, 2, 3, 4, 5, 6, 7]);
     for (final lang in app.content.languages.keys) {
       app.lang = lang;
       for (final u in app.content.units) {
@@ -181,7 +195,7 @@ void main() {
     final unit = () => app.content.units.first;
     final screens = <String, Widget Function()>{
       'learn': () => const Scaffold(body: LearnScreen()),
-      for (final level in [1, 3, 5]) 'map $level': () => Scaffold(body: Builder(builder: (context) => SingleChildScrollView(
+      for (final level in [1, 3, 5, 7]) 'map $level': () => Scaffold(body: Builder(builder: (context) => SingleChildScrollView(
           child: Column(children: journey(context, level, app.content.units.where((u) => u.level == level).toList(), unit()))))),
       'games': () => const Scaffold(body: GamesScreen()),
       'china': () => const Scaffold(body: ChinaScreen()),
@@ -194,6 +208,8 @@ void main() {
       'dictionary': () => const DictionaryScreen(),
       'word': () => WordPage(unit().words.first),
       'unit': () => UnitScreen(unit()),
+      'unit 7': () => UnitScreen(app.content.units.last),
+      'word 7': () => WordPage(app.content.units.last.words.first),
       'grammar': () => const GrammarList(),
       'grammar page': () => GrammarPage(app.content.grammar.first),
       for (final s in ['chunjie', 'gaigekaifang', 'xueersi', 'zhangqian']) 'story $s': () => ArticlePage(app.content.articles.firstWhere((a) => a.id == s)),

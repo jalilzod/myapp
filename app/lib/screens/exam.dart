@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../content.dart';
 import '../exam_look.dart';
 import '../exercises.dart';
 import '../mock.dart';
@@ -45,15 +46,15 @@ class ExamStart extends StatelessWidget {
                   FutureBuilder<List<Mock>>(
                     future: Mock.load(),
                     builder: (context, snap) => Column(children: [
-                      for (var i = 0; i < app.content.levels.length; i += 2)
+                      for (var i = 0; i < _mockLevels.length; i += 2)
                         Padding(
                           padding: const EdgeInsets.only(bottom: 12),
                           child: Row(children: [
-                            for (final (n, l) in app.content.levels.skip(i).take(2).indexed) ...[
+                            for (final (n, l) in _mockLevels.skip(i).take(2).indexed) ...[
                               if (n > 0) const SizedBox(width: 12),
                               Expanded(child: _LevelCard(l, snap.data?.where((m) => m.level == l).toList() ?? const [])),
                             ],
-                            if (i + 1 == app.content.levels.length) const Expanded(child: SizedBox()),
+                            if (i + 1 == _mockLevels.length) const Expanded(child: SizedBox()),
                           ]),
                         ),
                     ]),
@@ -70,7 +71,7 @@ class ExamStart extends StatelessWidget {
                         Expanded(
                           child: Semantics(
                             button: true,
-                            label: 'HSK $l',
+                            label: hskName(l),
                             excludeSemantics: true,
                             child: InkWell(
                               onTap: () => push(context, ExamScreen(level: l)),
@@ -81,7 +82,7 @@ class ExamStart extends StatelessWidget {
                                     border: l == app.content.levels.last ? null : Border(right: BorderSide(color: line))),
                                 child: Column(mainAxisSize: MainAxisSize.min, children: [
                                   Text('HSK', style: capital(inkSoft, size: 9)),
-                                  Text('$l', style: h1.copyWith(fontSize: 22, color: levelColor(l))),
+                                  Text(l == 7 ? '7–9' : '$l', style: h1.copyWith(fontSize: l == 7 ? 18 : 22, color: levelColor(l))),
                                 ]),
                               ),
                             ),
@@ -244,7 +245,7 @@ class _ExamScreenState extends State<ExamScreen> {
     final l = _score(true), r = _score(false);
     final passed = l + r >= 120;
     return Scaffold(
-      appBar: AppBar(title: Text('HSK ${widget.level}')),
+      appBar: AppBar(title: Text(hskName(widget.level))),
       body: ListView(padding: const EdgeInsets.all(20), children: [
         Center(child: ScoreRing(l + r, 200)),
         const SizedBox(height: 18),
@@ -277,3 +278,5 @@ class _ExamScreenState extends State<ExamScreen> {
     );
   }
 }
+
+const _mockLevels = [1, 2, 3, 4, 5, 6];

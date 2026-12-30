@@ -14,7 +14,7 @@ import 'package:path_provider/path_provider.dart';
 class Voice {
   /// The sets of recordings and how many files each has: '' is 00.bin to 63.bin
   /// (version 2.2), 'a' is a00.bin to a15.bin (version 2.3), 'b' and 'c' the exams (2.4 and 2.5).
-  static const sets = {'': 64, 'a': 16, 'b': 8, 'c': 8};
+  static const sets = {'': 64, 'a': 16, 'b': 8, 'c': 8, 'd': 16};
 
   final FlutterTts _tts = FlutterTts();
   AudioPlayer? _player;
@@ -30,7 +30,9 @@ class Voice {
   static final _signs = RegExp(r'[^\u3400-\u9fffA-Za-z0-9]');
 
   /// The name of a recording: the text without signs. Stories have their own voice.
-  static String keyOf(String text, {bool story = false}) => '${story ? 's:' : ''}${text.replaceAll(_signs, '')}';
+  /// The round zero of a year, alone, is said like 零.
+  static String keyOf(String text, {bool story = false}) =>
+      text == '〇' ? '零' : '${story ? 's:' : ''}${text.replaceAll(_signs, '')}';
 
   /// The file a recording is in: FNV-1a, the same as in tools/voice_pack.py.
   static int packOf(String key, [int packs = 64]) {

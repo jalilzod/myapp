@@ -24,7 +24,7 @@ bc = {'__file__': str(Path(__file__).parent / 'build_content.py'), '__name__': '
 exec(compile(src, 'build_content.py', 'exec'), bc)
 
 ROOT = Path(__file__).resolve().parent.parent
-WORDS = {w['id']: w for w in json.loads((ROOT / 'app/assets/content/words.json').read_text('utf8'))['words']}
+WORDS = {w['id']: w for w in json.loads((ROOT / 'app/assets/content/words.json').read_text('utf8'))['words'] if w['l'] < 7}
 KNOWN = set(WORDS)
 bc['NAMES'].update({'李月', '王明'})
 import jieba

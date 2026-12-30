@@ -73,7 +73,7 @@ class _LearnScreenState extends State<LearnScreen> {
             const SizedBox(height: 24),
             PillBar(children: [
               for (final l in app.content.levels)
-                Pill('HSK $l', on: l == level, onTap: () => setState(() => picked = l)),
+                Pill(hskName(l), on: l == level, onTap: () => setState(() => picked = l)),
             ]),
             const SizedBox(height: 18),
             ...journey(context, level, units, next),

@@ -7,7 +7,8 @@ import 'china.dart';
 import 'learn.dart';
 
 /// The lessons are a journey across China. Every level visits new places, seen
-/// from above; HSK 5 ends on the moon and HSK 6 visits the best of the culture.
+/// from above; HSK 5 ends on the moon and HSK 6 visits the best of the culture;
+/// HSK 7–9 goes through poems, old stories and the China of today.
 /// The names are ids of China stories.
 const _route = <int, List<String>>{
   1: ['beijing', 'changcheng', 'tianjin'],
@@ -16,11 +17,15 @@ const _route = <int, List<String>>{
   4: ['guangzhou', 'shenzhen', 'xiamen', 'hangzhou', 'yiwu', 'suzhou'],
   5: ['shanghai', 'nanjing', 'wuhan', 'qingdao', 'harbin', 'gaotie', 'tiangong', 'changetanyue'],
   6: ['cha', 'ciqi', 'duanwu', 'jingju', 'yuanxiao', 'taiji', 'sichou', 'zhongqiu', 'beidou'],
+  7: [
+    'chunjie', 'kuaizi', 'xiongyouchengzhu', 'shufa', 'libai', 'gaoshanliushui', 'yuanlongping', 'zhenghe', 'han', 'tang', 'song',
+    'shengxiao', 'niulangzhinv', 'kuafuzhuiri', 'yugongyishan', 'jingweitianhai', 'chengfengpolang', 'pengchengwanli', 'jintian',
+  ],
 };
 
 /// Colours of the stops: jade, river blue, violet, seal red, gold, porcelain teal.
 const _levelColors = [Color(0xFF12805C), Color(0xFF1F63C8), Color(0xFF7440B8), Color(0xFFC2261A), Color(0xFFD08A00),
-  Color(0xFF0F7F93)];
+  Color(0xFF0F7F93), Color(0xFFB0305F)];
 Color levelColor(int level) => _levelColors[(level - 1).clamp(0, _levelColors.length - 1)];
 
 const _icons = <String, IconData>{
@@ -123,7 +128,54 @@ const _icons = <String, IconData>{
   'online4': Icons.public_rounded, 'train4': Icons.directions_subway_rounded, 'online5': Icons.devices_rounded,
   'sweet5': Icons.icecream_rounded, 'polite5': Icons.sentiment_satisfied_rounded,
 };
-IconData unitIcon(Unit u) => _icons[u.id] ?? Icons.star_rounded;
+
+/// HSK 7–9 has 264 topics. Their ids are a letter for the theme and a number: a1_7, a2_7.
+const _themes = <String, List<IconData>>{
+  '0': [Icons.auto_stories_rounded, Icons.history_edu_rounded, Icons.format_quote_rounded],
+  '1': [Icons.explore_rounded, Icons.place_rounded, Icons.zoom_out_map_rounded],
+  '2': [Icons.back_hand_rounded, Icons.pan_tool_alt_rounded, Icons.sports_gymnastics_rounded],
+  '3': [Icons.autorenew_rounded, Icons.show_chart_rounded, Icons.change_circle_rounded],
+  '4': [Icons.hub_rounded, Icons.link_rounded, Icons.account_tree_rounded],
+  '5': [Icons.auto_awesome_rounded, Icons.diamond_rounded, Icons.thumb_up_rounded],
+  '6': [Icons.report_rounded, Icons.thumb_down_rounded, Icons.broken_image_rounded],
+  '7': [Icons.flag_rounded, Icons.bolt_rounded, Icons.checklist_rounded],
+  '8': [Icons.handshake_rounded, Icons.diversity_1_rounded, Icons.waving_hand_rounded],
+  '9': [Icons.extension_rounded, Icons.tune_rounded, Icons.linear_scale_rounded],
+  'a': [Icons.landscape_rounded, Icons.water_rounded, Icons.wb_twilight_rounded],
+  'b': [Icons.local_florist_rounded, Icons.pets_rounded, Icons.park_rounded],
+  'c': [Icons.favorite_rounded, Icons.healing_rounded, Icons.accessibility_new_rounded],
+  'd': [Icons.ramen_dining_rounded, Icons.soup_kitchen_rounded, Icons.bakery_dining_rounded],
+  'e': [Icons.chair_rounded, Icons.handyman_rounded, Icons.light_rounded],
+  'f': [Icons.checkroom_rounded, Icons.face_rounded, Icons.diamond_rounded],
+  'g': [Icons.family_restroom_rounded, Icons.home_rounded, Icons.child_care_rounded],
+  'h': [Icons.psychology_rounded, Icons.emoji_people_rounded, Icons.sentiment_satisfied_rounded],
+  'i': [Icons.mood_rounded, Icons.volunteer_activism_rounded, Icons.water_drop_rounded],
+  'j': [Icons.lightbulb_rounded, Icons.travel_explore_rounded, Icons.balance_rounded],
+  'k': [Icons.forum_rounded, Icons.record_voice_over_rounded, Icons.translate_rounded],
+  'l': [Icons.school_rounded, Icons.menu_book_rounded, Icons.edit_note_rounded],
+  'm': [Icons.palette_rounded, Icons.theaters_rounded, Icons.piano_rounded],
+  'n': [Icons.podcasts_rounded, Icons.newspaper_rounded, Icons.devices_rounded],
+  'o': [Icons.sports_soccer_rounded, Icons.emoji_events_rounded, Icons.hiking_rounded],
+  'p': [Icons.badge_rounded, Icons.groups_rounded, Icons.work_rounded],
+  'q': [Icons.savings_rounded, Icons.storefront_rounded, Icons.trending_up_rounded],
+  'r': [Icons.precision_manufacturing_rounded, Icons.build_rounded, Icons.factory_rounded],
+  's': [Icons.science_rounded, Icons.rocket_launch_rounded, Icons.biotech_rounded],
+  't': [Icons.commute_rounded, Icons.local_shipping_rounded, Icons.sailing_rounded],
+  'u': [Icons.location_city_rounded, Icons.apartment_rounded, Icons.construction_rounded],
+  'v': [Icons.account_balance_rounded, Icons.how_to_vote_rounded, Icons.public_rounded],
+  'w': [Icons.gavel_rounded, Icons.shield_rounded, Icons.verified_user_rounded],
+  'x': [Icons.temple_buddhist_rounded, Icons.festival_rounded, Icons.hourglass_bottom_rounded],
+  'y': [Icons.schedule_rounded, Icons.calendar_month_rounded, Icons.hourglass_top_rounded],
+  'z': [Icons.bar_chart_rounded, Icons.straighten_rounded, Icons.calculate_rounded],
+};
+
+IconData unitIcon(Unit u) {
+  final icon = _icons[u.id];
+  if (icon != null) return icon;
+  final theme = _themes[u.id[0]];
+  if (u.level < 7 || theme == null) return Icons.star_rounded;
+  return theme[(int.parse(u.id.substring(1, u.id.length - 2)) - 1) % theme.length];
+}
 
 const _stop = 132.0, _sign = 138.0;
 const _bend = [0.0, .22, 0.0, -.22];

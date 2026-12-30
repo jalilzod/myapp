@@ -125,15 +125,23 @@ class Content {
   final Map<String, Glyph?> _glyphs = {};
 
   /// Version of the content inside this app. Packs on the server need a higher
-  /// number to be loaded: python tools/build_content.py 25
-  static const bundle = 25;
+  /// number to be loaded: python tools/build_content.py 26
+  static const bundle = 26;
   static const packs = ['words', 'grammar', 'china', 'ui'];
 
   static Future<String> bundled(String name) =>
       rootBundle.loadString('assets/content/$name.json');
 
-  Future<void> loadStrokes() async {
+  bool _moreStrokes = false;
+
+  /// The strokes of these characters. Those that only HSK 7–9 uses are in a
+  /// second file, which most learners never need.
+  Future<void> loadStrokes(Iterable<String> chars) async {
     if (_strokes.isEmpty) _strokes = jsonDecode(await bundled('strokes'));
+    if (_moreStrokes || chars.every(_strokes.containsKey)) return;
+    _strokes.addAll(jsonDecode(await bundled('strokes7')) as Map<String, dynamic>);
+    _moreStrokes = true;
+    _glyphs.removeWhere((_, g) => g == null);
   }
 
   Glyph? glyph(String ch) => _glyphs.putIfAbsent(ch, () {
@@ -158,6 +166,10 @@ class Content {
           final word = Word.fromJson(w as Map);
           newWords[word.id] = word;
         }
+        final byUnit = <String, List<Word>>{};
+        for (final w in newWords.values) {
+          (byUnit[w.unit] ??= []).add(w);
+        }
         final newUnits = <Unit>[];
         for (final u in j['units'] as List) {
           final int level = u['l'];
@@ -166,7 +178,7 @@ class Content {
             level,
             u['zh'],
             _tr(u['t']),
-            newWords.values.where((w) => w.unit == u['id']).toList(),
+            byUnit[u['id']] ?? [],
             (u['s'] as List).map((s) => Sentence.fromJson(s as Map, level)).toList(),
           ));
         }
@@ -218,3 +230,6 @@ class Content {
           if (u.level <= level) ...u.sentences
       ];
 }
+
+/// The new HSK 3.0 has one word list for its three highest levels.
+String hskName(int level) => level >= 7 ? 'HSK 7–9' : 'HSK $level';

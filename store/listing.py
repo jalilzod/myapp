@@ -5,14 +5,14 @@ T = {
   title='Hanora: Learn Chinese', subtitle='HSK words, tones and games',
   short='Learn Chinese in English, Russian or Tajik: HSK words, tones, games and tests.',
   keywords='chinese,mandarin,hsk,hanzi,pinyin,tones,vocabulary,grammar,characters,writing,dictionary,china',
-  promo='New: twelve full HSK mock exams! And HSK 1–6 complete: 5,334 words, 280 topics, 89 grammar lessons.',
+  promo='New: the whole HSK 3.0 word list, HSK 1 to HSK 7–9! 10,896 words, 544 topics and 12 mock exams.',
   full='''Learn Chinese in your own language. Hanora explains everything in English, Russian and Tajik, in lessons of about five minutes.
 
 SEE THE TONES
 Every tone has its own colour and line, everywhere in the app. You see the melody of a word, hear it, and train it in the Tone Master game. In Tone Check you say the word yourself and see your own tones. Your voice stays on your phone.
 
-HSK 1–6, STEP BY STEP
-• 5,334 words, following the new HSK 3.0 word list
+HSK 1 TO HSK 7–9, STEP BY STEP
+• 10,896 words: the whole new HSK 3.0 word list
 • A lesson map that takes you across China, from Beijing to the space station
 • Sound for every word and sentence, also slowly
 • Animated stroke order, and writing with your finger
@@ -44,14 +44,14 @@ Hanora is an independent app. It is not connected with the organisers of the HSK
   title='Hanora: китайский язык', subtitle='Слова HSK, тоны и игры',
   short='Китайский на русском и таджикском: слова HSK, тоны, иероглифы, игры и тесты.',
   keywords='китайский,hsk,иероглифы,пиньинь,тоны,слова,грамматика,словарь,путунхуа,учить,китай,прописи',
-  promo='Новое: 12 полных пробных экзаменов HSK! И весь HSK 1–6: 5334 слова, 280 тем, 89 уроков грамматики.',
+  promo='Новое: весь список слов HSK 3.0, от HSK 1 до HSK 7–9! 10 896 слов, 544 темы и 12 пробных экзаменов.',
   full='''Учите китайский на своём языке. Hanora объясняет всё на русском, таджикском и английском, урок занимает около пяти минут.
 
 ТОНЫ МОЖНО УВИДЕТЬ
 У каждого тона свой цвет и линия во всём приложении. Вы видите мелодию слова, слышите её и тренируете в игре «Мастер тонов». В «Проверке тонов» вы сами говорите слово и видите свои тоны. Голос остаётся на вашем телефоне.
 
-HSK 1–6 ШАГ ЗА ШАГОМ
-• 5334 слова по новому списку HSK 3.0
+ОТ HSK 1 ДО HSK 7–9 ШАГ ЗА ШАГОМ
+• 10 896 слов: весь новый список HSK 3.0
 • Карта уроков через весь Китай: от Пекина до космической станции
 • Озвучка каждого слова и предложения, в том числе медленная
 • Анимация порядка черт и письмо пальцем
@@ -82,14 +82,14 @@ Hanora — независимое приложение. Оно не связан
  'tg': dict(
   title='Hanora: забони чинӣ', subtitle='Калимаҳои HSK ва бозиҳо',
   short='Забони чинӣ бо тоҷикӣ: калимаҳои HSK, оҳангҳо, иероглифҳо ва бозиҳо.',
-  keywords='', promo='Нав: шаш имтиҳони пурраи озмоишии HSK! Ва HSK 1–6 пурра: 5334 калима.',
+  keywords='', promo='Нав: ҳамаи калимаҳои HSK 3.0, аз HSK 1 то HSK 7–9! 10 896 калима ва 12 имтиҳони озмоишӣ.',
   full='''Забони чиниро бо забони худат омӯз. Hanora ҳама чизро бо тоҷикӣ, русӣ ва англисӣ мефаҳмонад, як дарс қариб панҷ дақиқа аст.
 
 ОҲАНГҲОРО ДИДАН МУМКИН
 Дар барнома ҳар оҳанг ранг ва хати худро дорад. Шумо оҳанги калимаро мебинед, мешунавед ва дар бозии «Устоди оҳангҳо» машқ мекунед.
 
-HSK 1–6 ҚАДАМ БА ҚАДАМ
-• 5334 калима аз рӯи рӯйхати нави HSK 3.0
+АЗ HSK 1 ТО HSK 7–9 ҚАДАМ БА ҚАДАМ
+• 10 896 калима: тамоми рӯйхати нави HSK 3.0
 • Овози ҳар калима ва ҷумла, оҳиста ҳам
 • Тартиби хатҳо ва навиштан бо ангушт
 • 89 дарси грамматика бо хатоҳои маъмул ва шакли дуруст
