@@ -2,8 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../exam_look.dart';
 import '../exercises.dart';
-import '../fun.dart';
+import '../mock.dart';
 import '../state.dart';
 import '../theme.dart';
 import 'journey.dart';
@@ -13,46 +14,137 @@ class ExamStart extends StatelessWidget {
   const ExamStart({super.key});
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(app.t('hsk_test'))),
-        body: ListenableBuilder(
-          listenable: app,
-          builder: (context, _) => ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 28), children: [
-            const Center(child: Cub('read', size: 150)),
-            const SizedBox(height: 10),
-            Text(app.t('mock_title'), style: h1),
-            const SizedBox(height: 4),
-            Text(app.t('mock_short'), style: body),
-            const SizedBox(height: 14),
-            for (final l in app.content.levels)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 12),
-                child: Panel(
-                  onTap: () => push(context, MockIntro(level: l)),
-                  child: Row(children: [
-                    Expanded(child: Text('HSK $l', style: h1.copyWith(color: levelColor(l)))),
-                    Text(_best(l), style: h2),
-                    Icon(Icons.chevron_right_rounded, color: brand),
-                  ]),
-                ),
+  Widget build(BuildContext context) => PhoneBar(
+        child: Scaffold(
+          extendBodyBehindAppBar: true,
+          appBar: AppBar(backgroundColor: Colors.transparent, foregroundColor: Colors.white),
+          body: ListenableBuilder(
+            listenable: app,
+            builder: (context, _) => ListView(padding: EdgeInsets.zero, children: [
+              SizedBox(
+                height: 300,
+                child: Stack(fit: StackFit.expand, children: [
+                  ShadedPhoto('assets/photos/map_jingju.webp', fadeTo: ground),
+                  Positioned(
+                    left: 24,
+                    right: 24,
+                    bottom: 62,
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text('HSK 3.0', style: capital(Colors.white, size: 13)),
+                      const SizedBox(height: 4),
+                      Text(app.t('mock_title'), style: h1.copyWith(fontSize: 38, height: 1.1, color: Colors.white)),
+                    ]),
+                  ),
+                ]),
               ),
-            const SizedBox(height: 18),
-            Text(app.t('quick_title'), style: h1),
-            const SizedBox(height: 4),
-            Text(app.t('exam_about'), style: body),
-            const SizedBox(height: 14),
-            Wrap(spacing: 10, runSpacing: 10, children: [
-              for (final l in app.content.levels)
-                Pill('HSK $l', on: l == app.level, onTap: () => push(context, ExamScreen(level: l))),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 28),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  Text(app.t('mock_short'), style: body.copyWith(color: inkSoft)),
+                  const SizedBox(height: 20),
+                  FutureBuilder<List<Mock>>(
+                    future: Mock.load(),
+                    builder: (context, snap) => Column(children: [
+                      for (var i = 0; i < app.content.levels.length; i += 2)
+                        Padding(
+                          padding: const EdgeInsets.only(bottom: 12),
+                          child: Row(children: [
+                            for (final (n, l) in app.content.levels.skip(i).take(2).indexed) ...[
+                              if (n > 0) const SizedBox(width: 12),
+                              Expanded(child: _LevelCard(l, snap.data?.where((m) => m.level == l).firstOrNull)),
+                            ],
+                            if (i + 1 == app.content.levels.length) const Expanded(child: SizedBox()),
+                          ]),
+                        ),
+                    ]),
+                  ),
+                  const SizedBox(height: 24),
+                  Text(app.t('quick_title'), style: h1.copyWith(fontSize: 24)),
+                  const SizedBox(height: 6),
+                  Text(app.t('exam_about'), style: body.copyWith(color: inkSoft)),
+                  const SizedBox(height: 16),
+                  Flat(
+                    padding: EdgeInsets.zero,
+                    child: Row(children: [
+                      for (final l in app.content.levels)
+                        Expanded(
+                          child: Semantics(
+                            button: true,
+                            label: 'HSK $l',
+                            excludeSemantics: true,
+                            child: InkWell(
+                              onTap: () => push(context, ExamScreen(level: l)),
+                              child: Container(
+                                height: 62,
+                                alignment: Alignment.center,
+                                decoration: BoxDecoration(
+                                    border: l == app.content.levels.last ? null : Border(right: BorderSide(color: line))),
+                                child: Column(mainAxisSize: MainAxisSize.min, children: [
+                                  Text('HSK', style: capital(inkSoft, size: 9)),
+                                  Text('$l', style: h1.copyWith(fontSize: 22, color: levelColor(l))),
+                                ]),
+                              ),
+                            ),
+                          ),
+                        ),
+                    ]),
+                  ),
+                ]),
+              ),
             ]),
-          ]),
+          ),
         ),
       );
+}
 
-  /// The best result of the parts that are done, for example "154 / 200".
-  String _best(int level) {
+/// One exam as a photo with its number.
+class _LevelCard extends StatelessWidget {
+  const _LevelCard(this.level, this.mock);
+  final int level;
+  final Mock? mock;
+
+  @override
+  Widget build(BuildContext context) {
     final best = app.mockBest(level).values;
-    return best.isEmpty ? '' : '${best.fold(0, (a, b) => a + b)} / ${best.length * 100}';
+    final sum = best.fold(0, (a, b) => a + b), full = best.length * 100;
+    return Semantics(
+      button: true,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(20),
+        child: SizedBox(
+          height: 204,
+          child: Stack(fit: StackFit.expand, children: [
+            ShadedPhoto(examPhoto(level), top: .3, bottom: .88),
+            Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('HSK', style: capital(Colors.white, size: 13)),
+                Text('$level',
+                    style: const TextStyle(fontSize: 60, height: 1, fontWeight: FontWeight.w900, color: Colors.white)),
+                const Spacer(),
+                if (mock != null)
+                  Text('${mock!.count} ${app.t('mock_questions')} · ${mock!.minutes} ${app.t('min')}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: soft.copyWith(fontSize: 13, color: Colors.white)),
+                if (full > 0) ...[
+                  const SizedBox(height: 8),
+                  Row(children: [
+                    Expanded(child: Thread(sum / full, color: gold, back: Colors.white30)),
+                    const SizedBox(width: 8),
+                    Text('$sum / $full', style: capital(gold, size: 12).copyWith(letterSpacing: 0)),
+                  ]),
+                ],
+              ]),
+            ),
+            Material(
+              type: MaterialType.transparency,
+              child: InkWell(onTap: () => push(context, MockIntro(level: level))),
+            ),
+          ]),
+        ),
+      ),
+    );
   }
 }
 
@@ -123,11 +215,11 @@ class _ExamScreenState extends State<ExamScreen> {
 
   Widget _question() {
     final ex = qs[at];
-    final m = left ~/ 60, s = (left % 60).toString().padLeft(2, '0');
     return Scaffold(
       appBar: AppBar(
-        title: Text('${app.t(ex.listening ? 'listening' : 'reading')}  ${at + 1} / ${qs.length}'),
-        actions: [Padding(padding: const EdgeInsets.only(right: 16), child: Text('$m:$s', style: h2))],
+        title: Text('${app.t(ex.listening ? 'listening' : 'reading')}  ${at + 1} / ${qs.length}', style: h2),
+        actions: [Center(child: ExamClock(left))],
+        bottom: PreferredSize(preferredSize: const Size.fromHeight(3), child: Thread((at + 1) / qs.length)),
       ),
       body: ExView(ex, key: ValueKey(at), reveal: false, onAnswer: (ok) => setState(() => marks[at] = ok)),
       bottomNavigationBar: SafeArea(
@@ -136,8 +228,8 @@ class _ExamScreenState extends State<ExamScreen> {
           child: Row(children: [
             Expanded(
               child: marks.containsKey(at)
-                  ? BigButton(app.t('next'), onPressed: _forward)
-                  : QuietButton(app.t('skip'), onPressed: _forward),
+                  ? Solid(app.t('next'), onPressed: _forward)
+                  : Solid(app.t('skip'), quiet: true, onPressed: _forward),
             ),
           ]),
         ),
@@ -151,16 +243,13 @@ class _ExamScreenState extends State<ExamScreen> {
     return Scaffold(
       appBar: AppBar(title: Text('HSK ${widget.level}')),
       body: ListView(padding: const EdgeInsets.all(20), children: [
-        Center(child: Cub(passed ? 'joy' : 'read', size: 170)),
-        Text('${l + r} / 200', style: h1.copyWith(fontSize: 44, color: passed ? right : wrong), textAlign: TextAlign.center),
-        const SizedBox(height: 6),
+        Center(child: ScoreRing(l + r, 200)),
+        const SizedBox(height: 18),
         Text(app.t(passed ? 'exam_pass' : 'exam_fail'), style: body, textAlign: TextAlign.center),
         const SizedBox(height: 20),
-        Row(children: [
-          Expanded(child: _part('listening', l)),
-          const SizedBox(width: 12),
-          Expanded(child: _part('reading', r)),
-        ]),
+        Flat(child: PartScore(name: app.t('listening'), score: l)),
+        const SizedBox(height: 12),
+        Flat(child: PartScore(name: app.t('reading'), score: r)),
         const SizedBox(height: 24),
         Text(app.t('mistakes'), style: h2),
         const SizedBox(height: 8),
@@ -180,15 +269,8 @@ class _ExamScreenState extends State<ExamScreen> {
               ]),
             ),
         const SizedBox(height: 20),
-        BigButton(app.t('done'), onPressed: () => Navigator.of(context).pop()),
+        Solid(app.t('done'), onPressed: () => Navigator.of(context).pop()),
       ]),
     );
   }
-
-  Widget _part(String key, int score) => Panel(
-        child: Column(children: [
-          Text(app.t(key), style: soft),
-          Text('$score', style: h1),
-        ]),
-      );
 }

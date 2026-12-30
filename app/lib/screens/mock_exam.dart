@@ -2,16 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
-import '../fun.dart';
+import '../exam_look.dart';
 import '../mock.dart';
 import '../state.dart';
 import '../theme.dart';
 
-const _sectionIcons = {
-  'listen': Icons.headphones_rounded,
-  'read': Icons.menu_book_rounded,
-  'write': Icons.edit_rounded,
-};
 const _sectionNames = {'listen': 'listening', 'read': 'reading', 'write': 'writing_part'};
 String _letter(int i) => String.fromCharCode(65 + i);
 
@@ -21,52 +16,107 @@ class MockIntro extends StatelessWidget {
   final int level;
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text('HSK $level')),
-        body: FutureBuilder<List<Mock>>(
-          future: Mock.load(),
-          builder: (context, snap) {
-            if (!snap.hasData) return const Center(child: CircularProgressIndicator());
-            final mock = snap.data!.firstWhere((m) => m.level == level);
-            return ListenableBuilder(listenable: app, builder: (context, _) => _page(context, mock));
-          },
-        ),
+  Widget build(BuildContext context) => FutureBuilder<List<Mock>>(
+        future: Mock.load(),
+        builder: (context, snap) {
+          if (!snap.hasData) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+          final mock = snap.data!.firstWhere((m) => m.level == level);
+          return ListenableBuilder(listenable: app, builder: (context, _) => _page(context, mock));
+        },
       );
 
   Widget _page(BuildContext context, Mock mock) {
     final best = app.mockBest(level);
-    return ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 28), children: [
-      Text('${mock.count} ${app.t('mock_questions')} · ${mock.minutes} ${app.t('min')}', style: h2),
-      const SizedBox(height: 8),
-      Text(app.t('mock_about'), style: body),
-      const SizedBox(height: 18),
-      BigButton(app.t('mock_whole'),
-          icon: Icons.play_arrow_rounded, onPressed: () => push(context, MockExam(mock: mock, sections: mock.sections))),
-      const SizedBox(height: 24),
-      Text(app.t('mock_one_part'), style: h2),
-      const SizedBox(height: 10),
-      for (final s in mock.sections)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 12),
-          child: Panel(
-            onTap: () => push(context, MockExam(mock: mock, sections: [s])),
-            child: Row(children: [
-              Icon(_sectionIcons[s.kind], color: brand, size: 28),
-              const SizedBox(width: 14),
-              Expanded(
+    final sum = best.values.fold(0, (a, b) => a + b);
+    return PhoneBar(
+      child: Scaffold(
+        extendBodyBehindAppBar: true,
+        appBar: AppBar(backgroundColor: Colors.transparent, foregroundColor: Colors.white),
+        body: ListView(padding: EdgeInsets.zero, children: [
+          SizedBox(
+            height: 330,
+            child: Stack(fit: StackFit.expand, children: [
+              ShadedPhoto(examPhoto(level), fadeTo: ground),
+              Positioned(
+                left: 24,
+                right: 24,
+                bottom: 70,
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(app.t(_sectionNames[s.kind]!), style: h2),
-                  Text('${s.questions.length} ${app.t('mock_questions')} · ${s.minutes} ${app.t('min')}', style: soft),
+                  Text(app.t('mock_title').toUpperCase(), style: capital(Colors.white)),
+                  Text('HSK $level',
+                      style: const TextStyle(fontSize: 64, height: 1.1, fontWeight: FontWeight.w900, color: Colors.white)),
                 ]),
               ),
-              if (best[s.kind] != null)
-                Text('${best[s.kind]}', style: h2.copyWith(color: best[s.kind]! >= 60 ? right : inkSoft)),
-              Icon(Icons.chevron_right_rounded, color: brand),
             ]),
           ),
+          Transform.translate(
+            offset: const Offset(0, -44),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 24),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                Flat(
+                  padding: const EdgeInsets.symmetric(vertical: 18),
+                  child: IntrinsicHeight(
+                    child: Row(children: [
+                      _fact('${mock.count}', app.t('mock_questions')),
+                      VerticalDivider(width: 1, color: line),
+                      _fact('${mock.minutes}', app.t('min')),
+                      if (best.isNotEmpty) ...[
+                        VerticalDivider(width: 1, color: line),
+                        _fact('$sum', '/ ${best.length * 100}'),
+                      ],
+                    ]),
+                  ),
+                ),
+                const SizedBox(height: 20),
+                Text(app.t('mock_about'), style: body.copyWith(color: inkSoft)),
+                const SizedBox(height: 28),
+                Text(app.t('mock_one_part').toUpperCase(), style: capital(inkSoft)),
+                const SizedBox(height: 4),
+                for (final (i, s) in mock.sections.indexed)
+                  InkWell(
+                    onTap: () => push(context, MockExam(mock: mock, sections: [s])),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(vertical: 16),
+                      decoration: BoxDecoration(border: Border(bottom: BorderSide(color: line))),
+                      child: Row(children: [
+                        SizedBox(width: 38, child: Text('0${i + 1}', style: soft.copyWith(fontWeight: FontWeight.w700))),
+                        Expanded(
+                          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                            Text(app.t(_sectionNames[s.kind]!), style: h2),
+                            const SizedBox(height: 2),
+                            Text('${s.questions.length} ${app.t('mock_questions')} · ${s.minutes} ${app.t('min')}',
+                                style: soft),
+                          ]),
+                        ),
+                        if (best[s.kind] != null)
+                          Text('${best[s.kind]}', style: h2.copyWith(color: best[s.kind]! >= 60 ? right : accent)),
+                        const SizedBox(width: 6),
+                        Icon(Icons.chevron_right_rounded, color: inkSoft),
+                      ]),
+                    ),
+                  ),
+              ]),
+            ),
+          ),
+        ]),
+        bottomNavigationBar: SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(24, 8, 24, 12),
+            child: Solid(app.t('mock_whole'), onPressed: () => push(context, MockExam(mock: mock, sections: mock.sections))),
+          ),
         ),
-    ]);
+      ),
+    );
   }
+
+  Widget _fact(String number, String name) => Expanded(
+        child: Column(children: [
+          Text(number, style: h1.copyWith(height: 1.1)),
+          const SizedBox(height: 2),
+          Text(name, style: soft, textAlign: TextAlign.center),
+        ]),
+      );
 }
 
 /// The exam itself: a clock for every part, no hints, answers only at the end.
@@ -195,56 +245,73 @@ class _MockExamState extends State<MockExam> {
         );
 
   /// The page before each part.
-  Widget _door() => Scaffold(
-        appBar: AppBar(title: Text('HSK ${widget.mock.level}')),
-        body: ListView(padding: const EdgeInsets.all(24), children: [
-          const Center(child: Cub('read', size: 170)),
-          const SizedBox(height: 14),
-          Text(app.t(_sectionNames[section.kind]!), style: h1, textAlign: TextAlign.center),
-          const SizedBox(height: 6),
-          Text('${section.questions.length} ${app.t('mock_questions')} · ${section.minutes} ${app.t('min')}',
-              style: h2, textAlign: TextAlign.center),
-          const SizedBox(height: 14),
-          Text(
-              app.t(switch (section.kind) {
-                'listen' => widget.mock.times == 2 ? 'mock_listen_twice' : 'mock_listen_once',
-                'read' => 'mock_read_about',
-                _ => 'mock_write_about',
-              }),
-              style: body,
-              textAlign: TextAlign.center),
-          const SizedBox(height: 26),
-          BigButton(app.t('start'), onPressed: _start),
-        ]),
+  Widget _door() => PhoneBar(
+        child: Scaffold(
+          extendBodyBehindAppBar: true,
+          backgroundColor: Colors.black,
+          appBar: AppBar(
+              backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: Text('HSK ${widget.mock.level}')),
+          body: Stack(fit: StackFit.expand, children: [
+            ShadedPhoto(examPhoto(widget.mock.level), bottom: .94),
+            SafeArea(
+              child: LayoutBuilder(
+                builder: (context, box) => SingleChildScrollView(
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(minHeight: box.maxHeight),
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(24, 90, 24, 20),
+                      child: Column(
+                          mainAxisAlignment: MainAxisAlignment.end,
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            if (widget.sections.length > 1)
+                              Text('${part + 1} / ${widget.sections.length}', style: capital(Colors.white70, size: 14)),
+                            const SizedBox(height: 6),
+                            Text(app.t(_sectionNames[section.kind]!),
+                                style: h1.copyWith(fontSize: 42, color: Colors.white)),
+                            const SizedBox(height: 8),
+                            Text(
+                                '${section.questions.length} ${app.t('mock_questions')} · ${section.minutes} ${app.t('min')}',
+                                style: h2.copyWith(color: Colors.white)),
+                            const SizedBox(height: 14),
+                            Text(
+                                app.t(switch (section.kind) {
+                                  'listen' => widget.mock.times == 2 ? 'mock_listen_twice' : 'mock_listen_once',
+                                  'read' => 'mock_read_about',
+                                  _ => 'mock_write_about',
+                                }),
+                                style: body.copyWith(color: Colors.white.withValues(alpha: .85))),
+                            const SizedBox(height: 26),
+                            Solid(app.t('start'), onPhoto: true, onPressed: _start),
+                          ]),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ]),
+        ),
       );
 
   Widget _question() {
-    final m = left ~/ 60, s = (left % 60).clamp(0, 59).toString().padLeft(2, '0');
     final a = questions.first.number, b = questions.last.number;
     return Scaffold(
       appBar: AppBar(
-        title: Text(app.t(_sectionNames[section.kind]!)),
-        actions: [
-          Padding(
-            padding: const EdgeInsets.only(right: 16),
-            child: Text('$m:$s', style: h2.copyWith(color: left < 60 ? wrong : ink)),
-          ),
-        ],
+        title: Text(app.t(_sectionNames[section.kind]!), style: h2),
+        actions: [Center(child: ExamClock(left))],
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(3),
+          child: Thread((page + 1) / section.pages.length),
+        ),
       ),
       body: SafeArea(
-        child: ListView(key: ValueKey('$part-$page'), padding: const EdgeInsets.fromLTRB(20, 4, 20, 24), children: [
-          Bar((page + 1) / section.pages.length, height: 8),
-          const SizedBox(height: 14),
+        child: ListView(key: ValueKey('$part-$page'), padding: const EdgeInsets.fromLTRB(20, 18, 20, 24), children: [
           Text(app.t('rule_${questions.first.rule}'), style: soft),
           if (listening) ...[
-            const SizedBox(height: 14),
-            Row(children: [
-              Icon(_heard ? Icons.check_circle_rounded : Icons.volume_up_rounded, color: brand, size: 30),
-              const SizedBox(width: 12),
-              Expanded(child: Bar(_heard ? 1 : _last == 0 ? 0 : (_line + 1) / _last, height: 8)),
-            ]),
+            const SizedBox(height: 16),
+            SoundBars(share: _heard ? 1 : _last == 0 ? 0 : (_line + 1) / _last, playing: !_heard),
           ],
-          const SizedBox(height: 14),
+          const SizedBox(height: 18),
           MockPage(
             mock: widget.mock,
             questions: questions,
@@ -253,27 +320,28 @@ class _MockExamState extends State<MockExam> {
           ),
         ]),
       ),
-      bottomNavigationBar: SafeArea(
-        child: Padding(
-          padding: EdgeInsets.fromLTRB(20, 8, 20, 12 + MediaQuery.viewInsetsOf(context).bottom),
-          child: Row(children: [
-            if (!listening) ...[
-              IconButton(
-                  tooltip: app.t('back'),
-                  onPressed: page == 0 ? null : () => _go(page - 1),
-                  icon: const Icon(Icons.arrow_back_rounded)),
-              const SizedBox(width: 4),
-            ],
-            TextButton(
-              onPressed: listening ? null : _overview,
-              child: Text('${a == b ? a : '$a–$b'} / ${widget.mock.count}',
-                  style: h2.copyWith(color: listening ? inkSoft : brand)),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: BigButton(app.t(page + 1 < section.pages.length ? 'next' : 'mock_finish_part'), onPressed: _next),
-            ),
-          ]),
+      bottomNavigationBar: Container(
+        decoration: BoxDecoration(color: ground, border: Border(top: BorderSide(color: line))),
+        child: SafeArea(
+          child: Padding(
+            padding: EdgeInsets.fromLTRB(12, 10, 20, 10 + MediaQuery.viewInsetsOf(context).bottom),
+            child: Row(children: [
+              if (!listening)
+                IconButton(
+                    tooltip: app.t('back'),
+                    onPressed: page == 0 ? null : () => _go(page - 1),
+                    icon: const Icon(Icons.arrow_back_rounded)),
+              TextButton(
+                onPressed: listening ? null : _overview,
+                child: Text('${a == b ? a : '$a–$b'} / ${widget.mock.count}',
+                    style: h2.copyWith(fontSize: 17, color: listening ? inkSoft : brand)),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Solid(app.t(page + 1 < section.pages.length ? 'next' : 'mock_finish_part'), onPressed: _next),
+              ),
+            ]),
+          ),
         ),
       ),
     );
@@ -338,7 +406,7 @@ class MockPage extends StatelessWidget {
     final once = bank != null && (questions.length > 1 || shared != null);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       if (shared != null)
-        Panel(
+        Flat(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             for (final p in shared.words == null ? shared.text.split('\n') : [shared.text])
               Padding(padding: const EdgeInsets.only(bottom: 6), child: MockWords(MockText(p, shared.words), size: 20)),
@@ -373,7 +441,10 @@ class MockPage extends StatelessWidget {
 
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text('${q.number}.', style: h2.copyWith(color: brand)),
+        Padding(
+          padding: const EdgeInsets.only(top: 3),
+          child: Text('${q.number}', style: h2.copyWith(color: inkSoft)),
+        ),
         const SizedBox(width: 10),
         Expanded(
           child: q.prompt == null ? const SizedBox(height: 24) : MockWords(q.prompt!, size: q.free && q.length > 0 ? 19 : 22),
@@ -433,10 +504,12 @@ class MockPage extends StatelessWidget {
                 label: _letter(i),
                 child: GestureDetector(
                   onTap: reveal ? null : () => pick(i),
-                  child: Container(
+                  child: AnimatedContainer(
+                    duration: const Duration(milliseconds: 160),
                     padding: const EdgeInsets.all(4),
                     decoration: BoxDecoration(
-                        color: _edge(q, i), borderRadius: BorderRadius.circular(18)),
+                        border: Border.all(color: _edge(q, i) == line ? Colors.transparent : _edge(q, i), width: 2.5),
+                        borderRadius: BorderRadius.circular(18)),
                     child: Stack(fit: StackFit.expand, children: [
                       _Photo(o.picture),
                       Positioned(left: 6, top: 6, child: _Tag(_letter(i), face: _face(q, i), text: _ink(q, i))),
@@ -450,15 +523,19 @@ class MockPage extends StatelessWidget {
         for (final (i, o) in options.indexed)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
-            child: Press(
+            child: Flat(
               onTap: reveal ? null : () => pick(i),
+              on: _edge(q, i) != line,
               face: _face(q, i),
               edge: _edge(q, i),
-              border: _edge(q, i),
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
               child: Row(children: [
-                Text(_letter(i), style: h2.copyWith(color: _ink(q, i) == ink ? brand : _ink(q, i))),
-                const SizedBox(width: 12),
+                _Tag(_letter(i),
+                    round: true,
+                    face: _edge(q, i) == line ? Colors.transparent : _edge(q, i),
+                    text: _edge(q, i) == line ? inkSoft : ground,
+                    border: _edge(q, i)),
+                const SizedBox(width: 14),
                 Expanded(child: MockWords(o, size: 20)),
               ]),
             ),
@@ -494,12 +571,13 @@ class _Photo extends StatelessWidget {
 }
 
 class _Tag extends StatelessWidget {
-  const _Tag(this.label, {this.size = 28, this.face, this.text, this.border});
+  const _Tag(this.label, {this.size = 28, this.face, this.text, this.border, this.round = false});
   final String label;
   final double size;
   final Color? face;
   final Color? text;
   final Color? border;
+  final bool round;
   @override
   Widget build(BuildContext context) => Container(
         width: size,
@@ -507,7 +585,7 @@ class _Tag extends StatelessWidget {
         alignment: Alignment.center,
         decoration: BoxDecoration(
             color: face ?? brandPale,
-            borderRadius: BorderRadius.circular(size * .32),
+            borderRadius: BorderRadius.circular(size * (round ? .5 : .3)),
             border: border == null ? null : Border.all(color: border!, width: 1.5)),
         child: Text(label, style: TextStyle(fontSize: size * .52, height: 1.1, fontWeight: FontWeight.w700, color: text ?? brand)),
       );
@@ -569,9 +647,9 @@ class _AnswerState extends State<_Answer> {
         const SizedBox(height: 14),
         Text(app.t(q.free ? 'mock_example' : 'mock_right'), style: soft),
         const SizedBox(height: 4),
-        Panel(
-          color: rightPale,
-          border: right,
+        Flat(
+          face: rightPale,
+          edge: right,
           child: Text(q.write ?? q.model!, style: hanzi(q.write == null ? 19 : 34).copyWith(height: 1.45)),
         ),
         if (q.free) ...[
@@ -630,7 +708,9 @@ class _Numbers extends StatelessWidget {
                 height: 44,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
-                    color: face(q), borderRadius: BorderRadius.circular(12), border: Border.all(color: line, width: 1.5)),
+                    color: face(q),
+                    borderRadius: BorderRadius.circular(10),
+                    border: face(q) == surface ? Border.all(color: line) : null),
                 child: Text('${q.number}', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: text(q))),
               ),
             ),
@@ -653,28 +733,26 @@ class MockReport extends StatelessWidget {
     final passed = full > 0 && sum * 10 >= full * 6;
     final open = [for (final s in sections) ...s.questions.where((q) => answers.ok(q) != true)];
     return Scaffold(
-      appBar: AppBar(title: Text('HSK ${mock.level}')),
-      body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 28), children: [
-        Center(child: Cub(passed ? 'joy' : 'read', size: 150)),
+      appBar: AppBar(title: Text('HSK ${mock.level}', style: h2)),
+      body: ListView(padding: const EdgeInsets.fromLTRB(20, 12, 20, 28), children: [
         if (full > 0) ...[
-          Text('$sum / $full',
-              style: h1.copyWith(fontSize: 44, color: passed ? right : wrong), textAlign: TextAlign.center),
-          const SizedBox(height: 6),
+          Center(child: ScoreRing(sum, full)),
+          const SizedBox(height: 18),
           Text(app.t(passed ? 'mock_pass' : 'mock_fail'), style: body, textAlign: TextAlign.center),
+          const SizedBox(height: 26),
         ],
-        const SizedBox(height: 18),
         for (final (i, s) in sections.indexed) ...[
-          Panel(
+          Flat(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Row(children: [
-                Icon(_sectionIcons[s.kind], color: brand),
-                const SizedBox(width: 10),
-                Expanded(child: Text(app.t(_sectionNames[s.kind]!), style: h2)),
-                Text(scores[i] == null ? '—' : '${scores[i]}', style: h1),
-              ]),
-              Text('${app.t('mock_right_count')}: ${answers.right(s)} / ${answers.marked(s)}', style: soft),
-              if (s.questions.any((q) => q.free)) Text(app.t('mock_free'), style: soft),
-              const SizedBox(height: 12),
+              PartScore(
+                name: app.t(_sectionNames[s.kind]!),
+                score: scores[i],
+                note: [
+                  if (scores[i] != null) '${app.t('mock_right_count')}: ${answers.right(s)} / ${answers.marked(s)}',
+                  if (s.questions.any((q) => q.free)) app.t('mock_free'),
+                ].join('\n'),
+              ),
+              const SizedBox(height: 14),
               _Numbers(
                 questions: s.questions,
                 face: (q) => switch (answers.ok(q)) { true => rightPale, false => wrongPale, _ => noticePale },
@@ -686,12 +764,13 @@ class MockReport extends StatelessWidget {
           ),
           const SizedBox(height: 14),
         ],
+        const SizedBox(height: 6),
         if (open.isNotEmpty) ...[
-          BigButton(app.t('mock_mistakes'),
+          Solid(app.t('mock_mistakes'),
               onPressed: () => push(context, MockReview(mock: mock, answers: answers, questions: open, at: 0))),
           const SizedBox(height: 12),
         ],
-        QuietButton(app.t('done'), onPressed: () => Navigator.of(context).pop()),
+        Solid(app.t('done'), quiet: true, onPressed: () => Navigator.of(context).pop()),
       ]),
     );
   }
@@ -728,10 +807,10 @@ class _MockReviewState extends State<MockReview> {
     final shared = q.group == null ? const <MockLine>[] : widget.mock.groups[q.group!].audio;
     final heard = [...shared, ...q.audio];
     return Scaffold(
-      appBar: AppBar(title: Text('${at + 1} / ${widget.questions.length}')),
+      appBar: AppBar(title: Text('${at + 1} / ${widget.questions.length}', style: h2)),
       body: ListView(key: ValueKey(q.number), padding: const EdgeInsets.fromLTRB(20, 4, 20, 24), children: [
         if (heard.isNotEmpty) ...[
-          Panel(
+          Flat(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 Expanded(child: Text(app.t('mock_heard'), style: soft)),
@@ -758,12 +837,12 @@ class _MockReviewState extends State<MockReview> {
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
           child: Row(children: [
-            Expanded(child: QuietButton(app.t('back'), onPressed: at == 0 ? null : () => _go(at - 1))),
+            Expanded(child: Solid(app.t('back'), quiet: true, onPressed: at == 0 ? null : () => _go(at - 1))),
             const SizedBox(width: 12),
             Expanded(
               child: at + 1 < widget.questions.length
-                  ? BigButton(app.t('next'), onPressed: () => _go(at + 1))
-                  : BigButton(app.t('done'), onPressed: () => Navigator.of(context).pop()),
+                  ? Solid(app.t('next'), onPressed: () => _go(at + 1))
+                  : Solid(app.t('done'), onPressed: () => Navigator.of(context).pop()),
             ),
           ]),
         ),
