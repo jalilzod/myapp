@@ -14,7 +14,7 @@ P['index'] = {
  'en': ('Learn Chinese in your own language', '''Hanora teaches Chinese step by step, in English, Russian and Tajik. Lessons take five minutes.
 - 5,334 words of HSK 1–6 with sound, tones and stroke order
 - 89 grammar lessons with typical mistakes
-- Six full mock exams in the style of the new HSK 3.0, and games
+- Twelve full mock exams in the style of the new HSK 3.0, and games
 - China in 220 illustrated stories and guides, each also in easy Chinese'''),
  'ru': ('Китайский на твоём языке', '''Hanora учит китайскому шаг за шагом на русском, таджикском и английском. Урок занимает пять минут.
 - 5334 слова HSK 1–6 со звуком, тонами и порядком черт

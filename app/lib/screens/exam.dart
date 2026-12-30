@@ -51,7 +51,7 @@ class ExamStart extends StatelessWidget {
                           child: Row(children: [
                             for (final (n, l) in app.content.levels.skip(i).take(2).indexed) ...[
                               if (n > 0) const SizedBox(width: 12),
-                              Expanded(child: _LevelCard(l, snap.data?.where((m) => m.level == l).firstOrNull)),
+                              Expanded(child: _LevelCard(l, snap.data?.where((m) => m.level == l).toList() ?? const [])),
                             ],
                             if (i + 1 == app.content.levels.length) const Expanded(child: SizedBox()),
                           ]),
@@ -99,14 +99,17 @@ class ExamStart extends StatelessWidget {
 
 /// One exam as a photo with its number.
 class _LevelCard extends StatelessWidget {
-  const _LevelCard(this.level, this.mock);
+  const _LevelCard(this.level, this.mocks);
   final int level;
-  final Mock? mock;
+  final List<Mock> mocks;
+
+  double _share(Mock m) {
+    final best = app.mockBest(m.level, m.paper).values;
+    return best.isEmpty ? 0 : best.fold(0, (a, b) => a + b) / (100 * best.length);
+  }
 
   @override
   Widget build(BuildContext context) {
-    final best = app.mockBest(level).values;
-    final sum = best.fold(0, (a, b) => a + b), full = best.length * 100;
     return Semantics(
       button: true,
       child: ClipRRect(
@@ -122,19 +125,19 @@ class _LevelCard extends StatelessWidget {
                 Text('$level',
                     style: const TextStyle(fontSize: 60, height: 1, fontWeight: FontWeight.w900, color: Colors.white)),
                 const Spacer(),
-                if (mock != null)
-                  Text('${mock!.count} ${app.t('mock_questions')} · ${mock!.minutes} ${app.t('min')}',
+                if (mocks.isNotEmpty)
+                  Text('${mocks.first.count} ${app.t('mock_questions')} · ${mocks.first.minutes} ${app.t('min')}',
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: soft.copyWith(fontSize: 13, color: Colors.white)),
-                if (full > 0) ...[
-                  const SizedBox(height: 8),
-                  Row(children: [
-                    Expanded(child: Thread(sum / full, color: gold, back: Colors.white30)),
-                    const SizedBox(width: 8),
-                    Text('$sum / $full', style: capital(gold, size: 12).copyWith(letterSpacing: 0)),
-                  ]),
-                ],
+                const SizedBox(height: 8),
+                // One short line for each test. It fills with the best score.
+                Row(children: [
+                  for (final m in mocks) ...[
+                    if (m != mocks.first) const SizedBox(width: 6),
+                    Expanded(child: Thread(_share(m), height: 4, color: gold, back: Colors.white30)),
+                  ],
+                ]),
               ]),
             ),
             Material(

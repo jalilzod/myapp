@@ -1,4 +1,4 @@
-"""Turns content/exams/hsk1.txt … into app/assets/content/exams.json.
+"""Turns content/exams/hsk1.txt (test 1), hsk1_2.txt (test 2) … into app/assets/content/exams.json.
 
 python3 tools/build_exams.py          (after tools/build_content.py)
 
@@ -10,7 +10,7 @@ $ a|b|c             answers shared by the questions below, A, B, C …  ($$ = lo
 ~A text  ~Q text    heard in one question; Q = the question after it
 ? text  ★ text      what the question shows
 - right|wrong|…     the choices, the right one first (they are mixed here); @x = picture
-= C                 the right one of the shared answers (they are mixed too, except after $$)
+= C                 the right one of the shared answers (they are mixed too)
 : 走                a character to write     > text   an example for a free text
 """
 import json, random, re, sys
@@ -50,18 +50,22 @@ def pieces(text):
     return out
 
 
+def file(level, paper):
+    return ROOT / f'content/exams/hsk{level}{"" if paper == 1 else f"_{paper}"}.txt'
+
+
 def lines(text):
     """One recording for every sentence. The app plays them one after another."""
     return re.findall('[^。！？]+[。！？]*[”]?', text)
 
 
-def read(level):
-    path = ROOT / f'content/exams/hsk{level}.txt'
-    rnd = random.Random(level * 7)
-    ex = {'l': level, 'b': [], 'g': [], 's': []}
+def read(level, paper=1):
+    path = file(level, paper)
+    rnd = random.Random(level * 7 + 100 * (paper - 1))
+    ex = {'l': level, 'n': paper, 'b': [], 'g': [], 's': []}
     part, bank, group, cur, last = '', None, None, None, ''
     order = []
-    def die(why): sys.exit(f'hsk{level}.txt line {n}: {why}: {line}')
+    def die(why): sys.exit(f'{path.name} line {n}: {why}: {line}')
     def q():
         nonlocal cur
         if cur is None: cur = {'r': part}
@@ -80,7 +84,7 @@ def read(level):
         elif line[0] == '#': part = line[1:]; bank = group = None
         elif line[0] == '$':
             o = [x.strip() for x in line.lstrip('$').strip().split('|')]; order = list(range(len(o)))
-            if line[:2] != '$$': rnd.shuffle(order)  # so the answers don't follow the order in the file
+            rnd.shuffle(order)  # so the answers don't follow the order in the file
             ex['b'].append([show(o[i]) for i in order]); bank = len(ex['b']) - 1; group = None
         elif line[:2] == '%%': ex['g'].append({'t': show(line[2:].strip())}); group = len(ex['g']) - 1
         elif line[:2] == '~~':
@@ -143,11 +147,11 @@ def report(ex):
 
 
 if __name__ == '__main__':
-    exams = [read(l) for l in range(1, 7)]
+    exams = [read(l, p) for l in range(1, 7) for p in range(1, 10) if file(l, p).exists()]
     want = {1: (20, 20), 2: (25, 25, 10), 3: (30, 30, 10), 4: (32, 32, 6), 5: (35, 35, 2), 6: (40, 40, 2)}
     for e in exams:
         got = tuple(len(s['q']) for s in e['s'])
         if got != want[e['l']]: sys.exit(f'HSK {e["l"]}: {got} questions, the exam has {want[e["l"]]}')
         from collections import Counter
-        print(e['l'], got, dict(sorted(Counter(x['c'] for s in e['s'] for x in s['q'] if 'o' in x).items())), report(e))
+        print(e['l'], e['n'], got, dict(sorted(Counter(x['c'] for s in e['s'] for x in s['q'] if 'o' in x).items())), report(e))
     (ROOT / 'app/assets/content/exams.json').write_text(json.dumps(exams, ensure_ascii=False, separators=(',', ':')), 'utf8')

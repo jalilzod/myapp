@@ -13,8 +13,8 @@ import 'package:path_provider/path_provider.dart';
 /// The phone's own voice speaks only when something has no recording.
 class Voice {
   /// The sets of recordings and how many files each has: '' is 00.bin to 63.bin
-  /// (version 2.2), 'a' is a00.bin to a15.bin (version 2.3), 'b' the exams (2.4).
-  static const sets = {'': 64, 'a': 16, 'b': 8};
+  /// (version 2.2), 'a' is a00.bin to a15.bin (version 2.3), 'b' and 'c' the exams (2.4 and 2.5).
+  static const sets = {'': 64, 'a': 16, 'b': 8, 'c': 8};
 
   final FlutterTts _tts = FlutterTts();
   AudioPlayer? _player;

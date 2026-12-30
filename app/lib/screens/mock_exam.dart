@@ -11,22 +11,32 @@ const _sectionNames = {'listen': 'listening', 'read': 'reading', 'write': 'writi
 String _letter(int i) => String.fromCharCode(65 + i);
 
 /// The front page of one mock exam.
-class MockIntro extends StatelessWidget {
+class MockIntro extends StatefulWidget {
   const MockIntro({super.key, required this.level});
   final int level;
+  @override
+  State<MockIntro> createState() => _MockIntroState();
+}
+
+class _MockIntroState extends State<MockIntro> {
+  int get level => widget.level;
+  int? paper;
 
   @override
   Widget build(BuildContext context) => FutureBuilder<List<Mock>>(
         future: Mock.load(),
         builder: (context, snap) {
           if (!snap.hasData) return const Scaffold(body: Center(child: CircularProgressIndicator()));
-          final mock = snap.data!.firstWhere((m) => m.level == level);
-          return ListenableBuilder(listenable: app, builder: (context, _) => _page(context, mock));
+          final all = snap.data!.where((m) => m.level == level).toList();
+          // Opens with the first test that is not done yet.
+          paper ??= all.firstWhere((m) => app.mockBest(level, m.paper).isEmpty, orElse: () => all.first).paper;
+          final mock = all.firstWhere((m) => m.paper == paper);
+          return ListenableBuilder(listenable: app, builder: (context, _) => _page(context, mock, all));
         },
       );
 
-  Widget _page(BuildContext context, Mock mock) {
-    final best = app.mockBest(level);
+  Widget _page(BuildContext context, Mock mock, List<Mock> all) {
+    final best = app.mockBest(level, mock.paper);
     final sum = best.values.fold(0, (a, b) => a + b);
     return PhoneBar(
       child: Scaffold(
@@ -68,6 +78,31 @@ class MockIntro extends StatelessWidget {
                     ]),
                   ),
                 ),
+                if (all.length > 1) ...[
+                  const SizedBox(height: 14),
+                  Row(children: [
+                    for (final m in all) ...[
+                      if (m != all.first) const SizedBox(width: 10),
+                      Expanded(
+                        child: Flat(
+                          onTap: () => setState(() => paper = m.paper),
+                          on: m == mock,
+                          edge: m == mock ? ink : line,
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Row(children: [
+                            Text('${app.t('mock_test')} ${m.paper}', style: h2.copyWith(color: m == mock ? ink : inkSoft)),
+                            if (app.mockBest(level, m.paper).length == m.sections.length) ...[
+                              const SizedBox(width: 6),
+                              Icon(Icons.check_circle_rounded, size: 18, color: right),
+                            ],
+                          ])),
+                        ),
+                      ),
+                    ],
+                  ]),
+                ],
                 const SizedBox(height: 20),
                 Text(app.t('mock_about'), style: body.copyWith(color: inkSoft)),
                 const SizedBox(height: 28),
@@ -217,8 +252,8 @@ class _MockExamState extends State<MockExam> {
     FocusManager.instance.primaryFocus?.unfocus();
     final s = section, score = answers.score(s);
     if (score != null) {
-      unawaited(app.finish('test', 'mock${widget.mock.level}-${s.kind}', answers.right(s), answers.marked(s)));
-      unawaited(app.saveMock(widget.mock.level, {s.kind: score}));
+      unawaited(app.finish('test', 'mock${widget.mock.level}${widget.mock.paper == 1 ? '' : '.${widget.mock.paper}'}-${s.kind}', answers.right(s), answers.marked(s)));
+      unawaited(app.saveMock(widget.mock.level, widget.mock.paper, {s.kind: score}));
     }
     setState(() {
       running = false;
@@ -250,7 +285,7 @@ class _MockExamState extends State<MockExam> {
           extendBodyBehindAppBar: true,
           backgroundColor: Colors.black,
           appBar: AppBar(
-              backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: Text('HSK ${widget.mock.level}')),
+              backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: Text('HSK ${widget.mock.level} · ${app.t('mock_test')} ${widget.mock.paper}', style: h2.copyWith(color: Colors.white))),
           body: Stack(fit: StackFit.expand, children: [
             ShadedPhoto(examPhoto(widget.mock.level), bottom: .94),
             SafeArea(
@@ -733,7 +768,7 @@ class MockReport extends StatelessWidget {
     final passed = full > 0 && sum * 10 >= full * 6;
     final open = [for (final s in sections) ...s.questions.where((q) => answers.ok(q) != true)];
     return Scaffold(
-      appBar: AppBar(title: Text('HSK ${mock.level}', style: h2)),
+      appBar: AppBar(title: Text('HSK ${mock.level} · ${app.t('mock_test')} ${mock.paper}', style: h2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 12, 20, 28), children: [
         if (full > 0) ...[
           Center(child: ScoreRing(sum, full)),

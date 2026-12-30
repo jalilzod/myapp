@@ -6,6 +6,7 @@ import 'package:hanora/screens/mock_exam.dart';
 import 'package:hanora/state.dart';
 import 'package:hanora/theme.dart';
 import 'package:hanora/voice.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 /// Draws every page of every mock exam and checks that all of it can be heard.
 void main() {
@@ -56,6 +57,32 @@ void main() {
         await tester.pumpWidget(MaterialApp(
             theme: hanoraTheme(), home: MockReport(mock: mock, sections: mock.sections, answers: answers)));
         expect(tester.takeException(), isNull);
+      }
+    }
+  });
+
+  testWidgets('the front page of every exam opens both tests', (tester) async {
+    tester.view.physicalSize = const Size(640, 2400);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    SharedPreferences.setMockInitialValues({});
+    await tester.runAsync(() async {
+      try {
+        await app.init();
+      } catch (_) {} // no server in a test
+    });
+    for (final lang in ['en', 'ru', 'tg']) {
+      app.lang = lang;
+      for (var level = 1; level <= 6; level++) {
+        await tester.pumpWidget(const SizedBox());
+        await tester.pumpWidget(MaterialApp(theme: hanoraTheme(), home: MockIntro(level: level)));
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 200)));
+        await tester.pump(const Duration(seconds: 1));
+        for (final paper in [2, 1]) {
+          await tester.tap(find.text('${app.t('mock_test')} $paper'));
+          await tester.pump(const Duration(seconds: 1));
+          expect(tester.takeException(), isNull, reason: 'HSK $level $lang');
+        }
       }
     }
   });

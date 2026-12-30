@@ -5,7 +5,7 @@ T = {
   title='Hanora: Learn Chinese', subtitle='HSK words, tones and games',
   short='Learn Chinese in English, Russian or Tajik: HSK words, tones, games and tests.',
   keywords='chinese,mandarin,hsk,hanzi,pinyin,tones,vocabulary,grammar,characters,writing,dictionary,china',
-  promo='New: six full HSK mock exams! And HSK 1–6 complete: 5,334 words, 280 topics, 89 grammar lessons.',
+  promo='New: twelve full HSK mock exams! And HSK 1–6 complete: 5,334 words, 280 topics, 89 grammar lessons.',
   full='''Learn Chinese in your own language. Hanora explains everything in English, Russian and Tajik, in lessons of about five minutes.
 
 SEE THE TONES
@@ -27,7 +27,7 @@ PLAY AND COMPETE
 • Daily quests and badges with Xiao Shi, the lion cub
 
 GET READY FOR HSK
-Six full mock exams, HSK 1 to HSK 6, with the parts and times of the new HSK 3.0: listening with two voices, reading and writing. At the end you see your score, every right answer and the text of the recordings. Quick tests with new questions every time.
+Twelve full mock exams, two for each level from HSK 1 to HSK 6, with the parts and times of the new HSK 3.0: listening with two voices, reading and writing. At the end you see your score, every right answer and the text of the recordings. Quick tests with new questions every time.
 
 DISCOVER CHINA
 220 illustrated stories and guides: festivals, cities, old dynasties, modern success stories, chengyu, great people, technology.
@@ -44,7 +44,7 @@ Hanora is an independent app. It is not connected with the organisers of the HSK
   title='Hanora: китайский язык', subtitle='Слова HSK, тоны и игры',
   short='Китайский на русском и таджикском: слова HSK, тоны, иероглифы, игры и тесты.',
   keywords='китайский,hsk,иероглифы,пиньинь,тоны,слова,грамматика,словарь,путунхуа,учить,китай,прописи',
-  promo='Новое: шесть полных пробных экзаменов HSK! И весь HSK 1–6: 5334 слова, 280 тем, 89 уроков грамматики.',
+  promo='Новое: 12 полных пробных экзаменов HSK! И весь HSK 1–6: 5334 слова, 280 тем, 89 уроков грамматики.',
   full='''Учите китайский на своём языке. Hanora объясняет всё на русском, таджикском и английском, урок занимает около пяти минут.
 
 ТОНЫ МОЖНО УВИДЕТЬ
@@ -66,7 +66,7 @@ Hanora возвращает слово как раз перед тем, как �
 • Задания дня и награды вместе с львёнком Сяо Ши
 
 ПОДГОТОВКА К HSK
-Шесть полных пробных экзаменов от HSK 1 до HSK 6 с частями и временем нового HSK 3.0: аудирование на два голоса, чтение и письмо. В конце вы видите баллы, правильные ответы и текст записей. Быстрые тесты каждый раз с новыми вопросами.
+Двенадцать полных пробных экзаменов, по два на каждый уровень от HSK 1 до HSK 6, с частями и временем нового HSK 3.0: аудирование на два голоса, чтение и письмо. В конце вы видите баллы, правильные ответы и текст записей. Быстрые тесты каждый раз с новыми вопросами.
 
 ОТКРОЙТЕ КИТАЙ
 220 историй и гидов с картинками: праздники, города, древние династии, успехи современности, чэнъюй, великие люди, технологии.

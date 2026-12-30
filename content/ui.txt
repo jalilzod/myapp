@@ -314,8 +314,9 @@ author_send|Write an email|Написать письмо|Нома навишта
 author_copied|The email address is copied.|Адрес почты скопирован.|Суроғаи почта нусхабардорӣ шуд.
 back|Back|Назад|Ба қафо
 mock_title|Mock exams|Пробные экзамены|Имтиҳонҳои озмоишӣ
-mock_short|The whole exam with the same parts and the same time as the new HSK 3.0.|Полный экзамен: те же части и то же время, что в новом HSK 3.0.|Имтиҳони пурра бо ҳамон қисмҳо ва ҳамон вақти HSK 3.0-и нав.
+mock_short|Two whole exams for each level, with the same parts and the same time as the new HSK 3.0.|Два полных экзамена для каждого уровня: те же части и то же время, что в новом HSK 3.0.|Барои ҳар дараҷа ду имтиҳони пурра бо ҳамон қисмҳо ва ҳамон вақти HSK 3.0-и нав.
 quick_title|Quick test|Быстрый тест|Санҷиши зуд
+mock_test|Test|Тест|Санҷиш
 mock_questions|questions|вопр.|савол
 mock_about|The parts, the number of questions and the time follow the new HSK 3.0. All texts were written for Hanora. This is a practice test, not an official HSK paper. You see the answers at the end.|Части, число вопросов и время такие же, как в новом HSK 3.0. Все тексты написаны для Hanora. Это тренировочный тест, а не официальный вариант HSK. Ответы видны в конце.|Қисмҳо, шумораи саволҳо ва вақт мисли HSK 3.0-и нав аст. Ҳамаи матнҳо барои Hanora навишта шудаанд. Ин санҷиши машқӣ аст, на варианти расмии HSK. Ҷавобҳо дар охир намоён мешаванд.
 mock_whole|Start the whole exam|Начать весь экзамен|Сар кардани имтиҳони пурра

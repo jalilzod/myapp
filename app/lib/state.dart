@@ -573,12 +573,13 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   /// The best scores of a mock exam: listen, read, write -> 0 to 100.
-  Map<String, int> mockBest(int level) => _counts('mock_$level');
+  Map<String, int> mockBest(int level, [int paper = 1]) => _counts(_mockKey(level, paper));
+  String _mockKey(int level, int paper) => paper == 1 ? 'mock_$level' : 'mock_${level}_$paper';
 
-  Future<void> saveMock(int level, Map<String, int> scores) async {
-    final best = mockBest(level);
+  Future<void> saveMock(int level, int paper, Map<String, int> scores) async {
+    final best = mockBest(level, paper);
     scores.forEach((k, v) => best[k] = v > (best[k] ?? -1) ? v : best[k]!);
-    await _prefs.setString('mock_$level', jsonEncode(best));
+    await _prefs.setString(_mockKey(level, paper), jsonEncode(best));
     notifyListeners();
   }
 

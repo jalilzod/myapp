@@ -102,7 +102,7 @@ class Flat extends StatelessWidget {
           child: InkWell(
             onTap: onTap,
             // The thicker line of a chosen card must not move the text.
-            child: Padding(padding: padding - EdgeInsets.all(on ? 1 : 0), child: child),
+            child: Padding(padding: (padding - EdgeInsets.all(on ? 1 : 0)).clamp(EdgeInsets.zero, EdgeInsetsGeometry.infinity), child: child),
           ),
         ),
       );

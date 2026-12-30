@@ -90,6 +90,7 @@ class MockSection {
 class Mock {
   Mock(Map j)
       : level = j['l'],
+        paper = j['n'] ?? 1,
         banks = [for (final b in j['b'] as List) [for (final o in b as List) MockText.of(o)!]],
         groups = [for (final g in j['g'] as List) MockGroup(MockText.of(g['t']), MockLine.list(g['a']))] {
     var n = 0;
@@ -99,6 +100,7 @@ class Mock {
   }
 
   final int level;
+  final int paper; // test 1, test 2 …
   final List<List<MockText>> banks;
   final List<MockGroup> groups;
   final List<MockSection> sections = [];
