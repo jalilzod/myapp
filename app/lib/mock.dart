@@ -4,16 +4,18 @@ import 'package:flutter/services.dart';
 
 /// A text of an exam. HSK 1 and 2 also show pinyin: [word, pinyin, sign after, sign before].
 class MockText {
-  MockText(this.text, this.words);
+  MockText(this.text, this.words, [this.english]);
   final String text;
   final List<List<String>>? words;
+  final String? english; // only in the CSCA papers that come in two languages
   bool get isPicture => text.startsWith('@');
   String get picture => text.substring(1);
 
   static MockText? of(dynamic j) => j == null
       ? null
       : MockText(j['x'],
-          j['y'] == null ? null : [for (final t in j['y'] as List) [for (final s in t as List) '$s']]);
+          j['y'] == null ? null : [for (final t in j['y'] as List) [for (final s in t as List) '$s']],
+          j['e']);
 }
 
 /// One speaker: A is a woman, B a man, Q reads the question.
@@ -47,6 +49,7 @@ class MockQ {
         answer = j['c'],
         write = j['w'],
         model = j['m'],
+        solution = MockText.of(j['h']),
         length = j['n'] ?? 0,
         pictures = [for (final i in j['i'] as List? ?? const []) '$i'];
 
@@ -61,6 +64,7 @@ class MockQ {
   final int? answer; // the right one of the options or of the bank
   final String? write; // the character to write
   final String? model; // an example for a free text
+  final MockText? solution; // a short way to the answer
   final int length; // the shortest free text, in characters
   final List<String> pictures;
 
@@ -105,6 +109,10 @@ class Mock {
   final List<MockGroup> groups;
   final List<MockSection> sections = [];
 
+  /// 101 to 105 are the five papers of the CSCA, 1 to 6 the levels of the HSK.
+  bool get csca => level > 100;
+  bool get twoLanguages => csca && level <= 103;
+
   /// Easy levels hear everything twice.
   int get times => level <= 3 ? 2 : 1;
   int get minutes => sections.fold(0, (n, s) => n + s.minutes);
@@ -114,7 +122,8 @@ class Mock {
 
   static List<Mock>? _all;
   static Future<List<Mock>> load() async => _all ??= [
-        for (final e in jsonDecode(await rootBundle.loadString('assets/content/exams.json')) as List) Mock(e as Map)
+        for (final file in ['exams', 'csca'])
+          for (final e in jsonDecode(await rootBundle.loadString('assets/content/$file.json')) as List) Mock(e as Map)
       ];
 }
 

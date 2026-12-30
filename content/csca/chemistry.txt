@@ -1,0 +1,144 @@
+? 下列物质中，属于纯净物的是 // Which of these is a pure substance?
+- 蒸馏水 // distilled water|空气 // air|海水 // sea water|牛奶 // milk
+> 蒸馏水只含 H_{2}O // Distilled water contains only H_{2}O
+? 下列变化中，属于化学变化的是 // Which of these is a chemical change?
+- 铁生锈 // iron rusting|冰融化 // ice melting|水沸腾 // water boiling|玻璃破碎 // glass breaking
+> 生成了新物质 // A new substance forms
+? 硫酸的化学式是 // The formula of sulfuric acid is
+- H_{2}SO_{4}|H_{2}SO_{3}|HNO_{3}|HCl
+> H_{2}SO_{4}: S = +6
+? 下列物质中，属于碱的是 // Which of these is a base?
+- NaOH|NaCl|HCl|CO_{2}
+> NaOH → Na^{+} + OH^{−}
+? 水的摩尔质量是（H = 1，O = 16） // The molar mass of water is (H = 1, O = 16)
+- 18 g/mol|17 g/mol|10 g/mol|34 g/mol
+> 2 × 1 + 16 = 18
+? 标准状况下，44.8 L 氧气的物质的量是 // At standard conditions (0 °C, 101 kPa, 22.4 L/mol), 44.8 L of oxygen is
+- 2 mol|1 mol|0.5 mol|4 mol
+> n = 44.8/22.4
+? 9 g 水中含有的水分子数约为（H = 1，O = 16） // The number of molecules in 9 g of water is about (H = 1, O = 16)
+- 3.01 × 10^{23}|6.02 × 10^{23}|9.03 × 10^{23}|1.20 × 10^{24}
+> n = 9/18 = 0.5 mol
+? 将 4 g NaOH（40 g/mol）配成 500 mL 溶液，物质的量浓度是 // 4 g of NaOH (40 g/mol) is made into 500 mL of solution. The concentration is
+- 0.2 mol/L|0.1 mol/L|0.02 mol/L|0.8 mol/L
+> n = 0.1 mol, c = 0.1/0.5
+? 将 20 g 食盐溶于 80 g 水中，溶液的质量分数是 // 20 g of salt dissolves in 80 g of water. The mass fraction of the solution is
+- 20%|25%|16%|80%
+> 20/(20 + 80)
+? 将 100 mL 2 mol/L 的盐酸加水稀释到 400 mL，新溶液的浓度是 // 100 mL of 2 mol/L hydrochloric acid is diluted to 400 mL. The new concentration is
+- 0.5 mol/L|0.4 mol/L|1 mol/L|8 mol/L
+> c_{1}V_{1} = c_{2}V_{2}, 0.2/0.4
+? 0.01 mol/L 盐酸的 pH 是 // The pH of 0.01 mol/L hydrochloric acid is
+- 2|1|12|0.01
+> pH = −lg 10^{−2} = 2
+? 25 °C 时，pH = 12 的溶液中 c(OH^{−}) 是 // At 25 °C, a solution has pH = 12. Its c(OH^{−}) is
+- 10^{−2} mol/L|10^{−12} mol/L|10^{−7} mol/L|10^{2} mol/L
+> 10^{−14}/10^{−12}
+? 2H_{2} + O_{2} → 2H_{2}O，4 g H_{2} 完全燃烧需要 O_{2} 的质量是（H = 1，O = 16） // 2H_{2} + O_{2} → 2H_{2}O. The mass of O_{2} needed to burn 4 g of H_{2} is (H = 1, O = 16)
+- 32 g|16 g|8 g|64 g
+> 2 mol H_{2} → 1 mol O_{2} = 32 g
+? 配平 aAl + bO_{2} → cAl_{2}O_{3}，最简整数 a, b, c 是 // Balance aAl + bO_{2} → cAl_{2}O_{3}. The simplest whole numbers a, b, c are
+- 4, 3, 2|2, 3, 1|4, 2, 3|2, 3, 2
+> 4Al + 3O_{2} → 2Al_{2}O_{3}
+? 65 g 锌（65 g/mol）与足量稀硫酸反应，标准状况下生成 H_{2} 的体积是 // 65 g of zinc (65 g/mol) reacts with enough dilute sulfuric acid. At standard conditions (0 °C, 101 kPa) the volume of H_{2} is
+- 22.4 L|11.2 L|44.8 L|5.6 L
+> Zn + H_{2}SO_{4} → ZnSO_{4} + H_{2}, 1 mol
+? 钠与水反应生成的气体是 // The gas formed when sodium reacts with water is
+- H_{2}|O_{2}|CO_{2}|Cl_{2}
+> 2Na + 2H_{2}O → 2NaOH + H_{2}
+? 能使澄清石灰水变浑浊的气体是 // Which gas turns clear limewater cloudy?
+- CO_{2}|O_{2}|N_{2}|H_{2}
+> CO_{2} + Ca(OH)_{2} → CaCO_{3} + H_{2}O
+? 既能与盐酸反应，又能与 NaOH 溶液反应的是 // Which reacts with both hydrochloric acid and NaOH solution?
+- Al_{2}O_{3}|CuO|Fe_{2}O_{3}|MgO
+> 两性氧化物 // An amphoteric oxide
+? 下列金属中，活动性最强的是 // Which of these metals is the most reactive?
+- K|Fe|Cu|Ag
+> K > Fe > Cu > Ag
+? 将铁钉放入 CuSO_{4} 溶液中，铁钉表面会出现 // An iron nail is put into CuSO_{4} solution. What appears on its surface?
+- 红色的铜 // red copper|白色的银 // white silver|黑色的碳 // black carbon|黄色的硫 // yellow sulfur
+> Fe + CuSO_{4} → FeSO_{4} + Cu
+? 在反应 CuO + H_{2} → Cu + H_{2}O 中，氧化剂是 // In CuO + H_{2} → Cu + H_{2}O, the oxidizing agent is
+- CuO|H_{2}|Cu|H_{2}O
+> Cu: +2 → 0
+? KMnO_{4} 中锰的化合价（氧化数）是 // The oxidation number of manganese in KMnO_{4} is
+- +7|+4|+6|+2
+> 1 + x − 8 = 0
+? 盐酸与 NaOH 溶液反应的离子方程式是 // The ionic equation for hydrochloric acid and NaOH solution is
+- H^{+} + OH^{−} → H_{2}O|Na^{+} + Cl^{−} → NaCl|H^{+} + Cl^{−} → HCl|Na^{+} + OH^{−} → NaOH
+> 中和反应 // Neutralization
+? 在水溶液中能大量共存的一组离子是 // Which group of ions can stay together in one water solution?
+- Na^{+}, K^{+}, Cl^{−}, NO_{3}^{−}|Ag^{+}, Na^{+}, Cl^{−}, NO_{3}^{−}|Ba^{2+}, K^{+}, SO_{4}^{2−}, Cl^{−}|H^{+}, Na^{+}, OH^{−}, Cl^{−}
+> AgCl↓, BaSO_{4}↓, H_{2}O
+? 甲烷的分子式是 // The molecular formula of methane is
+- CH_{4}|C_{2}H_{4}|C_{2}H_{6}|C_{6}H_{6}
+> C + 4H
+? 能使溴水褪色的是 // Which of these takes away the color of bromine water?
+- 乙烯 // ethene|甲烷 // methane|乙烷 // ethane|丙烷 // propane
+> C_{2}H_{4} + Br_{2} → C_{2}H_{4}Br_{2}
+? 乙醇（酒精）中的官能团是 // The functional group in ethanol is
+- −OH|−COOH|−CHO|−NH_{2}
+> CH_{3}CH_{2}OH
+? 乙酸与乙醇在浓硫酸和加热的条件下反应，生成的有机物是 // Ethanoic acid and ethanol are heated with concentrated sulfuric acid. The organic product is
+- 乙酸乙酯 // ethyl ethanoate|乙醛 // ethanal|葡萄糖 // glucose|甲烷 // methane
+> 酯化反应 // Esterification
+? 互为同分异构体的一组物质是 // Which pair are isomers of each other?
+- CH_{3}CH_{2}OH, CH_{3}OCH_{3}|O_{2}, O_{3}|CH_{4}, C_{2}H_{6}|H_{2}O, H_{2}O_{2}
+> C_{2}H_{6}O, 结构不同 // C_{2}H_{6}O, different structures
+? 某原子有 11 个质子和 12 个中子，它的质量数是 // An atom has 11 protons and 12 neutrons. Its mass number is
+- 23|11|12|1
+> 11 + 12
+? _{17}Cl 原子的最外层电子数是 // The number of outer electrons in an atom of _{17}Cl is
+- 7|8|2|17
+> 2, 8, 7
+? 同位素具有相同的 // Isotopes of an element have the same number of
+- 质子数 // protons|中子数 // neutrons|核子数（质量数） // nucleons (mass number)|质子数与中子数之和 // protons plus neutrons
+> 质子数相同，中子数不同 // Same protons, different neutrons
+? 第三周期元素从 Na 到 Cl，原子半径 // From Na to Cl in period 3, the atomic radius
+- 逐渐减小 // gets smaller|逐渐增大 // gets larger|不变 // stays the same|先增大后减小 // gets larger, then smaller
+> 核电荷数增大 // The nuclear charge grows
+? 下列元素中，非金属性最强的是 // Which of these elements is the most non-metallic?
+- F|Cl|O|N
+> F > O, F > Cl
+? 含有离子键的物质是 // Which substance contains ionic bonds?
+- NaCl|H_{2}O|CO_{2}|CH_{4}
+> Na^{+}, Cl^{−}
+? 下列分子中，属于非极性分子的是 // Which of these molecules is non-polar?
+- CO_{2}|H_{2}O|NH_{3}|HCl
+> O=C=O, 直线形 // O=C=O, a straight line
+? 下列晶体中，熔点最高的是 // Which of these solids has the highest melting point?
+- 金刚石 // diamond|冰 // ice|干冰 // dry ice|食盐 // table salt
+> 共价晶体 // A covalent network solid
+? 其他条件不变时，能加快化学反应速率的是 // With other conditions the same, which makes a reaction faster?
+- 升高温度 // raising the temperature|降低温度 // lowering the temperature|减小反应物浓度 // lowering the concentration of reactants|减小固体的表面积 // making the surface of the solid smaller
+> 有效碰撞增多 // More successful collisions
+? N_{2} + 3H_{2} ⇌ 2NH_{3} 达到平衡后，增大压强，平衡 // N_{2} + 3H_{2} ⇌ 2NH_{3} is at equilibrium. When the pressure rises, the equilibrium
+- 向右移动 // moves to the right|向左移动 // moves to the left|不移动 // does not move|先向左后向右移动 // moves left, then right
+> 4 mol → 2 mol
+? 催化剂能加快反应速率，是因为它 // A catalyst makes a reaction faster because it
+- 降低活化能 // lowers the activation energy|提高反应物的能量 // raises the energy of the reactants|增大平衡常数 // raises the equilibrium constant|升高温度 // raises the temperature
+> E_{a}↓, ΔH 不变 // E_{a}↓, ΔH stays the same
+? 下列物质中，属于弱电解质的是 // Which of these is a weak electrolyte?
+- CH_{3}COOH|HCl|NaOH|NaCl
+> CH_{3}COOH ⇌ CH_{3}COO^{−} + H^{+}
+? 下列盐的水溶液呈碱性的是 // Which salt gives a basic solution in water?
+- Na_{2}CO_{3}|NaCl|NH_{4}Cl|KNO_{3}
+> CO_{3}^{2−} + H_{2}O ⇌ HCO_{3}^{−} + OH^{−}
+? 在铜锌原电池（稀硫酸作电解液）中，负极是 // In a copper–zinc cell with dilute sulfuric acid, the negative electrode is
+- 锌 // zinc|铜 // copper|硫酸 // sulfuric acid|导线 // the wire
+> Zn − 2e^{−} → Zn^{2+}
+? 稀释浓硫酸的正确方法是 // The correct way to dilute concentrated sulfuric acid is to
+- 把浓硫酸慢慢倒入水中并搅拌 // add the acid slowly to water while stirring|把水倒入浓硫酸中 // pour water into the acid|把两者同时快速混合 // mix both quickly at the same time|先加热浓硫酸再加水 // heat the acid, then add water
+> 稀释时放出大量热 // Dilution gives out a lot of heat
+? 实验室中，最适合用排水法收集的气体是 // In the lab, which gas is best collected over water?
+- O_{2}|NH_{3}|HCl|NO_{2}
+> O_{2} 不易溶于水 // O_{2} hardly dissolves in water
+? 分离水和食用油应使用 // To separate water and cooking oil, use a
+- 分液漏斗 // separating funnel|滤纸 // filter paper|蒸发皿 // evaporating dish|温度计 // thermometer
+> 两种液体互不相溶 // The two liquids do not mix
+? 从食盐水中得到食盐晶体的方法是 // Salt crystals are obtained from salt water by
+- 蒸发 // evaporation|过滤 // filtration|分液 // using a separating funnel|萃取 // extraction
+> H_{2}O↑, NaCl
+? 工业合成氨的原料气是 // The gases used to make ammonia in industry are
+- N_{2}, H_{2}|N_{2}, O_{2}|NO, H_{2}|O_{2}, H_{2}
+> N_{2} + 3H_{2} ⇌ 2NH_{3}

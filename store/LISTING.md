@@ -28,13 +28,13 @@ Learn Chinese in English, Russian or Tajik: HSK words, tones, games and tests.
 chinese,mandarin,hsk,hanzi,pinyin,tones,vocabulary,grammar,characters,writing,dictionary,china
 ```
 
-**Promotional text (App Store)** (95/170)
+**Promotional text (App Store)** (123/170)
 
 ```
-New: the whole HSK 3.0 word list, HSK 1 to HSK 7–9! 10,896 words, 544 topics and 12 mock exams.
+New: 5 CSCA practice exams for studying in China! Plus the whole HSK 3.0 word list with 10,896 words and 12 HSK mock exams.
 ```
 
-**Full description (both stores)** (1976/4000)
+**Full description (both stores)** (2266/4000)
 
 ```
 Learn Chinese in your own language. Hanora explains everything in English, Russian and Tajik, in lessons of about five minutes.
@@ -60,6 +60,9 @@ PLAY AND COMPETE
 GET READY FOR HSK
 Twelve full mock exams, two for each level from HSK 1 to HSK 6, with the parts and times of the new HSK 3.0: listening with two voices, reading and writing. At the end you see your score, every right answer and the text of the recordings. Quick tests with new questions every time.
 
+CSCA PRACTICE FOR UNIVERSITY
+Five practice exams with the number of questions and the time of the CSCA: mathematics, physics, chemistry, Chinese for humanities and Chinese for science. Maths, physics and chemistry in Chinese and English, with a short solution for every question.
+
 DISCOVER CHINA
 220 illustrated stories and guides: festivals, cities, old dynasties, modern success stories, chengyu, great people, technology.
 20 universities and a guide to studying in China. Chinese for real life: market, factory, taxi, hospital, bank, airport.
@@ -70,7 +73,7 @@ No ads. No chat.
 
 Two natural voices, made with AI, read every word, sentence and story. They work without internet.
 
-Hanora is an independent app. It is not connected with the organisers of the HSK exam.
+Hanora is an independent app. It is not connected with the organisers of the HSK or CSCA exams.
 ```
 
 ## Русский
@@ -99,13 +102,13 @@ Hanora: китайский язык
 китайский,hsk,иероглифы,пиньинь,тоны,слова,грамматика,словарь,путунхуа,учить,китай,прописи
 ```
 
-**Promotional text (App Store)** (99/170)
+**Promotional text (App Store)** (117/170)
 
 ```
-Новое: весь список слов HSK 3.0, от HSK 1 до HSK 7–9! 10 896 слов, 544 темы и 12 пробных экзаменов.
+Новое: 5 пробных экзаменов CSCA для учёбы в Китае! А ещё весь список HSK 3.0: 10 896 слов и 12 пробных экзаменов HSK.
 ```
 
-**Full description (both stores)** (1937/4000)
+**Full description (both stores)** (2225/4000)
 
 ```
 Учите китайский на своём языке. Hanora объясняет всё на русском, таджикском и английском, урок занимает около пяти минут.
@@ -131,6 +134,9 @@ Hanora возвращает слово как раз перед тем, как �
 ПОДГОТОВКА К HSK
 Двенадцать полных пробных экзаменов, по два на каждый уровень от HSK 1 до HSK 6, с частями и временем нового HSK 3.0: аудирование на два голоса, чтение и письмо. В конце вы видите баллы, правильные ответы и текст записей. Быстрые тесты каждый раз с новыми вопросами.
 
+ПОДГОТОВКА К CSCA ДЛЯ ВУЗОВ
+Пять тренировочных экзаменов, где столько же вопросов и времени, как в CSCA: математика, физика, химия, китайский для гуманитариев и китайский для точных наук. Математика, физика и химия на китайском и английском, с коротким решением каждого вопроса.
+
 ОТКРОЙТЕ КИТАЙ
 220 историй и гидов с картинками: праздники, города, древние династии, успехи современности, чэнъюй, великие люди, технологии.
 20 университетов и гид по учёбе в Китае. Китайский для жизни: рынок, фабрика, такси, больница, банк, аэропорт.
@@ -141,7 +147,7 @@ Hanora возвращает слово как раз перед тем, как �
 
 Два естественных голоса, созданных с помощью ИИ, читают каждое слово, предложение и историю. Они работают без интернета.
 
-Hanora — независимое приложение. Оно не связано с организаторами экзамена HSK.
+Hanora — независимое приложение. Оно не связано с организаторами экзаменов HSK и CSCA.
 ```
 
 ## Тоҷикӣ (for your website and social media)
@@ -164,13 +170,13 @@ Hanora: забони чинӣ
 Забони чинӣ бо тоҷикӣ: калимаҳои HSK, оҳангҳо, иероглифҳо ва бозиҳо.
 ```
 
-**Promotional text (App Store)** (88/170)
+**Promotional text (App Store)** (111/170)
 
 ```
-Нав: ҳамаи калимаҳои HSK 3.0, аз HSK 1 то HSK 7–9! 10 896 калима ва 12 имтиҳони озмоишӣ.
+Нав: 5 имтиҳони озмоишии CSCA барои таҳсил дар Чин! Инчунин 10 896 калимаи HSK 3.0 ва 12 имтиҳони озмоишии HSK.
 ```
 
-**Full description (both stores)** (963/4000)
+**Full description (both stores)** (973/4000)
 
 ```
 Забони чиниро бо забони худат омӯз. Hanora ҳама чизро бо тоҷикӣ, русӣ ва англисӣ мефаҳмонад, як дарс қариб панҷ дақиқа аст.
@@ -196,5 +202,5 @@ Hanora: забони чинӣ
 БЕХАТАР
 Бе реклама. Бе чат.
 
-Hanora барномаи мустақил аст ва бо ташкилкунандагони имтиҳони HSK алоқа надорад.
+Hanora барномаи мустақил аст ва бо ташкилкунандагони имтиҳонҳои HSK ва CSCA алоқа надорад.
 ```

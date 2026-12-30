@@ -368,3 +368,23 @@ rule_write_sentence|Write one sentence about the picture with the given word.|Н
 rule_write_essay|Write a short text about the topic.|Напишите небольшой текст на тему.|Дар бораи мавзӯъ матни кӯтоҳ нависед.
 rule_write_story|Tell the story of the four pictures.|Расскажите историю по четырём картинкам.|Аз рӯи чор расм ҳикоя нависед.
 rule_write_notice|Write the notice that is asked for.|Напишите нужное объявление.|Эълони хостаро нависед.
+
+csca_title|CSCA practice exams|Пробные экзамены CSCA|Имтиҳонҳои озмоишии CSCA
+csca_short|For studying at a university in China: five subjects, with the same number of questions and the same time as the CSCA.|Для поступления в вузы Китая: пять предметов, столько же вопросов и времени, сколько в CSCA.|Барои дохил шудан ба донишгоҳҳои Чин: панҷ фан, бо ҳамон шумораи саволҳо ва ҳамон вақт, ки дар CSCA аст.
+csca_about|The number of questions and the time follow the CSCA. All questions were written for Hanora. This is a practice test, not an official paper. Your university tells you which subjects you need. You see the answers at the end.|Число вопросов и время как в CSCA. Все вопросы написаны для Hanora. Это тренировочный тест, а не официальный вариант. Какие предметы нужны, скажет ваш университет. Ответы вы увидите в конце.|Шумораи саволҳо ва вақт мисли CSCA аст. Ҳамаи саволҳо барои Hanora навишта шудаанд. Ин санҷиши машқӣ аст, на варианти расмӣ. Кадом фанҳо лозиманд, донишгоҳатон мегӯяд. Ҷавобҳоро дар охир мебинед.
+csca_both|You can switch between Chinese and English at the top of the page.|Вверху страницы можно переключать китайский и английский.|Дар болои саҳифа забони чинӣ ва англисиро иваз кардан мумкин аст.
+csca_only_zh|This paper is only in Chinese, like the real one.|Этот экзамен только на китайском, как и настоящий.|Ин имтиҳон танҳо бо чинӣ аст, мисли имтиҳони ҳақиқӣ.
+csca_start|Start the exam|Начать экзамен|Сар кардани имтиҳон
+csca_solution|How to get there|Как решить|Роҳи ҳал
+csca_101|Mathematics|Математика|Математика
+csca_102|Physics|Физика|Физика
+csca_103|Chemistry|Химия|Химия
+csca_104|Chinese for humanities|Китайский для гуманитариев|Чинӣ барои фанҳои гуманитарӣ
+csca_105|Chinese for science|Китайский для точных наук|Чинӣ барои фанҳои дақиқ
+rule_csca_choice|Choose the right answer. Try it without a calculator.|Выберите правильный ответ. Попробуйте без калькулятора.|Ҷавоби дурустро интихоб кунед. Бе калкулятор кӯшиш кунед.
+rule_csca_char|Look at the characters: how are they read and written?|Посмотрите на иероглифы: как они читаются и пишутся?|Ба иероглифҳо нигоҳ кунед: чӣ хел хонда ва навишта мешаванд?
+rule_csca_fill|Choose the word for the gap. Each word of the group is used once.|Выберите слово для пропуска. Каждое слово группы используется один раз.|Калимаро барои ҷойи холӣ интихоб кунед. Ҳар калимаи гурӯҳ як бор истифода мешавад.
+rule_csca_syn|Find the word with the closest or the opposite meaning.|Найдите слово, близкое или противоположное по значению.|Калимаи наздиктарин ё муқобилро аз рӯи маъно ёбед.
+rule_csca_context|Read the text and choose the right word for every gap.|Прочитайте текст и выберите слово для каждого пропуска.|Матнро хонед ва барои ҳар ҷойи холӣ калимаи дурустро интихоб кунед.
+rule_csca_sentence|Choose the part that makes a correct sentence.|Выберите вариант, с которым предложение будет правильным.|Қисмеро интихоб кунед, ки бо он ҷумла дуруст мешавад.
+rule_csca_read|Read the text and answer the questions.|Прочитайте текст и ответьте на вопросы.|Матнро хонед ва ба саволҳо ҷавоб диҳед.

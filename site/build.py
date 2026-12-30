@@ -14,17 +14,17 @@ P['index'] = {
  'en': ('Learn Chinese in your own language', '''Hanora teaches Chinese step by step, in English, Russian and Tajik. Lessons take five minutes.
 - 10,896 words, HSK 1 to HSK 7–9, with sound, tones and stroke order
 - 89 grammar lessons with typical mistakes
-- Twelve full mock exams in the style of the new HSK 3.0, and games
+- Twelve full mock exams in the style of the new HSK 3.0, five CSCA practice exams, and games
 - China in 220 illustrated stories and guides, each also in easy Chinese'''),
  'ru': ('Китайский на твоём языке', '''Hanora учит китайскому шаг за шагом на русском, таджикском и английском. Урок занимает пять минут.
 - 10 896 слов, от HSK 1 до HSK 7–9, со звуком, тонами и порядком черт
 - 89 уроков грамматики с типичными ошибками
-- Шесть полных пробных экзаменов в стиле нового HSK 3.0 и игры
+- Двенадцать полных пробных экзаменов в стиле нового HSK 3.0, пять пробных экзаменов CSCA и игры
 - Китай в 220 историях и гидах с картинками, каждая и на простом китайском'''),
  'tg': ('Забони чиниро бо забони худат омӯз', '''Hanora забони чиниро қадам ба қадам бо тоҷикӣ, русӣ ва англисӣ меомӯзонад. Як дарс панҷ дақиқа аст.
 - 10 896 калима, аз HSK 1 то HSK 7–9, бо овоз, оҳанг ва тартиби хатҳо
 - 89 дарси грамматика бо хатоҳои маъмул
-- Шаш имтиҳони пурраи озмоишӣ ба тарзи HSK 3.0-и нав ва бозиҳо
+- Дувоздаҳ имтиҳони пурраи озмоишӣ ба тарзи HSK 3.0-и нав, панҷ имтиҳони озмоишии CSCA ва бозиҳо
 - Чин дар 220 ҳикоя ва роҳнамои расмдор, ҳар кадом бо чинии содда ҳам''')}
 P['privacy'] = {
  'en': ('Privacy policy', f'''Hanora is run by {OWNER}. Contact: {EMAIL}. Last change: {DATE}.

@@ -60,6 +60,18 @@ class ExamStart extends StatelessWidget {
                     ]),
                   ),
                   const SizedBox(height: 24),
+                  Text(app.t('csca_title'), style: h1.copyWith(fontSize: 24)),
+                  const SizedBox(height: 6),
+                  Text(app.t('csca_short'), style: body.copyWith(color: inkSoft)),
+                  const SizedBox(height: 16),
+                  FutureBuilder<List<Mock>>(
+                    future: Mock.load(),
+                    builder: (context, snap) => Column(children: [
+                      for (final m in snap.data?.where((m) => m.csca) ?? const <Mock>[])
+                        Padding(padding: const EdgeInsets.only(bottom: 12), child: _SubjectCard(m)),
+                    ]),
+                  ),
+                  const SizedBox(height: 24),
                   Text(app.t('quick_title'), style: h1.copyWith(fontSize: 24)),
                   const SizedBox(height: 6),
                   Text(app.t('exam_about'), style: body.copyWith(color: inkSoft)),
@@ -147,6 +159,48 @@ class _LevelCard extends StatelessWidget {
             ),
           ]),
         ),
+      ),
+    );
+  }
+}
+
+/// One subject of the CSCA as a wide photo with its Chinese name.
+class _SubjectCard extends StatelessWidget {
+  const _SubjectCard(this.mock);
+  final Mock mock;
+
+  @override
+  Widget build(BuildContext context) {
+    final best = app.mockBest(mock.level).values;
+    return Semantics(
+      button: true,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(20),
+        child: Stack(children: [
+          Positioned.fill(child: ShadedPhoto(examPhoto(mock.level), top: .5, bottom: .8)),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(18, 16, 18, 16),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                Expanded(child: Text(cscaNames[mock.level]!, style: hanzi(32, color: Colors.white, weight: FontWeight.w700))),
+                if (best.isNotEmpty) Text('${best.first}', style: h1.copyWith(color: Colors.white)),
+              ]),
+              const SizedBox(height: 4),
+              Text(mockName(mock.level), style: h2.copyWith(fontSize: 17, color: Colors.white)),
+              const SizedBox(height: 2),
+              Text('${mock.count} ${app.t('mock_questions')} · ${mock.minutes} ${app.t('min')}',
+                  style: soft.copyWith(fontSize: 13, color: Colors.white)),
+              const SizedBox(height: 12),
+              Thread(best.isEmpty ? 0 : best.first / 100, height: 4, color: gold, back: Colors.white30),
+            ]),
+          ),
+          Positioned.fill(
+            child: Material(
+              type: MaterialType.transparency,
+              child: InkWell(onTap: () => push(context, MockIntro(level: mock.level))),
+            ),
+          ),
+        ]),
       ),
     );
   }

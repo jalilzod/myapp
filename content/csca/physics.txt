@@ -1,0 +1,144 @@
+? 下列物理量中，属于矢量的是 // Which of these quantities is a vector?
+- 位移 // displacement|路程 // distance|时间 // time|质量 // mass
+> 位移有大小和方向 // Displacement has size and direction
+? 汽车从静止开始做匀加速直线运动，加速度为 2 m/s^{2}，5 s 末的速度是 // A car starts from rest with constant acceleration 2 m/s^{2}. Its speed after 5 s is
+- 10 m/s|2.5 m/s|7 m/s|25 m/s
+> v = at = 2 × 5
+? 一辆车以 20 m/s 的速度行驶，刹车时加速度大小为 5 m/s^{2}，刹车距离是 // A car moves at 20 m/s and brakes with a deceleration of 5 m/s^{2}. Its braking distance is
+- 40 m|80 m|20 m|100 m
+> x = v^{2}/(2a) = 400/10
+? 物体从 45 m 高处自由下落（g = 10 m/s^{2}），落地所用的时间是 // An object falls freely from 45 m (g = 10 m/s^{2}). The time to reach the ground is
+- 3 s|4.5 s|9 s|2 s
+> h = gt^{2}/2, t^{2} = 9
+? 物体以 10 m/s 的速度水平抛出，2 s 后落地，水平位移是 // An object is thrown horizontally at 10 m/s and lands after 2 s. Its horizontal displacement is
+- 20 m|10 m|40 m|5 m
+> x = v_{0}t = 10 × 2
+? 质量为 4 kg 的物体受到 12 N 的合力，加速度是 // A net force of 12 N acts on a 4 kg object. Its acceleration is
+- 3 m/s^{2}|48 m/s^{2}|0.33 m/s^{2}|8 m/s^{2}
+> a = F/m = 12/4
+? 两个互相垂直的力，大小分别为 3 N 和 4 N，它们的合力大小是 // Two perpendicular forces are 3 N and 4 N. The size of their resultant is
+- 5 N|7 N|1 N|12 N
+> √(9 + 16) = 5
+? 质量为 50 kg 的人站在以 2 m/s^{2} 加速上升的电梯里（g = 10 m/s^{2}），电梯对人的支持力是 // A 50 kg person stands in a lift accelerating upward at 2 m/s^{2} (g = 10 m/s^{2}). The support force on the person is
+- 600 N|500 N|400 N|100 N
+> N − mg = ma, N = 50 × (10 + 2)
+? 作用力和反作用力 // An action force and its reaction force
+- 作用在两个不同的物体上 // act on two different objects|作用在同一物体上 // act on the same object|方向相同 // have the same direction|大小不相等 // have different sizes
+> 牛顿第三定律 // Newton's third law
+? 质量为 2 kg 的物体速度由 3 m/s 增加到 8 m/s（方向不变），合力的冲量是 // The speed of a 2 kg object rises from 3 m/s to 8 m/s in the same direction. The impulse of the net force is
+- 10 N·s|16 N·s|6 N·s|22 N·s
+> I = mΔv = 2 × 5
+? 质量为 1 kg、速度为 6 m/s 的小车与质量为 2 kg 的静止小车碰撞后连在一起，共同速度是 // A 1 kg cart at 6 m/s hits a 2 kg cart at rest and they stick together. Their common speed is
+- 2 m/s|3 m/s|6 m/s|4 m/s
+> 1 × 6 = (1 + 2)v
+? 用 20 N 的水平力推物体，沿力的方向移动 5 m，力做的功是 // A horizontal force of 20 N moves an object 5 m along the force. The work done is
+- 100 J|4 J|25 J|50 J
+> W = Fs = 20 × 5
+? 质量为 2 kg 的物体以 4 m/s 的速度运动，动能是 // The kinetic energy of a 2 kg object moving at 4 m/s is
+- 16 J|8 J|32 J|4 J
+> E = mv^{2}/2 = 2 × 16/2
+? 物体从 5 m 高的光滑斜面顶端由静止滑下（g = 10 m/s^{2}），到达底端的速度是 // An object slides from rest down a smooth slope 5 m high (g = 10 m/s^{2}). Its speed at the bottom is
+- 10 m/s|5 m/s|50 m/s|100 m/s
+> mgh = mv^{2}/2, v = √(2gh) = 10
+? 一台机器在 10 s 内做功 3000 J，它的平均功率是 // A machine does 3000 J of work in 10 s. Its average power is
+- 300 W|30000 W|30 W|3010 W
+> P = W/t
+? 物体做匀速圆周运动，半径为 2 m，速度为 4 m/s，向心加速度是 // An object moves in a circle of radius 2 m at a constant 4 m/s. Its centripetal acceleration is
+- 8 m/s^{2}|2 m/s^{2}|32 m/s^{2}|0
+> a = v^{2}/r = 16/2
+? 两个质点之间的距离变为原来的 2 倍，它们之间的万有引力变为原来的 // The distance between two point masses is doubled. The gravitational force between them becomes
+- 1/4|1/2|2 倍 // 2 times|4 倍 // 4 times
+> F ∝ 1/r^{2}
+? 人造卫星绕地球做匀速圆周运动，轨道半径越大，则 // For a satellite in a circular orbit around the Earth, a larger orbit radius means
+- 周期越大 // a longer period|速度越大 // a higher speed|向心加速度越大 // a larger centripetal acceleration|角速度越大 // a larger angular speed
+> T^{2} ∝ r^{3}
+? 单摆的摆长变为原来的 4 倍，周期变为原来的 // The length of a simple pendulum becomes 4 times as long. Its period becomes
+- 2 倍 // 2 times|4 倍 // 4 times|1/2|16 倍 // 16 times
+> T = 2π√(L/g)
+? 一列波的频率为 5 Hz，波长为 2 m，波速是 // A wave has a frequency of 5 Hz and a wavelength of 2 m. Its speed is
+- 10 m/s|2.5 m/s|0.4 m/s|7 m/s
+> v = λf = 2 × 5
+? 真空中两个点电荷的电荷量都变为原来的 2 倍，距离不变，它们之间的库仑力变为原来的 // Two point charges in a vacuum are both doubled at the same distance. The Coulomb force becomes
+- 4 倍 // 4 times|2 倍 // 2 times|1/2|8 倍 // 8 times
+> F = kq_{1}q_{2}/r^{2}
+? 电荷量为 2 × 10^{−6} C 的电荷在电场中受到 4 × 10^{−3} N 的力，该点的电场强度是 // A charge of 2 × 10^{−6} C feels a force of 4 × 10^{−3} N. The electric field strength there is
+- 2 × 10^{3} N/C|8 × 10^{−9} N/C|5 × 10^{−4} N/C|2 × 10^{−3} N/C
+> E = F/q
+? 匀强电场的电场强度为 100 V/m，沿电场方向相距 0.2 m 的两点间的电势差是 // In a uniform field of 100 V/m, two points are 0.2 m apart along the field. The potential difference is
+- 20 V|500 V|50 V|2 V
+> U = Ed = 100 × 0.2
+? 电场中，沿着电场线的方向 // Along the direction of the electric field lines,
+- 电势逐渐降低 // the potential falls|电势逐渐升高 // the potential rises|电场强度一定增大 // the field always gets stronger|电势不变 // the potential does not change
+> 电场线指向电势降低的方向 // Field lines point toward lower potential
+? 一个电阻两端的电压为 6 V，电流为 0.5 A，它的电阻是 // The voltage across a resistor is 6 V and the current is 0.5 A. Its resistance is
+- 12 Ω|3 Ω|6.5 Ω|0.083 Ω
+> R = U/I = 6/0.5
+? 6 Ω 和 3 Ω 的两个电阻并联，总电阻是 // Resistors of 6 Ω and 3 Ω are connected in parallel. The total resistance is
+- 2 Ω|9 Ω|4.5 Ω|18 Ω
+> R = 6 × 3/(6 + 3)
+? 电源电动势为 12 V，内阻为 1 Ω，外电阻为 5 Ω，电路中的电流是 // A source has an emf of 12 V and internal resistance 1 Ω. The outer resistance is 5 Ω. The current is
+- 2 A|2.4 A|12 A|3 A
+> I = E/(R + r) = 12/6
+? “220 V 1100 W”的电水壶正常工作时的电流是 // A kettle is marked 220 V, 1100 W. Its normal working current is
+- 5 A|0.2 A|10 A|2.2 A
+> I = P/U = 1100/220
+? 长 0.5 m 的直导线垂直放在磁感应强度为 0.4 T 的匀强磁场中，电流为 3 A，安培力大小是 // A 0.5 m straight wire carrying 3 A is perpendicular to a uniform field of 0.4 T. The force on it is
+- 0.6 N|6 N|0.2 N|2.4 N
+> F = BIL = 0.4 × 3 × 0.5
+? 带电粒子垂直进入匀强磁场，只受洛伦兹力，它的 // A charged particle enters a uniform magnetic field at a right angle. Only the magnetic force acts. Its
+- 速度大小不变 // speed stays the same|动能增大 // kinetic energy grows|轨迹是直线 // path is a straight line|速度方向不变 // direction does not change
+> F ⊥ v → W = 0
+? 100 匝线圈的磁通量在 0.1 s 内均匀变化了 0.02 Wb，感应电动势是 // The flux through a coil of 100 turns changes evenly by 0.02 Wb in 0.1 s. The induced emf is
+- 20 V|0.2 V|2 V|200 V
+> E = nΔΦ/Δt = 100 × 0.02/0.1
+? 根据楞次定律，感应电流的磁场总是 // By Lenz's law, the magnetic field of an induced current always
+- 阻碍引起它的磁通量的变化 // opposes the change of flux that causes it|与原磁场方向相同 // has the same direction as the original field|与原磁场方向相反 // is opposite to the original field|使磁通量增大 // increases the flux
+> 增反减同 // Flux grows: opposite; flux falls: same
+? 理想变压器原线圈 1100 匝，副线圈 110 匝，原线圈电压 220 V，副线圈电压是 // An ideal transformer has 1100 primary and 110 secondary turns. The primary voltage is 220 V. The secondary voltage is
+- 22 V|2200 V|110 V|44 V
+> U_{2} = 220 × 110/1100
+? 温度升高时，气体分子的平均动能 // When the temperature rises, the average kinetic energy of gas molecules
+- 增大 // increases|减小 // decreases|不变 // does not change|先增大后减小 // first increases, then decreases
+> 温度是分子平均动能的标志 // Temperature measures the average kinetic energy
+? 一定质量的理想气体，温度不变，体积变为原来的一半，压强变为原来的 // A fixed amount of ideal gas is at constant temperature. Its volume is halved. Its pressure becomes
+- 2 倍 // 2 times|1/2|4 倍 // 4 times|1/4
+> pV = C
+? 一定质量的理想气体，压强不变，温度由 300 K 升到 450 K，体积变为原来的 // A fixed amount of ideal gas at constant pressure is heated from 300 K to 450 K. Its volume becomes
+- 1.5 倍 // 1.5 times|2/3|3 倍 // 3 times|不变 // the same
+> V/T = C, 450/300 = 1.5
+? 气体吸收 500 J 的热量，同时对外做功 200 J，它的内能 // A gas takes in 500 J of heat and does 200 J of work. Its internal energy
+- 增加 300 J // rises by 300 J|增加 700 J // rises by 700 J|减少 300 J // falls by 300 J|增加 200 J // rises by 200 J
+> ΔU = Q + W = 500 − 200
+? 布朗运动说明 // Brownian motion shows that
+- 液体分子在做无规则运动 // liquid molecules move at random|固体颗粒有生命 // the solid particles are alive|分子之间没有间隙 // there is no space between molecules|颗粒越大运动越明显 // bigger particles move more
+> 颗粒被液体分子不断撞击 // Molecules of the liquid keep hitting the particles
+? 27 °C 等于多少开尔文？ // What is 27 °C in kelvin?
+- 300 K|246 K|327 K|270 K
+> T = 27 + 273
+? 光从空气射入水中时 // When light passes from air into water, its
+- 频率不变 // frequency stays the same|速度不变 // speed stays the same|波长不变 // wavelength stays the same|速度变大 // speed increases
+> n = c/v
+? 光线以 30° 的入射角射到平面镜上，反射光线与入射光线的夹角是 // A ray hits a plane mirror at an angle of incidence of 30°. The angle between the incident and reflected rays is
+- 60°|30°|120°|90°
+> 30° + 30°
+? 某种玻璃的折射率为 1.5，光在其中的传播速度是（c = 3 × 10^{8} m/s） // Glass has a refractive index of 1.5. The speed of light in it is (c = 3 × 10^{8} m/s)
+- 2 × 10^{8} m/s|4.5 × 10^{8} m/s|3 × 10^{8} m/s|1.5 × 10^{8} m/s
+> v = c/n
+? 在双缝干涉实验中，只增大双缝到屏的距离，条纹间距 // In the double-slit experiment only the distance to the screen is increased. The spacing of the fringes
+- 变大 // increases|变小 // decreases|不变 // does not change|变为零 // becomes zero
+> Δx = Lλ/d
+? 光电效应中，光电子的最大初动能取决于 // In the photoelectric effect, the maximum kinetic energy of the electrons depends on
+- 入射光的频率 // the frequency of the light|入射光的强度 // the intensity of the light|照射的时间 // how long the light shines|金属板的面积 // the area of the metal
+> E_{k} = hν − W_{0}
+? α 粒子散射实验说明原子 // The α-particle scattering experiment shows that an atom
+- 有一个很小的原子核 // has a very small nucleus|是一个实心球 // is a solid ball|没有电子 // has no electrons|不能再分 // cannot be divided
+> 只有极少数 α 粒子被大角度偏转 // Only very few α particles turn by large angles
+? 氢原子从高能级跃迁到低能级时 // When a hydrogen atom drops from a higher to a lower energy level, it
+- 放出光子 // gives out a photon|吸收光子 // takes in a photon|放出中子 // gives out a neutron|能量不变 // keeps the same energy
+> hν = E_{m} − E_{n}
+? 某放射性元素的半衰期是 5 天，经过 15 天，剩下的原子核占原来的 // The half-life of a radioactive element is 5 days. After 15 days the part that is left is
+- 1/8|1/3|1/4|1/15
+> (1/2)^{3} = 1/8
+? 铀 238（_{92}U）放出一个 α 粒子后，新核的质量数和质子数是 // Uranium-238 (_{92}U) gives out one α particle. The mass number and proton number of the new nucleus are
+- 234, 90|238, 93|236, 90|234, 92
+> 238 − 4 = 234, 92 − 2 = 90

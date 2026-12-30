@@ -11,7 +11,10 @@ import 'theme.dart';
 
 /// The photo of each level. The names are places of the lesson map.
 const _places = ['changcheng', 'dunhuang', 'guilin', 'shenzhen', 'tiangong', 'yuanxiao'];
-String examPhoto(int level) => 'assets/photos/map_${_places[(level - 1).clamp(0, _places.length - 1)]}.webp';
+const _subjects = ['shanghai', 'gaotie', 'ciqi', 'suzhou', 'beidou'];
+String examPhoto(int level) => level > 100
+    ? 'assets/photos/map_${_subjects[level - 101]}.webp'
+    : 'assets/photos/map_${_places[(level - 1).clamp(0, _places.length - 1)]}.webp';
 
 const _numbers = [FontFeature.tabularFigures()];
 

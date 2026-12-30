@@ -8,6 +8,47 @@ import '../state.dart';
 import '../theme.dart';
 
 const _sectionNames = {'listen': 'listening', 'read': 'reading', 'write': 'writing_part'};
+
+/// The papers of the CSCA by their Chinese names.
+const cscaNames = {101: '数学', 102: '物理', 103: '化学', 104: '文科中文', 105: '理科中文'};
+String mockName(int level) => level > 100 ? app.t('csca_$level') : 'HSK $level';
+String _title(Mock m) => m.csca ? 'CSCA · ${mockName(m.level)}' : 'HSK ${m.level} · ${app.t('mock_test')} ${m.paper}';
+String _partName(Mock m, MockSection s) => m.csca ? mockName(m.level) : app.t(_sectionNames[s.kind]!);
+
+/// Maths, physics and chemistry come in Chinese and in English, like the real exam.
+final mockEnglish = ValueNotifier(true);
+
+class _LanguageSwitch extends StatelessWidget {
+  const _LanguageSwitch();
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder(
+        valueListenable: mockEnglish,
+        builder: (context, english, _) => Semantics(
+          button: true,
+          label: english ? '中文' : 'English',
+          excludeSemantics: true,
+          child: InkWell(
+            borderRadius: BorderRadius.circular(10),
+            onTap: () => mockEnglish.value = !english,
+            child: SizedBox(
+              height: 48,
+              child: Row(mainAxisSize: MainAxisSize.min, children: [
+                for (final (name, on) in [('中', !english), ('EN', english)])
+                  Container(
+                    width: 34,
+                    height: 30,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(color: on ? brandPale : null, borderRadius: BorderRadius.circular(8)),
+                    child: Text(name,
+                        style: hanzi(name == '中' ? 18 : 14, color: on ? brand : inkSoft, weight: FontWeight.w700)),
+                  ),
+              ]),
+            ),
+          ),
+        ),
+      );
+}
+
 String _letter(int i) => String.fromCharCode(65 + i);
 
 /// The front page of one mock exam.
@@ -52,9 +93,13 @@ class _MockIntroState extends State<MockIntro> {
                 right: 24,
                 bottom: 70,
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(app.t('mock_title').toUpperCase(), style: capital(Colors.white)),
-                  Text('HSK $level',
-                      style: const TextStyle(fontSize: 64, height: 1.1, fontWeight: FontWeight.w900, color: Colors.white)),
+                  Text(mock.csca ? 'CSCA' : app.t('mock_title').toUpperCase(), style: capital(Colors.white)),
+                  if (mock.csca) ...[
+                    Text(cscaNames[level]!, style: hanzi(52, color: Colors.white, weight: FontWeight.w700)),
+                    Text(mockName(level), style: h2.copyWith(color: Colors.white)),
+                  ] else
+                    Text('HSK $level',
+                        style: const TextStyle(fontSize: 64, height: 1.1, fontWeight: FontWeight.w900, color: Colors.white)),
                 ]),
               ),
             ]),
@@ -104,11 +149,16 @@ class _MockIntroState extends State<MockIntro> {
                   ]),
                 ],
                 const SizedBox(height: 20),
-                Text(app.t('mock_about'), style: body.copyWith(color: inkSoft)),
-                const SizedBox(height: 28),
-                Text(app.t('mock_one_part').toUpperCase(), style: capital(inkSoft)),
-                const SizedBox(height: 4),
-                for (final (i, s) in mock.sections.indexed)
+                Text(app.t(mock.csca ? 'csca_about' : 'mock_about'), style: body.copyWith(color: inkSoft)),
+                if (mock.csca) ...[
+                  const SizedBox(height: 14),
+                  Text(app.t(mock.twoLanguages ? 'csca_both' : 'csca_only_zh'), style: body),
+                ] else ...[
+                  const SizedBox(height: 28),
+                  Text(app.t('mock_one_part').toUpperCase(), style: capital(inkSoft)),
+                  const SizedBox(height: 4),
+                ],
+                for (final (i, s) in mock.csca ? const <(int, MockSection)>[] : mock.sections.indexed)
                   InkWell(
                     onTap: () => push(context, MockExam(mock: mock, sections: [s])),
                     child: Container(
@@ -138,7 +188,7 @@ class _MockIntroState extends State<MockIntro> {
         bottomNavigationBar: SafeArea(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(24, 8, 24, 12),
-            child: Solid(app.t('mock_whole'), onPressed: () => push(context, MockExam(mock: mock, sections: mock.sections))),
+            child: Solid(app.t(mock.csca ? 'csca_start' : 'mock_whole'), onPressed: () => push(context, MockExam(mock: mock, sections: mock.sections))),
           ),
         ),
       ),
@@ -285,7 +335,7 @@ class _MockExamState extends State<MockExam> {
           extendBodyBehindAppBar: true,
           backgroundColor: Colors.black,
           appBar: AppBar(
-              backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: Text('HSK ${widget.mock.level} · ${app.t('mock_test')} ${widget.mock.paper}', style: h2.copyWith(color: Colors.white))),
+              backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: Text(_title(widget.mock), style: h2.copyWith(color: Colors.white))),
           body: Stack(fit: StackFit.expand, children: [
             ShadedPhoto(examPhoto(widget.mock.level), bottom: .94),
             SafeArea(
@@ -302,8 +352,8 @@ class _MockExamState extends State<MockExam> {
                             if (widget.sections.length > 1)
                               Text('${part + 1} / ${widget.sections.length}', style: capital(Colors.white70, size: 14)),
                             const SizedBox(height: 6),
-                            Text(app.t(_sectionNames[section.kind]!),
-                                style: h1.copyWith(fontSize: 42, color: Colors.white)),
+                            Text(_partName(widget.mock, section),
+                                style: h1.copyWith(fontSize: widget.mock.csca ? 34 : 42, height: 1.15, color: Colors.white)),
                             const SizedBox(height: 8),
                             Text(
                                 '${section.questions.length} ${app.t('mock_questions')} · ${section.minutes} ${app.t('min')}',
@@ -332,8 +382,10 @@ class _MockExamState extends State<MockExam> {
     final a = questions.first.number, b = questions.last.number;
     return Scaffold(
       appBar: AppBar(
-        title: Text(app.t(_sectionNames[section.kind]!), style: h2),
-        actions: [Center(child: ExamClock(left))],
+        title: widget.mock.csca
+            ? Text(cscaNames[widget.mock.level]!, style: hanzi(22, weight: FontWeight.w700))
+            : Text(_partName(widget.mock, section), style: h2),
+        actions: [if (widget.mock.twoLanguages) const _LanguageSwitch(), Center(child: ExamClock(left))],
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(3),
           child: Thread((page + 1) / section.pages.length),
@@ -635,6 +687,12 @@ class MockWords extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final words = text.words;
+    if (text.english != null) {
+      return ValueListenableBuilder(
+        valueListenable: mockEnglish,
+        builder: (context, english, _) => FormulaText(english ? text.english! : text.text, size: size),
+      );
+    }
     if (words == null) return Text(text.text, style: hanzi(size).copyWith(height: 1.45));
     return Wrap(crossAxisAlignment: WrapCrossAlignment.end, runSpacing: 6, children: [
       for (final w in words)
@@ -646,6 +704,56 @@ class MockWords extends StatelessWidget {
           ]),
         ),
     ]);
+  }
+}
+
+/// Text with raised and lowered signs: x^{2}, H_{2}O. A formula never breaks in the middle.
+class FormulaText extends StatelessWidget {
+  const FormulaText(this.text, {super.key, this.size = 20});
+  final String text;
+  final double size;
+
+  static final _formula = RegExp(r'(?:[^\s\u3000-\uffef^_{}]|[\^_]\{[^}]*\})*[\^_]\{[^}]*\}(?:[^\s\u3000-\uffef^_{}]|[\^_]\{[^}]*\})*');
+  static final _sign = RegExp(r'([\^_])\{([^}]*)\}');
+
+  List<InlineSpan> _signs(String part, TextStyle style) {
+    final out = <InlineSpan>[];
+    var at = 0;
+    for (final m in _sign.allMatches(part)) {
+      if (m.start > at) out.add(TextSpan(text: part.substring(at, m.start)));
+      out.add(WidgetSpan(
+        alignment: PlaceholderAlignment.baseline,
+        baseline: TextBaseline.alphabetic,
+        child: Transform.translate(
+          offset: Offset(0, style.fontSize! * (m[1] == '^' ? -.38 : .16)),
+          child: Text(m[2]!, textScaler: TextScaler.noScaling, style: style.copyWith(fontSize: style.fontSize! * .68)),
+        ),
+      ));
+      at = m.end;
+    }
+    if (at < part.length) out.add(TextSpan(text: part.substring(at)));
+    return out;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final chinese = RegExp(r'[\u3400-\u9fff]').hasMatch(text);
+    final style = chinese
+        ? hanzi(size).copyWith(height: 1.5)
+        : body.copyWith(fontSize: size * .92, height: 1.45, color: ink, fontWeight: FontWeight.w500, fontFamilyFallback: const ['WenKai']);
+    final spans = <InlineSpan>[];
+    var at = 0;
+    for (final m in _formula.allMatches(text)) {
+      if (m.start > at) spans.add(TextSpan(text: text.substring(at, m.start)));
+      spans.add(WidgetSpan(
+        alignment: PlaceholderAlignment.baseline,
+        baseline: TextBaseline.alphabetic,
+        child: Text.rich(TextSpan(children: _signs(m[0]!, style)), textScaler: TextScaler.noScaling, style: style),
+      ));
+      at = m.end;
+    }
+    if (at < text.length) spans.add(TextSpan(text: text.substring(at)));
+    return Text.rich(TextSpan(children: spans), style: style, semanticsLabel: text.replaceAll(RegExp(r'[\^_{}]'), ''));
   }
 }
 
@@ -768,7 +876,7 @@ class MockReport extends StatelessWidget {
     final passed = full > 0 && sum * 10 >= full * 6;
     final open = [for (final s in sections) ...s.questions.where((q) => answers.ok(q) != true)];
     return Scaffold(
-      appBar: AppBar(title: Text('HSK ${mock.level} · ${app.t('mock_test')} ${mock.paper}', style: h2)),
+      appBar: AppBar(title: Text(_title(mock), style: h2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 12, 20, 28), children: [
         if (full > 0) ...[
           Center(child: ScoreRing(sum, full)),
@@ -780,7 +888,7 @@ class MockReport extends StatelessWidget {
           Flat(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               PartScore(
-                name: app.t(_sectionNames[s.kind]!),
+                name: _partName(mock, s),
                 score: scores[i],
                 note: [
                   if (scores[i] != null) '${app.t('mock_right_count')}: ${answers.right(s)} / ${answers.marked(s)}',
@@ -842,7 +950,10 @@ class _MockReviewState extends State<MockReview> {
     final shared = q.group == null ? const <MockLine>[] : widget.mock.groups[q.group!].audio;
     final heard = [...shared, ...q.audio];
     return Scaffold(
-      appBar: AppBar(title: Text('${at + 1} / ${widget.questions.length}', style: h2)),
+      appBar: AppBar(
+        title: Text('${at + 1} / ${widget.questions.length}', style: h2),
+        actions: [if (widget.mock.twoLanguages) const _LanguageSwitch(), const SizedBox(width: 12)],
+      ),
       body: ListView(key: ValueKey(q.number), padding: const EdgeInsets.fromLTRB(20, 4, 20, 24), children: [
         if (heard.isNotEmpty) ...[
           Flat(
@@ -867,6 +978,12 @@ class _MockReviewState extends State<MockReview> {
           const SizedBox(height: 18),
         ],
         MockPage(mock: widget.mock, questions: [q], answers: widget.answers, reveal: true),
+        if (q.solution != null) ...[
+          const SizedBox(height: 10),
+          Text(app.t('csca_solution'), style: soft),
+          const SizedBox(height: 6),
+          Flat(child: MockWords(q.solution!, size: 18)),
+        ],
       ]),
       bottomNavigationBar: SafeArea(
         child: Padding(

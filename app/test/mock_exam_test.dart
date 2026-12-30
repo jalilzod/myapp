@@ -33,6 +33,24 @@ void main() {
     }
   });
 
+  test('the CSCA papers have the questions and the time of the real ones', () async {
+    final papers = (await Mock.load()).where((m) => m.csca).toList();
+    expect([for (final m in papers) (m.level, m.count, m.minutes)],
+        [(101, 48, 60), (102, 48, 60), (103, 48, 60), (104, 80, 90), (105, 80, 90)]);
+    for (final m in papers) {
+      for (final q in m.sections.single.questions) {
+        final o = m.choices(q);
+        expect(o.length, q.bank == null ? 4 : 5);
+        expect(o.map((x) => x.text).toSet().length, o.length, reason: '${m.level} ${q.number}');
+        expect(o.map((x) => x.english ?? x.text).toSet().length, o.length, reason: '${m.level} ${q.number}');
+        expect(q.solution != null, m.twoLanguages);
+        for (final t in [if (q.prompt != null) q.prompt!, ...o]) {
+          expect(t.english != null, m.twoLanguages);
+        }
+      }
+    }
+  });
+
   testWidgets('every page of every exam fits on a small phone', (tester) async {
     tester.view.physicalSize = const Size(720, 1280);
     tester.view.devicePixelRatio = 2;
@@ -53,6 +71,17 @@ void main() {
             expect(tester.takeException(), isNull, reason: 'HSK ${mock.level} ${page.first.number}');
           }
           answers.picks[page.first.number] = 0;
+        }
+        if (mock.csca) {
+          for (final english in [true, false]) {
+            mockEnglish.value = english;
+            await tester.pumpWidget(MaterialApp(
+                theme: hanoraTheme(),
+                home: MockReview(
+                    key: ValueKey(english), mock: mock, answers: answers, questions: mock.sections.single.questions, at: 1)));
+            expect(tester.takeException(), isNull);
+          }
+          mockEnglish.value = true;
         }
         await tester.pumpWidget(MaterialApp(
             theme: hanoraTheme(), home: MockReport(mock: mock, sections: mock.sections, answers: answers)));
@@ -83,6 +112,23 @@ void main() {
           await tester.pump(const Duration(seconds: 1));
           expect(tester.takeException(), isNull, reason: 'HSK $level $lang');
         }
+      }
+      for (var level = 101; level <= 105; level++) {
+        await tester.pumpWidget(const SizedBox());
+        await tester.pumpWidget(MaterialApp(theme: hanoraTheme(), home: MockIntro(level: level)));
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 200)));
+        await tester.pump(const Duration(seconds: 1));
+        await tester.tap(find.text(app.t('csca_start')));
+        for (var i = 0; i < 4; i++) {
+          await tester.pump(const Duration(milliseconds: 400));
+        }
+        await tester.tap(find.text(app.t('start')));
+        await tester.pump(const Duration(seconds: 1));
+        if (level <= 103) {
+          await tester.tap(find.text('EN'));
+          await tester.pump(const Duration(seconds: 1));
+        }
+        expect(tester.takeException(), isNull, reason: 'CSCA $level $lang');
       }
     }
   });
